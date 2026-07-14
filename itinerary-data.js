@@ -42,10 +42,10 @@ window.travel2026Data = {
       "id": "indonesia",
       "number": "02",
       "title": "Indonesia",
-      "dates": "14 jul - 1 ago",
+      "dates": "14 jul - 7 ago",
       "role": "Bali oriental, Lombok y Komodo",
       "climate": "Java, Bali, Lombok y Flores están en una de sus ventanas más defendibles; agosto 2026 aparece como pico seco en BMKG.",
-      "summary": "Dieciocho noches desde Lombok para combinar costa, Rinjani, navegación por Komodo y una posible certificación de buceo en Amed.",
+      "summary": "Veinticuatro noches desde Lombok para combinar costa, Rinjani, navegación por Komodo, Flores interior y Bali con margen para decidir sobre la marcha.",
       "strategy": "Entrar por Lombok y comparar la travesía Lombok-Komodo con vuelo a Labuan Bajo más liveaboard corto. Terminar en Bali oriental si Amed gana como base para el PADI.",
       "practices": [
         "yoga con filtro",
@@ -76,46 +76,43 @@ window.travel2026Data = {
       ]
     },
     {
-      "id": "sri-nepal",
+      "id": "greece",
       "number": "03",
-      "title": "Sri Lanka",
-      "dates": "1-6 ago",
-      "role": "Ruinas, elefantes y costa este",
-      "climate": "Sri Lanka este y Triángulo Cultural funcionan bien en agosto. Se evita Nepal porque monzón lo vuelve más cultural que Himalaya real.",
-      "summary": "Sri Lanka queda como bloque muy corto: Sigiriya/Dambulla y una experiencia de elefantes/templo si la logística cierra.",
-      "strategy": "No intentar Sri Lanka completo. Usarlo como golpe cultural de cinco noches o descartarlo si los vuelos lo vuelven absurdo.",
+      "title": "Grecia",
+      "dates": "7-25 ago",
+      "role": "Mediterráneo, arqueología e islas",
+      "climate": "Agosto es seco y muy cálido, pero también temporada alta. Conviene alternar Atenas con una isla o región que permita quedarse varios días sin perseguir ferries.",
+      "summary": "Dieciocho noches para combinar Atenas, patrimonio clásico, vida contemporánea y una isla o región con mar, caminatas y ritmo más lento.",
+      "strategy": "Evitar coleccionar islas en plena temporada alta. Elegir una ruta principal y reservar los traslados caros con margen.",
       "practices": [
-        "elefantes salvajes",
-        "budismo cingalés",
-        "templos-cueva",
-        "costa este",
-        "comida local"
+        "arqueología",
+        "mar Egeo",
+        "caminatas",
+        "gastronomía",
+        "vida queer"
       ],
       "highlights": [
-        "Sigiriya",
-        "Dambulla Cave Temple",
-        "Minneriya / Kaudulla",
-        "Trincomalee / Nilaveli",
-        "Koneswaram"
+        "Atenas",
+        "Acrópolis y museos",
+        "Creta o Cícladas con filtro",
+        "sitios arqueológicos",
+        "costa y pueblos"
       ],
-      "practiceFocus": "Priorizar budismo vivido, arqueología, elefantes salvajes a distancia y días de costa. Nepal queda fuera de esta versión.",
+      "practiceFocus": "Usar Grecia como contraste mediterráneo: historia material, comida, mar y vida urbana, dejando espacio para una base tranquila fuera de Atenas.",
       "stops": [
-        "sigiriya-dambulla",
-        "minneriya-kaudulla",
-        "trincomalee",
-        "arugam-bay",
-        "kandy"
+        "athens",
+        "greece-island"
       ]
     },
     {
       "id": "central",
       "number": "04",
-      "title": "Nepal / Uzbekistán / Kirguistán",
-      "dates": "6-13 ago",
-      "role": "Montaña y Ruta de la Seda en modo prueba",
-      "climate": "Una semana para Nepal, Uzbekistán y Kirguistán no es una ruta completa: funciona solo como decisión abierta según vuelos, clima y ganas de montaña/cultura.",
-      "summary": "Bloque comodín comprimido: Nepal cultural/valle, Uzbekistán como golpe Silk Road o Kirguistán como montaña real. No entran los tres bien.",
-      "strategy": "Dejar anotados los tres y elegir por conectividad. Si se fuerza todo, se vuelve puro traslado; el valor está en escoger una línea fuerte.",
+      "title": "Uzbekistán / Kirguistán / Sri Lanka",
+      "dates": "25 ago - 1 sep",
+      "role": "Semana comodín",
+      "climate": "Uzbekistán ofrece calor seco y ciudades históricas; Kirguistán está en buena ventana de montaña; Sri Lanka funciona mejor en el este y el Triángulo Cultural. La conectividad desde Grecia decidirá mucho.",
+      "summary": "Siete noches reservadas para elegir un solo país: Ruta de la Seda, montaña centroasiática o Sri Lanka cultural y natural.",
+      "strategy": "No intentar los tres. Comparar vuelos, clima y ganas al final de Grecia y convertir el bloque en una sola experiencia fuerte.",
       "practices": [
         "música sufí/maqam",
         "Ruta de la Seda",
@@ -123,7 +120,7 @@ window.travel2026Data = {
         "yurtas",
         "mundo nómada"
       ],
-      "practiceFocus": "En Uzbekistán, buscar música maqam/Shashmaqam, sufismo e islam centroasiático con contexto histórico. En Kirguistán, cuerpo y paisaje: yurtas, caballos, termas, montaña.",
+      "practiceFocus": "Uzbekistán aporta arquitectura, maqam y contexto islámico; Kirguistán, yurtas, termas y montaña; Sri Lanka, budismo vivido, arqueología y fauna salvaje observada a distancia.",
       "stops": [
         "tashkent",
         "samarkand",
@@ -137,18 +134,51 @@ window.travel2026Data = {
         "ak-suu-jeti-oguz",
         "song-kul",
         "osh",
-        "almaty"
+        "almaty",
+        "sigiriya-dambulla",
+        "minneriya-kaudulla",
+        "trincomalee",
+        "arugam-bay",
+        "kandy"
+      ]
+    },
+    {
+      "id": "nepal",
+      "number": "05",
+      "title": "Nepal",
+      "dates": "1-5 sep",
+      "role": "Valle, budismo y pausa breve",
+      "climate": "Principios de septiembre todavía pueden ser húmedos. Cuatro noches sirven para el valle de Katmandú y práctica cultural, no para prometer un gran trekking del Himalaya.",
+      "summary": "Cuatro noches concentradas en Katmandú, Patan, Bhaktapur y Boudhanath, con una experiencia contemplativa si aparece una opción seria.",
+      "strategy": "Mantenerlo urbano y flexible por monzón. Si los vuelos o el clima castigan demasiado, usar estos días como margen para el bloque anterior o China.",
+      "practices": [
+        "budismo tibetano",
+        "meditación",
+        "arquitectura newar",
+        "cuencos con filtro",
+        "comida local"
+      ],
+      "highlights": [
+        "Boudhanath",
+        "Patan",
+        "Bhaktapur",
+        "Pashupatinath"
+      ],
+      "practiceFocus": "Buscar contexto budista y vida ritual real, no una versión rápida de wellness ni un trekking forzado durante el monzón.",
+      "stops": [
+        "kathmandu-valley",
+        "mustang-hold"
       ]
     },
     {
       "id": "china",
-      "number": "05",
+      "number": "06",
       "title": "China",
-      "dates": "13-20 ago",
+      "dates": "5-13 sep",
       "role": "Cultura grande antes de Japón",
       "climate": "Septiembre es atractivo, pero el Festival de Medio Otoño 25-27 sep y la Golden Week desde 1 oct hacen conveniente salir o quedarse quieto antes.",
-      "summary": "China queda como semana de entrada fuerte: una línea cultural/gastronómica, no un país entero.",
-      "strategy": "Elegir corredor por conectividad. En siete noches, Chengdu/Emei o Xi'an/Dunhuang compiten: no intentar todo.",
+      "summary": "Ocho noches para una línea cultural y gastronómica fuerte, no para intentar abarcar el país entero.",
+      "strategy": "Elegir corredor por conectividad. En ocho noches, Chengdu/Emei o Xi'an/Dunhuang compiten: no intentar todo.",
       "practices": [
         "té",
         "taiji/qigong",
@@ -177,13 +207,13 @@ window.travel2026Data = {
     },
     {
       "id": "korea-taiwan",
-      "number": "06",
+      "number": "07",
       "title": "Corea / Taiwán",
-      "dates": "20-27 ago",
+      "dates": "13-21 sep",
       "role": "Corea y Taiwán antes de Japón",
       "climate": "Corea a fines de agosto/inicio de septiembre puede venir húmeda y calurosa; Taiwán sigue con riesgo de tifón. Bloque urbano/gastronómico con buffers.",
-      "summary": "Seúl/Taipéi como bloque urbano-gastronómico compacto antes de Japón.",
-      "strategy": "Una semana obliga a elegir: Corea o Taiwán con una escapada, o dos capitales en modo speedrun. No sobredimensionar traslados si el clima se mueve.",
+      "summary": "Ocho noches para Seúl/Taipéi como bloque urbano-gastronómico compacto antes de Japón.",
+      "strategy": "Ocho noches obligan a elegir: Corea o Taiwán con una escapada, o dos capitales en modo speedrun. No sobredimensionar traslados si el clima se mueve.",
       "practices": [
         "temple stay/chanting",
         "jjimjilbang",
@@ -203,13 +233,13 @@ window.travel2026Data = {
     },
     {
       "id": "japan",
-      "number": "07",
+      "number": "08",
       "title": "Japón",
-      "dates": "27 ago - 20 oct",
-      "role": "Japón largo pero una semana más corto",
+      "dates": "21 sep - 6 nov",
+      "role": "Japón largo",
       "climate": "Septiembre todavía puede ser caluroso y con riesgo de tifón; octubre mejora mucho y el koyo fuerte llega más tarde. La ruta debe guardar flexibilidad al principio.",
-      "summary": "Japón entra mucho antes: Tokio como reset, luego Kansai/Koyasan/Kumano/onsen con cuidado por calor/tifones al inicio.",
-      "strategy": "Usar fin de agosto y septiembre para ciudad/base flexible y dejar templos, caminatas y onsen para cuando el clima sea más amable.",
+      "summary": "Cuarenta y seis noches: Tokio como reset, luego Kansai, Koyasan, Kumano, onsen e interior con una ventana otoñal cada vez mejor.",
+      "strategy": "Usar el final de septiembre como base flexible y dejar caminatas, templos y onsen para cuando el clima sea más amable.",
       "practices": [
         "shukubo/chanting",
         "onsen",
@@ -244,12 +274,12 @@ window.travel2026Data = {
     },
     {
       "id": "west-us",
-      "number": "08",
+      "number": "09",
       "title": "EEUU oeste",
-      "dates": "20-30 oct",
+      "dates": "6-12 nov",
       "role": "Costa oeste y pausa urbana",
       "climate": "Noviembre es buen mes para ciudades de la costa oeste; puede ser fresco/lluvioso en San Francisco y más amable hacia Los Ángeles/Southwest.",
-      "summary": "Mitad del cierre post-Asia: bajar intensidad, ver amigos si aparecen, ciudad/costa/museos y una posible escapada de naturaleza del oeste.",
+      "summary": "Seis noches de transición post-Asia: amigos, ciudad, costa y museos, sin intentar un roadtrip enorme.",
       "strategy": "No convertirlo en roadtrip enorme. Elegir San Francisco/LA y una naturaleza fuerte si el presupuesto lo justifica.",
       "practices": [
         "museos",
@@ -271,12 +301,12 @@ window.travel2026Data = {
     },
     {
       "id": "latam-return",
-      "number": "09",
+      "number": "10",
       "title": "LatAm regreso",
-      "dates": "30 oct - 2 dic",
+      "dates": "12 nov - 2 dic",
       "role": "Bajada hacia Uruguay",
       "climate": "Final de primavera en Sudamérica: buena ventana general, con calor subiendo y más movimiento hacia diciembre.",
-      "summary": "El tiempo liberado pasa a LatAm: una bajada más larga por Latinoamérica antes de llegar a Uruguay el 2 de diciembre.",
+      "summary": "Veinte noches para bajar por Latinoamérica antes de llegar a Uruguay el 2 de diciembre.",
       "strategy": "Elegir tres o cuatro escalas máximas. No armar otro viaje gigante: comida, ciudad, amigos y llegada ordenada.",
       "practices": [
         "gastronomía",
@@ -1529,9 +1559,89 @@ window.travel2026Data = {
       ]
     },
     {
+      "id": "athens",
+      "order": "32",
+      "block": "greece",
+      "dates": "7-12 ago",
+      "place": "Atenas",
+      "country": "Grecia",
+      "phase": "Grecia",
+      "coords": [
+        37.9838,
+        23.7275
+      ],
+      "type": "anchor",
+      "priority": "alta",
+      "tempo": "4-5 días",
+      "role": "Historia, ciudad y vida contemporánea",
+      "summary": "Acrópolis, arqueología, museos, barrios y una escena urbana viva antes de pasar a una base de mar.",
+      "why": "Da el marco histórico de Grecia sin convertir todo el bloque en ruinas; también aporta gastronomía, diseño y vida queer.",
+      "ideas": [
+        "Acrópolis temprano",
+        "Museo de la Acrópolis",
+        "Museo Arqueológico Nacional",
+        "barrios y escena contemporánea",
+        "una salida fuera del centro"
+      ],
+      "pause": "Base urbana intensa, con tardes lentas por el calor.",
+      "food": "Mercados, tabernas, cocina regional y vino griego.",
+      "social": "Alto: ciudad, hostels seleccionados, vida nocturna y escena queer.",
+      "cautions": [
+        "Calor fuerte",
+        "colas en sitios principales",
+        "reservar alojamiento con tiempo en agosto"
+      ],
+      "links": [
+        [
+          "Visit Greece - Athens",
+          "https://www.visitgreece.gr/mainland/attica/athens/"
+        ]
+      ]
+    },
+    {
+      "id": "greece-island",
+      "order": "33",
+      "block": "greece",
+      "dates": "12-25 ago",
+      "place": "Creta / Cícladas",
+      "country": "Grecia",
+      "phase": "Grecia",
+      "coords": [
+        35.2401,
+        24.8093
+      ],
+      "type": "pause",
+      "priority": "alta, por definir",
+      "tempo": "10-13 días",
+      "role": "Mar, pueblos y caminatas",
+      "summary": "Una base insular larga para playas, pueblos, arqueología y caminatas sin gastar el bloque entero cambiando de ferry.",
+      "why": "Creta da mayor profundidad y naturaleza; una isla de Cícladas da una experiencia egea más compacta. La decisión dependerá de precios y multitudes.",
+      "ideas": [
+        "elegir una isla principal",
+        "caminata costera o garganta",
+        "playas temprano o al final del día",
+        "pueblos interiores",
+        "comida regional"
+      ],
+      "pause": "Pausa real del bloque, idealmente en una base que permita varios días sin traslados.",
+      "food": "Pescado, verduras, quesos, aceite de oliva y cocina insular.",
+      "social": "Variable: alto en islas conocidas, más tranquilo en Creta interior o islas menos obvias.",
+      "cautions": [
+        "Agosto es temporada alta",
+        "ferries y alojamiento pueden encarecerse",
+        "evitar una ruta de demasiadas islas"
+      ],
+      "links": [
+        [
+          "Visit Greece - Islands",
+          "https://www.visitgreece.gr/islands/"
+        ]
+      ]
+    },
+    {
       "id": "sigiriya-dambulla",
-      "block": "sri-nepal",
-      "dates": "1-4 ago",
+      "block": "central",
+      "dates": "25 ago - 1 sep candidato",
       "place": "Sigiriya / Dambulla",
       "country": "Sri Lanka",
       "phase": "Sri Lanka",
@@ -1573,8 +1683,8 @@ window.travel2026Data = {
     },
     {
       "id": "minneriya-kaudulla",
-      "block": "sri-nepal",
-      "dates": "2-4 ago",
+      "block": "central",
+      "dates": "25 ago - 1 sep candidato",
       "place": "Minneriya / Kaudulla",
       "country": "Sri Lanka",
       "phase": "Sri Lanka",
@@ -1617,8 +1727,8 @@ window.travel2026Data = {
     },
     {
       "id": "trincomalee",
-      "block": "sri-nepal",
-      "dates": "4-6 ago",
+      "block": "central",
+      "dates": "25 ago - 1 sep candidato",
       "place": "Trincomalee / Nilaveli",
       "country": "Sri Lanka",
       "phase": "Sri Lanka",
@@ -1660,8 +1770,8 @@ window.travel2026Data = {
     },
     {
       "id": "arugam-bay",
-      "block": "sri-nepal",
-      "dates": "ago opcional",
+      "block": "central",
+      "dates": "25 ago - 1 sep candidato",
       "place": "Arugam Bay",
       "country": "Sri Lanka",
       "phase": "Sri Lanka",
@@ -1699,8 +1809,8 @@ window.travel2026Data = {
     },
     {
       "id": "kandy",
-      "block": "sri-nepal",
-      "dates": "ago opcional",
+      "block": "central",
+      "dates": "25 ago - 1 sep candidato",
       "place": "Kandy",
       "country": "Sri Lanka",
       "phase": "Sri Lanka",
@@ -1737,8 +1847,8 @@ window.travel2026Data = {
     },
     {
       "id": "kathmandu-valley",
-      "block": "sri-nepal",
-      "dates": "solo si se cambia Sri Lanka",
+      "block": "nepal",
+      "dates": "1-5 sep",
       "place": "Katmandú / Patan / Bhaktapur",
       "country": "Nepal",
       "phase": "Nepal",
@@ -1784,8 +1894,8 @@ window.travel2026Data = {
     },
     {
       "id": "mustang-hold",
-      "block": "sri-nepal",
-      "dates": "ago solo si se arma bien",
+      "block": "nepal",
+      "dates": "fuera de este bloque",
       "place": "Upper Mustang / Lo Manthang",
       "country": "Nepal",
       "phase": "Nepal",
@@ -1825,7 +1935,7 @@ window.travel2026Data = {
     {
       "id": "tashkent",
       "block": "central",
-      "dates": "6-13 ago candidato",
+      "dates": "25 ago - 1 sep candidato",
       "place": "Tashkent",
       "country": "Uzbekistán",
       "phase": "Asia Central",
@@ -1865,7 +1975,7 @@ window.travel2026Data = {
     {
       "id": "samarkand",
       "block": "central",
-      "dates": "6-13 ago candidato",
+      "dates": "25 ago - 1 sep candidato",
       "place": "Samarcanda",
       "country": "Uzbekistán",
       "phase": "Asia Central",
@@ -1906,7 +2016,7 @@ window.travel2026Data = {
     {
       "id": "bukhara",
       "block": "central",
-      "dates": "6-13 ago candidato",
+      "dates": "25 ago - 1 sep candidato",
       "place": "Bujará",
       "country": "Uzbekistán",
       "phase": "Asia Central",
@@ -1947,7 +2057,7 @@ window.travel2026Data = {
     {
       "id": "khiva",
       "block": "central",
-      "dates": "6-13 ago candidato",
+      "dates": "25 ago - 1 sep candidato",
       "place": "Khiva",
       "country": "Uzbekistán",
       "phase": "Asia Central",
@@ -1988,7 +2098,7 @@ window.travel2026Data = {
       "id": "bishkek",
       "order": "38",
       "block": "central",
-      "dates": "6-13 ago alternativa",
+      "dates": "25 ago - 1 sep alternativa",
       "place": "Bishkek",
       "country": "Kirguistán",
       "phase": "Asia Central",
@@ -2031,7 +2141,7 @@ window.travel2026Data = {
       "id": "ala-archa",
       "order": "39",
       "block": "central",
-      "dates": "6-13 ago alternativa",
+      "dates": "25 ago - 1 sep alternativa",
       "place": "Ala Archa",
       "country": "Kirguistán",
       "phase": "Asia Central",
@@ -2069,7 +2179,7 @@ window.travel2026Data = {
       "id": "issyk-kul",
       "order": "40",
       "block": "central",
-      "dates": "6-13 ago alternativa",
+      "dates": "25 ago - 1 sep alternativa",
       "place": "Issyk-Kul / Cholpon-Ata",
       "country": "Kirguistán",
       "phase": "Asia Central",
@@ -2112,7 +2222,7 @@ window.travel2026Data = {
       "id": "karakol",
       "order": "41",
       "block": "central",
-      "dates": "6-13 ago alternativa",
+      "dates": "25 ago - 1 sep alternativa",
       "place": "Karakol",
       "country": "Kirguistán",
       "phase": "Asia Central",
@@ -2156,7 +2266,7 @@ window.travel2026Data = {
       "id": "altyn-arashan",
       "order": "42",
       "block": "central",
-      "dates": "6-13 ago alternativa",
+      "dates": "25 ago - 1 sep alternativa",
       "place": "Altyn-Arashan hot springs / Ala-Kul",
       "country": "Kirguistán",
       "phase": "Asia Central",
@@ -2200,7 +2310,7 @@ window.travel2026Data = {
       "id": "ak-suu-jeti-oguz",
       "order": "41b",
       "block": "central",
-      "dates": "6-13 ago alternativa",
+      "dates": "25 ago - 1 sep alternativa",
       "place": "Ak-Suu / Jeti-Oguz hot springs",
       "country": "Kirguistán",
       "phase": "Asia Central",
@@ -2240,7 +2350,7 @@ window.travel2026Data = {
       "id": "song-kul",
       "order": "43",
       "block": "central",
-      "dates": "6-13 ago alternativa",
+      "dates": "25 ago - 1 sep alternativa",
       "place": "Song-Kul",
       "country": "Kirguistán",
       "phase": "Asia Central",
@@ -2280,7 +2390,7 @@ window.travel2026Data = {
       "id": "osh",
       "order": "44",
       "block": "central",
-      "dates": "6-13 ago alternativa",
+      "dates": "25 ago - 1 sep alternativa",
       "place": "Osh",
       "country": "Kirguistán",
       "phase": "Asia Central",
@@ -2319,7 +2429,7 @@ window.travel2026Data = {
       "id": "almaty",
       "order": "45",
       "block": "central",
-      "dates": "6-13 ago alternativa",
+      "dates": "25 ago - 1 sep alternativa",
       "place": "Almaty",
       "country": "Kazajistán",
       "phase": "Asia Central",
@@ -2357,7 +2467,7 @@ window.travel2026Data = {
       "id": "dunhuang",
       "order": "46",
       "block": "china",
-      "dates": "13-20 ago candidato",
+      "dates": "5-13 sep candidato",
       "place": "Dunhuang",
       "country": "China",
       "phase": "China",
@@ -2401,7 +2511,7 @@ window.travel2026Data = {
       "id": "zhangye",
       "order": "47",
       "block": "china",
-      "dates": "13-20 ago candidato",
+      "dates": "5-13 sep candidato",
       "place": "Zhangye",
       "country": "China",
       "phase": "China",
@@ -2439,7 +2549,7 @@ window.travel2026Data = {
       "id": "xian",
       "order": "48",
       "block": "china",
-      "dates": "13-20 ago candidato",
+      "dates": "5-13 sep candidato",
       "place": "Xi'an",
       "country": "China",
       "phase": "China",
@@ -2478,7 +2588,7 @@ window.travel2026Data = {
       "id": "chengdu",
       "order": "49",
       "block": "china",
-      "dates": "13-20 ago candidato",
+      "dates": "5-13 sep candidato",
       "place": "Chengdu",
       "country": "China",
       "phase": "China",
@@ -2523,7 +2633,7 @@ window.travel2026Data = {
       "id": "emei-leshan",
       "order": "50",
       "block": "china",
-      "dates": "13-20 ago candidato",
+      "dates": "5-13 sep candidato",
       "place": "Emei Shan / Leshan",
       "country": "China",
       "phase": "China",
@@ -2562,7 +2672,7 @@ window.travel2026Data = {
       "id": "dali",
       "order": "51",
       "block": "china",
-      "dates": "13-20 ago alternativa Yunnan",
+      "dates": "5-13 sep alternativa Yunnan",
       "place": "Dali",
       "country": "China",
       "phase": "China",
@@ -2601,7 +2711,7 @@ window.travel2026Data = {
       "id": "lijiang-tiger",
       "order": "52",
       "block": "china",
-      "dates": "13-20 ago alternativa Yunnan",
+      "dates": "5-13 sep alternativa Yunnan",
       "place": "Lijiang / Tiger Leaping Gorge",
       "country": "China",
       "phase": "China",
@@ -2644,7 +2754,7 @@ window.travel2026Data = {
       "id": "shangri-la",
       "order": "53",
       "block": "china",
-      "dates": "13-20 ago alternativa Yunnan",
+      "dates": "5-13 sep alternativa Yunnan",
       "place": "Shangri-La / Deqen",
       "country": "China",
       "phase": "China",
@@ -2682,7 +2792,7 @@ window.travel2026Data = {
     {
       "id": "seoul",
       "block": "korea-taiwan",
-      "dates": "20-24 ago candidato",
+      "dates": "13-17 sep candidato",
       "place": "Seúl",
       "country": "Corea del Sur",
       "phase": "Corea",
@@ -2729,7 +2839,7 @@ window.travel2026Data = {
     {
       "id": "busan-gyeongju",
       "block": "korea-taiwan",
-      "dates": "20-27 ago opcional",
+      "dates": "13-21 sep opcional",
       "place": "Busan / Gyeongju",
       "country": "Corea del Sur",
       "phase": "Corea",
@@ -2770,7 +2880,7 @@ window.travel2026Data = {
     {
       "id": "taipei-sep",
       "block": "korea-taiwan",
-      "dates": "24-27 ago candidato",
+      "dates": "17-21 sep candidato",
       "place": "Taipéi",
       "country": "Taiwán",
       "phase": "Taiwán",
@@ -2815,7 +2925,7 @@ window.travel2026Data = {
       "id": "beitou-hot-springs",
       "order": "55b",
       "block": "korea-taiwan",
-      "dates": "20-27 ago buffer",
+      "dates": "13-21 sep buffer",
       "place": "Beitou / Xinbeitou hot springs",
       "country": "Taiwán",
       "phase": "Taiwán",
@@ -2857,7 +2967,7 @@ window.travel2026Data = {
     {
       "id": "tainan-taiwan",
       "block": "korea-taiwan",
-      "dates": "20-27 ago opcional",
+      "dates": "13-21 sep opcional",
       "place": "Tainan / norte de Taiwán",
       "country": "Taiwán",
       "phase": "Taiwán",
@@ -2898,7 +3008,7 @@ window.travel2026Data = {
       "id": "taitung-hot-springs-hold",
       "order": "56b",
       "block": "korea-taiwan",
-      "dates": "20-27 ago solo con clima",
+      "dates": "13-21 sep solo con clima",
       "place": "Taitung hot springs: Lisong / Zhaori",
       "country": "Taiwán",
       "phase": "Taiwán",
@@ -2946,7 +3056,7 @@ window.travel2026Data = {
       "id": "tokyo",
       "order": "58",
       "block": "japan",
-      "dates": "fin ago / sep",
+      "dates": "fin sep",
       "place": "Tokio",
       "country": "Japón",
       "phase": "Japón",
@@ -3479,7 +3589,7 @@ window.travel2026Data = {
       "id": "san-francisco",
       "order": "81",
       "block": "west-us",
-      "dates": "20-25 oct",
+      "dates": "6-9 nov",
       "place": "San Francisco",
       "country": "Estados Unidos",
       "phase": "EEUU",
@@ -3517,7 +3627,7 @@ window.travel2026Data = {
       "id": "los-angeles",
       "order": "82",
       "block": "west-us",
-      "dates": "25-30 oct",
+      "dates": "9-12 nov",
       "place": "Los Ángeles",
       "country": "Estados Unidos",
       "phase": "EEUU",
@@ -3593,7 +3703,7 @@ window.travel2026Data = {
       "id": "mexico-city",
       "order": "91",
       "block": "latam-return",
-      "dates": "30 oct - 8 nov",
+      "dates": "12-17 nov",
       "place": "Ciudad de México",
       "country": "México",
       "phase": "LatAm",
@@ -3631,7 +3741,7 @@ window.travel2026Data = {
       "id": "lima",
       "order": "92",
       "block": "latam-return",
-      "dates": "8-17 nov",
+      "dates": "17-23 nov",
       "place": "Lima",
       "country": "Perú",
       "phase": "LatAm",
@@ -3669,7 +3779,7 @@ window.travel2026Data = {
       "id": "buenos-aires-return",
       "order": "93",
       "block": "latam-return",
-      "dates": "17 nov - 2 dic",
+      "dates": "23 nov - 2 dic",
       "place": "Buenos Aires",
       "country": "Argentina",
       "phase": "LatAm",
@@ -4078,23 +4188,23 @@ window.travel2026Data = {
       {
         "id": "lean",
         "label": "Controlado",
-        "total": 22600,
-        "remaining": 20490,
-        "note": "Versión controlada: Asia compacta, Japón medido, EEUU con alojamiento gratis parcial, LatAm barato y pocas compras/experiencias grandes."
+        "total": 22000,
+        "remaining": 19890,
+        "note": "Versión controlada: Grecia medida, semana comodín resuelta por precio, Japón largo pero cuidado, EEUU breve y LatAm barato."
       },
       {
         "id": "realistic",
         "label": "Ruta completa",
-        "total": 27900,
-        "remaining": 25790,
-        "note": "Ruta hasta el 2 de diciembre con Indonesia extendida, EEUU en diez noches y LatAm absorbiendo el ajuste."
+        "total": 29000,
+        "remaining": 26890,
+        "note": "Ruta hasta el 2 de diciembre con Indonesia extendida, Grecia en agosto, Japón largo, EEUU breve y veinte noches de regreso por LatAm."
       },
       {
         "id": "high",
         "label": "Me dejé llevar",
-        "total": 52300,
-        "remaining": 50190,
-        "note": "Techo si EEUU/LatAm se vuelven caros, Japón cómodo, vuelos tardíos y más experiencias especiales."
+        "total": 65000,
+        "remaining": 62890,
+        "note": "Techo si Grecia y los vuelos intercontinentales se compran tarde, Japón se vuelve cómodo y se suman experiencias especiales."
       }
     ],
     "optionalAddOns": [],
@@ -4123,7 +4233,7 @@ window.travel2026Data = {
       },
       {
         "block": "indonesia",
-        "nights": 18,
+        "nights": 24,
         "daily": {
           "low": 50,
           "realistic": 65,
@@ -4135,31 +4245,31 @@ window.travel2026Data = {
           "high": 2500
         },
         "total": {
-          "low": 1500,
-          "realistic": 2170,
-          "high": 5300
+          "low": 1700,
+          "realistic": 2560,
+          "high": 5860
         },
-        "note": "El día cubre bases cómodas en Bali/Lombok. Extras reservan Open Water, Rinjani y Komodo; si alguno cae, el bloque baja."
+        "note": "Veinticuatro noches para Lombok, Rinjani, Komodo/Flores y Bali. Extras reservan Open Water, Rinjani y Komodo; si alguno cae, el bloque baja."
       },
       {
-        "block": "sri-nepal",
-        "nights": 5,
+        "block": "greece",
+        "nights": 18,
         "daily": {
-          "low": 55,
-          "realistic": 70,
-          "high": 130
+          "low": 90,
+          "realistic": 125,
+          "high": 220
         },
         "extras": {
           "low": 150,
-          "realistic": 250,
-          "high": 800
+          "realistic": 300,
+          "high": 900
         },
         "total": {
-          "low": 425,
-          "realistic": 600,
-          "high": 1450
+          "low": 1770,
+          "realistic": 2550,
+          "high": 4860
         },
-        "note": "Sri Lanka mini: entradas, una experiencia fuerte y margen mínimo. Choferes/trenes quedan en traslados, no en extras."
+        "note": "Grecia en agosto: alojamiento privado económico, comida y una base insular. Ferries y vuelos quedan en traslados."
       },
       {
         "block": "central",
@@ -4179,11 +4289,31 @@ window.travel2026Data = {
           "realistic": 1045,
           "high": 3060
         },
-        "note": "Nepal/Uzbekistán/Kirguistán en una semana es solo bloque de decisión. Extras para una experiencia fuerte; transfers quedan en traslados."
+        "note": "Semana para elegir Uzbekistán, Kirguistán o Sri Lanka. Extras para una experiencia fuerte; traslados quedan separados."
+      },
+      {
+        "block": "nepal",
+        "nights": 4,
+        "daily": {
+          "low": 55,
+          "realistic": 70,
+          "high": 130
+        },
+        "extras": {
+          "low": 100,
+          "realistic": 150,
+          "high": 600
+        },
+        "total": {
+          "low": 320,
+          "realistic": 430,
+          "high": 1120
+        },
+        "note": "Nepal breve y cultural: valle de Katmandú, entradas y una práctica seria si aparece. No presupone trekking grande."
       },
       {
         "block": "china",
-        "nights": 7,
+        "nights": 8,
         "daily": {
           "low": 65,
           "realistic": 85,
@@ -4195,15 +4325,15 @@ window.travel2026Data = {
           "high": 900
         },
         "total": {
-          "low": 655,
-          "realistic": 845,
-          "high": 2090
+          "low": 720,
+          "realistic": 930,
+          "high": 2260
         },
         "note": "China compacto: entradas, pandas, Emei/Leshan o té serio. Trenes y cambios de ciudad quedan en traslados."
       },
       {
         "block": "korea-taiwan",
-        "nights": 7,
+        "nights": 8,
         "daily": {
           "low": 90,
           "realistic": 115,
@@ -4215,16 +4345,16 @@ window.travel2026Data = {
           "high": 700
         },
         "total": {
-          "low": 780,
-          "realistic": 1005,
-          "high": 2240
+          "low": 870,
+          "realistic": 1120,
+          "high": 2460
         },
         "optional": false,
         "note": "Corea/Taiwán compacto: extras para termas, museos, temple stay o alguna salida concreta; comida/cafés quedan en día."
       },
       {
         "block": "japan",
-        "nights": 54,
+        "nights": 46,
         "daily": {
           "low": 95,
           "realistic": 110,
@@ -4236,15 +4366,15 @@ window.travel2026Data = {
           "high": 2500
         },
         "total": {
-          "low": 5630,
-          "realistic": 6540,
-          "high": 14380
+          "low": 4870,
+          "realistic": 5660,
+          "high": 12620
         },
         "note": "Japón: extras para shukubo, onsen/ryokan puntual, museos y alguna experiencia especial. El día cubre la base larga."
       },
       {
         "block": "west-us",
-        "nights": 10,
+        "nights": 6,
         "daily": {
           "low": 95,
           "realistic": 135,
@@ -4256,15 +4386,15 @@ window.travel2026Data = {
           "high": 1200
         },
         "total": {
-          "low": 1150,
-          "realistic": 1600,
-          "high": 3800
+          "low": 770,
+          "realistic": 1060,
+          "high": 2760
         },
-        "note": "EEUU oeste: promedio bajado porque probablemente una semana no paga alojamiento. Extras para museos/parques puntuales."
+        "note": "EEUU oeste breve: promedio bajado porque probablemente no paga alojamiento. Extras para museos o una salida puntual."
       },
       {
         "block": "latam-return",
-        "nights": 33,
+        "nights": 20,
         "daily": {
           "low": 60,
           "realistic": 90,
@@ -4276,11 +4406,11 @@ window.travel2026Data = {
           "high": 1200
         },
         "total": {
-          "low": 2230,
-          "realistic": 3370,
-          "high": 6810
+          "low": 1450,
+          "realistic": 2200,
+          "high": 4600
         },
-        "note": "LatAm regreso largo: más días para bajar hacia Uruguay. Extras mínimos para algún tour/comida especial; el resto queda en día."
+        "note": "Veinte noches para bajar hacia Uruguay. Extras mínimos para algún tour o comida especial; el resto queda en día."
       }
     ],
     "transportBudgets": [
@@ -4441,13 +4571,13 @@ window.travel2026Data = {
     "assumptions": [
       "Perfil real observado: alojamiento privado económico, comida/cafés elegidos, transporte local cómodo y experiencias buenas cuando valen la pena.",
       "Vietnam/Camboya sale del itinerario activo; sus dossiers quedan guardados para recuperar si cambia la ruta.",
-      "Tailandia termina el 14 de julio; Indonesia queda en 18 noches con entrada confirmada por Lombok, Komodo como ancla y Amed/PADI como opción posterior.",
-      "Sri Lanka queda en cinco noches; Nepal/Uzbekistán/Kirguistán, China y Corea/Taiwán quedan en una semana cada uno.",
-      "Japón mantiene 54 noches; EEUU oeste queda fijo en 10 y LatAm usa las 33 noches restantes hasta el 2 de diciembre.",
+      "Tailandia termina el 14 de julio; Indonesia queda en 24 noches con entrada confirmada por Lombok, Komodo como ancla y el resto abierto entre Flores y Bali.",
+      "Grecia entra con 18 noches. Uzbekistán, Kirguistán y Sri Lanka comparten una semana de decisión; Nepal queda en 4 noches, China y Corea/Taiwán en 8 cada uno.",
+      "Japón mantiene 46 noches; EEUU oeste queda en 6 y LatAm usa las 20 noches restantes hasta el 2 de diciembre.",
       "Modelo recalibrado con Tailandia como señal real: apuntar a día normal cómodo, no lujo; extras y traslados solo cuando son costos realmente excepcionales.",
       "Extras cubre solo costos excepcionales: entradas/tours/guías/permisos/retiros puntuales, Komodo, safari, WNG/montaña, shukubo/onsen o museos especiales. Comida, cafés, transporte local y vida normal quedan en día.",
       "Seguro, salud, vacunas, pasaportes, visas/eSIM y margen de cambios quedan dentro de un único buffer de $2.000; lo ya gastado se muestra en verde.",
-      "Drivers principales a vigilar: Komodo, Sri Lanka safari, WNG/Kirguistán, Koyasan/Kumano/onsen, vuelos transpacíficos y EEUU oeste."
+      "Drivers principales a vigilar: Komodo, Grecia en agosto, la conectividad del bloque comodín, Koyasan/Kumano/onsen y los vuelos intercontinentales."
     ],
     "sources": [
       [
@@ -4555,28 +4685,36 @@ window.travel2026Data = {
         "note": "Incluye el vuelo Bangkok-Singapur-Lombok ya comprado y reserva margen para barco/vuelo a Labuan Bajo, ferries y traslados internos; Komodo queda en extras."
       },
       {
-        "block": "sri-nepal",
-        "label": "Indonesia → Sri Lanka + internos",
-        "low": 350,
-        "realistic": 500,
-        "high": 1300,
-        "note": "Incluye salto a Colombo y traslados internos mínimos. El bloque corto solo tiene sentido si los vuelos no castigan demasiado."
+        "block": "greece",
+        "label": "Indonesia → Grecia + internos",
+        "low": 650,
+        "realistic": 900,
+        "high": 1800,
+        "note": "Incluye el salto Indonesia-Grecia y traslados internos o ferries de una ruta concentrada. Agosto exige comprar con margen."
       },
       {
         "block": "central",
-        "label": "Sri Lanka → Nepal/Asia Central + trenes/transfers",
-        "low": 600,
-        "realistic": 850,
-        "high": 2300,
-        "note": "Incluye salto complejo y traslados de montaña/Silk Road. En una semana, la logística define qué entra de verdad."
+        "label": "Grecia → semana comodín + internos",
+        "low": 550,
+        "realistic": 800,
+        "high": 2000,
+        "note": "Incluye la entrada desde Grecia y movimientos internos del país elegido. La opción concreta puede cambiar mucho el precio."
+      },
+      {
+        "block": "nepal",
+        "label": "Semana comodín → Nepal + internos",
+        "low": 250,
+        "realistic": 350,
+        "high": 1000,
+        "note": "Vuelo regional y movimientos mínimos por el valle de Katmandú; deja margen por conexiones y monzón."
       },
       {
         "block": "china",
-        "label": "Asia Central → China + trenes largos",
+        "label": "Nepal → China + trenes",
         "low": 300,
-        "realistic": 400,
-        "high": 1200,
-        "note": "Base para China compacto con trenes eficientes. Chengdu/Emei o cambios de región suben la logística."
+        "realistic": 450,
+        "high": 1300,
+        "note": "Entrada desde Nepal y base para China compacto con trenes eficientes. Los cambios de región suben la logística."
       },
       {
         "block": "korea-taiwan",
@@ -4828,9 +4966,9 @@ window.travel2026Data = {
       "title": "Minneriya / Kaudulla",
       "status": "mejor que santuario",
       "when": "Sri Lanka",
-      "primaryBlock": "sri-nepal",
+      "primaryBlock": "central",
       "blocks": [
-        "sri-nepal"
+        "central"
       ],
       "fit": "Si Sri Lanka entra, ver elefantes salvajes desde Sigiriya/Habarana puede ser más potente y ético que un santuario en Tailandia.",
       "decision": "Comparar Minneriya y Kaudulla según movimiento real de manadas; Udawalawe solo si cambia mucho la ruta.",
@@ -4856,9 +4994,9 @@ window.travel2026Data = {
       "title": "Boudha / monasterios",
       "status": "si entra Nepal",
       "when": "Katmandú",
-      "primaryBlock": "removed",
+      "primaryBlock": "nepal",
       "blocks": [
-        "removed"
+        "nepal"
       ],
       "fit": "Nepal en monzón no es trekking clásico, pero puede funcionar como bloque corto de budismo tibetano y monasterios.",
       "decision": "No venderlo como Himalaya grande; usarlo solo si suma profundidad espiritual.",
