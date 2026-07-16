@@ -1,12 +1,49 @@
-scope,column,amount_usd,status,last_updated
-Ida,Día,84.73,registrado,2026-07-16
-Ida,Traslados,1140.00,registrado,2026-07-16
-Ida,Extras,70.53,registrado,2026-07-16
-Tailandia,Día,2012.05,cerrado,2026-07-16
-Tailandia,Traslados,48.05,cerrado,2026-07-16
-Tailandia,Extras,234.27,cerrado,2026-07-16
-Indonesia,Día,351.86,parcial,2026-07-16
-Indonesia,Traslados,210.97,parcial,2026-07-16
-Indonesia,Extras,0.00,parcial,2026-07-16
-Buffer,Extras,106.75,registrado,2026-07-16
-Total,Bloque,4259.21,registrado,2026-07-16
+date,scope,column,group,detail,amount_usd,status
+,Ida,Traslados,Montevideo → Buenos Aires,,50.00,cerrado
+,Ida,Traslados,Buenos Aires → Chiang Mai,,1090.00,cerrado
+2026-06-22,Ida,Día,Comida Buenos Aires antes de volar,MERPAGO.CONFITERIALA,9.15,conciliado
+2026-06-22,Ida,Día,Comida Buenos Aires antes de volar,MERPAGO.SALON1923,5.58,conciliado
+2026-06-22,Ida,Día,Cena salida,,40.00,pendiente-conciliar
+2026-06-22,Ida,Día,Alojamiento Buenos Aires,,30.00,pendiente-conciliar
+2026-06-22,Ida,Extras,Farmacias viaje Buenos Aires/Ginebra,Farmacia Vassallo,22.58,conciliado
+2026-06-22,Ida,Extras,Farmacias viaje Buenos Aires/Ginebra,Farmacity,29.83,conciliado
+2026-06-22,Ida,Extras,Farmacias viaje Buenos Aires/Ginebra,Pharmacie Principale Geneve,18.12,conciliado
+2026-06-25,Tailandia,Día,Tailandia junio,"Heuan Pak-Dee Chiang Mai, 4 noches",75.07,conciliado
+2026-06-25,Tailandia,Día,Tailandia junio,Cafés/comidas junio,68.75,conciliado
+2026-06-25,Tailandia,Día,Tailandia junio,Grab/local junio,18.79,conciliado
+2026-06-25,Tailandia,Día,Tailandia junio,Direct Minimal,9.69,conciliado
+2026-06-25,Tailandia,Día,Tailandia junio,"Moon and Sun Chiang Rai, 1 noche",11.97,conciliado
+2026-06-25,Tailandia,Día,Cash cambiado a baht,,300.00,cash-envelope
+2026-06-25,Tailandia,Día,Cash EUR cambiado a baht,,68.30,cash-envelope
+2026-07-02,Tailandia,Día,Cash remanente en baht,,-50.00,remanente
+2026-06-26,Tailandia,Día,2C2P probable Grab/Bolt,2C2P 26/06,0.90,conciliado
+2026-06-26,Tailandia,Día,2C2P probable Grab/Bolt,2C2P 26/06,4.77,conciliado
+2026-06-26,Tailandia,Día,2C2P probable Grab/Bolt,2C2P 27/06,1.21,conciliado
+2026-06-26,Tailandia,Día,2C2P probable Grab/Bolt,2C2P 29/06,1.92,conciliado
+2026-06-26,Tailandia,Día,2C2P probable Grab/Bolt,2C2P 29/06,1.64,conciliado
+2026-06-26,Tailandia,Día,2C2P probable Grab/Bolt,2C2P 29/06 tardío,2.01,conciliado
+2026-06-26,Tailandia,Día,2C2P probable Grab/Bolt,2C2P 30/06 tardío,1.93,conciliado
+2026-06-26,Tailandia,Día,2C2P probable Grab/Bolt,2C2P 30/06 tardío,1.93,conciliado
+2026-06-29,Tailandia,Extras,Thai Akha Kitchen,,41.44,conciliado
+2026-06-30,Tailandia,Traslados,Nok Air CEI-DMK,,48.05,conciliado
+2026-07-01,Tailandia,Día,"Pho Place Bangkok, 5 noches",,110.71,conciliado
+2026-07-02,Tailandia,Día,Tailandia julio: vida diaria y efectivo,Retiros de efectivo,769.27,conciliado
+2026-07-02,Tailandia,Día,Tailandia julio: vida diaria y efectivo,"Grab, Bolt y transporte local",157.71,conciliado
+2026-07-02,Tailandia,Día,Tailandia julio: vida diaria y efectivo,Pho Place: noches adicionales,116.56,conciliado
+2026-07-02,Tailandia,Día,Tailandia julio: vida diaria y efectivo,"Comida, cafés y noche",194.12,conciliado
+2026-07-02,Tailandia,Día,Tailandia julio: vida diaria y efectivo,"Compras cotidianas, salud y ropa",128.78,conciliado
+2026-07-02,Tailandia,Día,Tailandia julio: vida diaria y efectivo,Comisiones ATM,23.07,conciliado
+2026-07-02,Tailandia,Día,Tailandia julio: vida diaria y efectivo,Reintegros,-7.05,conciliado
+2026-07-02,Tailandia,Extras,Tailandia julio: experiencias y equipo,"Grand Palace, Ancient City, Ayutthaya y Muay Thai",90.83,conciliado
+2026-07-02,Tailandia,Extras,Tailandia julio: experiencias y equipo,Yunomori Onsen,40.28,conciliado
+2026-07-02,Tailandia,Extras,Tailandia julio: experiencias y equipo,Accesorio Zoom Camera,61.72,conciliado
+2026-07-12,Indonesia,Traslados,Booking.com / Scoot BKK-SIN-LOP,,210.97,conciliado
+2026-07-14,Indonesia,Día,Indonesia julio: llegada y Gili Air,"Tipsea Turtle Gili Air, 3 noches",96.42,pendiente-conciliar
+2026-07-14,Indonesia,Día,Indonesia julio: llegada y Gili Air,Retiro de efectivo Lombok,175.36,pendiente-conciliar
+2026-07-14,Indonesia,Día,Indonesia julio: llegada y Gili Air,Comisión ATM Lombok,5.26,pendiente-conciliar
+2026-07-14,Indonesia,Día,Indonesia julio: llegada y Gili Air,Guardian Singapur en tránsito,28.55,pendiente-conciliar
+2026-07-14,Indonesia,Día,Indonesia julio: llegada y Gili Air,Comida y cafés Lombok/Gili,27.76,pendiente-conciliar
+2026-07-14,Indonesia,Día,Indonesia julio: llegada y Gili Air,Compras diarias sin descriptor claro,18.51,pendiente-conciliar
+2026-06-19,Buffer,Extras,Permiso internacional de conducir,,93.00,cerrado
+2026-07-13,Buffer,Extras,Comisiones bancarias sin país atribuible,Comisión depósito ABITAB,11.85,pendiente-conciliar
+2026-07-13,Buffer,Extras,Comisiones bancarias sin país atribuible,Comisión transferencia Tequendama,1.90,pendiente-conciliar
