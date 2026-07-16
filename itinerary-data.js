@@ -3844,10 +3844,10 @@ window.travel2026Data = {
     }
   ],
   "budget": {
-    "updated": "2026-07-16",
+    "updated": "2026-07-17",
     "currency": "USD",
     "scope": "Estimación 25 junio - 2 diciembre 2026: Asia compactada, Japón adelantado, cierre EEUU oeste y LatAm hacia Uruguay.",
-    "summary": "Presupuesto ruta completa hasta el 2 de diciembre: alrededor de $29.500, con Tailandia cerrada en gasto real, 24 noches en Indonesia y EEUU limitado a 6 noches.",
+    "summary": "Presupuesto realista de la ruta completa hasta el 2 de diciembre: alrededor de $31.500, calibrado con el perfil de gasto real de Tailandia. $29.500 queda como escenario controlado y $32.500 como techo prudente.",
     "fixedPaid": [
       {
         "label": "Montevideo → Buenos Aires",
@@ -4216,23 +4216,23 @@ window.travel2026Data = {
       {
         "id": "lean",
         "label": "Controlado",
-        "total": 22000,
-        "remaining": 17741,
-        "note": "Versión controlada: Grecia medida, semana comodín resuelta por precio, Japón largo pero cuidado, EEUU breve y LatAm barato."
+        "total": 29500,
+        "remaining": 25241,
+        "note": "Posible con Uzbekistán o Sri Lanka baratos, Grecia compartida, Japón muy cuidado, EEUU sin alojamiento y pocas compras no esenciales."
       },
       {
         "id": "realistic",
         "label": "Ruta completa",
-        "total": 29500,
-        "remaining": 25241,
-        "note": "Ruta hasta el 2 de diciembre con Indonesia extendida, Grecia en agosto, Japón largo, EEUU breve y veinte noches de regreso por LatAm."
+        "total": 31500,
+        "remaining": 27241,
+        "note": "Estimación central ajustada al gasto observado: alojamiento económico, vida diaria mid-range, transporte cómodo y experiencias selectivas."
       },
       {
         "id": "high",
-        "label": "Me dejé llevar",
-        "total": 65000,
-        "remaining": 60741,
-        "note": "Techo si Grecia y los vuelos intercontinentales se compran tarde, Japón se vuelve cómodo y se suman experiencias especiales."
+        "label": "Techo prudente",
+        "total": 32500,
+        "remaining": 28241,
+        "note": "Margen para Kirguistán guiado, algo de sobrecosto en Grecia o Japón y variación de vuelos. Cámara y lentes siguen excluidos."
       }
     ],
     "optionalAddOns": [],
@@ -4265,78 +4265,78 @@ window.travel2026Data = {
         "nights": 24,
         "daily": {
           "low": 50,
-          "realistic": 65,
+          "realistic": 70,
           "high": 140
         },
         "extras": {
           "low": 500,
-          "realistic": 1000,
+          "realistic": 700,
           "high": 2500
         },
         "total": {
           "low": 1700,
-          "realistic": 2560,
+          "realistic": 2380,
           "high": 5860
         },
         "paid": 351.86,
-        "note": "Veinticuatro noches para Lombok, Rinjani, Komodo/Flores y Bali. Extras reservan Open Water, Rinjani y Komodo; si alguno cae, el bloque baja."
+        "note": "Veinticuatro noches para Lombok, Rinjani, Komodo/Flores y Bali. Extras cubren Rinjani, Komodo y una prueba de buceo; una certificación completa se agregaría aparte."
       },
       {
         "block": "greece",
         "nights": 18,
         "daily": {
           "low": 90,
-          "realistic": 125,
+          "realistic": 120,
           "high": 220
         },
         "extras": {
           "low": 150,
-          "realistic": 300,
+          "realistic": 350,
           "high": 900
         },
         "total": {
           "low": 1770,
-          "realistic": 2550,
+          "realistic": 2510,
           "high": 4860
         },
-        "note": "Grecia en agosto: alojamiento privado económico, comida y una base insular. Ferries y vuelos quedan en traslados."
+        "note": "Grecia en agosto con alojamiento compartido y conocimiento local. Sin compartir habitación, este bloque puede subir entre $450 y $990."
       },
       {
         "block": "central",
         "nights": 7,
         "daily": {
           "low": 65,
-          "realistic": 85,
+          "realistic": 90,
           "high": 180
         },
         "extras": {
           "low": 300,
-          "realistic": 450,
+          "realistic": 600,
           "high": 1800
         },
         "total": {
           "low": 755,
-          "realistic": 1045,
+          "realistic": 1230,
           "high": 3060
         },
-        "note": "Semana para elegir Uzbekistán, Kirguistán o Sri Lanka. Extras para una experiencia fuerte; traslados quedan separados."
+        "note": "El caso realista usa Kirguistán independiente con montaña/guía. Elegir Uzbekistán urbano-cultural puede bajar este bloque unos $655 incluyendo traslados."
       },
       {
         "block": "nepal",
         "nights": 4,
         "daily": {
           "low": 55,
-          "realistic": 70,
+          "realistic": 65,
           "high": 130
         },
         "extras": {
           "low": 100,
-          "realistic": 150,
+          "realistic": 120,
           "high": 600
         },
         "total": {
           "low": 320,
-          "realistic": 430,
+          "realistic": 380,
           "high": 1120
         },
         "note": "Nepal breve y cultural: valle de Katmandú, entradas y una práctica seria si aparece. No presupone trekking grande."
@@ -4346,7 +4346,7 @@ window.travel2026Data = {
         "nights": 8,
         "daily": {
           "low": 65,
-          "realistic": 85,
+          "realistic": 90,
           "high": 170
         },
         "extras": {
@@ -4356,7 +4356,7 @@ window.travel2026Data = {
         },
         "total": {
           "low": 720,
-          "realistic": 930,
+          "realistic": 970,
           "high": 2260
         },
         "note": "China compacto: entradas, pandas, Emei/Leshan o té serio. Trenes y cambios de ciudad quedan en traslados."
@@ -4366,17 +4366,17 @@ window.travel2026Data = {
         "nights": 8,
         "daily": {
           "low": 90,
-          "realistic": 115,
+          "realistic": 125,
           "high": 220
         },
         "extras": {
           "low": 150,
-          "realistic": 200,
+          "realistic": 300,
           "high": 700
         },
         "total": {
           "low": 870,
-          "realistic": 1120,
+          "realistic": 1300,
           "high": 2460
         },
         "optional": false,
@@ -4387,27 +4387,27 @@ window.travel2026Data = {
         "nights": 46,
         "daily": {
           "low": 95,
-          "realistic": 110,
+          "realistic": 135,
           "high": 220
         },
         "extras": {
           "low": 500,
-          "realistic": 600,
+          "realistic": 850,
           "high": 2500
         },
         "total": {
           "low": 4870,
-          "realistic": 5660,
+          "realistic": 7060,
           "high": 12620
         },
-        "note": "Japón: extras para shukubo, onsen/ryokan puntual, museos y alguna experiencia especial. El día cubre la base larga."
+        "note": "Japón ajustado al perfil real: habitación privada, cafés/comidas elegidas y base larga. Extras cubren shukubo, onsen/ryokan puntual, museos y experiencias especiales."
       },
       {
         "block": "west-us",
         "nights": 6,
         "daily": {
           "low": 95,
-          "realistic": 135,
+          "realistic": 115,
           "high": 260
         },
         "extras": {
@@ -4417,7 +4417,7 @@ window.travel2026Data = {
         },
         "total": {
           "low": 770,
-          "realistic": 1060,
+          "realistic": 940,
           "high": 2760
         },
         "note": "EEUU oeste breve: promedio bajado porque probablemente no paga alojamiento. Extras para museos o una salida puntual."
@@ -4427,7 +4427,7 @@ window.travel2026Data = {
         "nights": 20,
         "daily": {
           "low": 60,
-          "realistic": 90,
+          "realistic": 105,
           "high": 170
         },
         "extras": {
@@ -4437,17 +4437,17 @@ window.travel2026Data = {
         },
         "total": {
           "low": 1450,
-          "realistic": 2200,
+          "realistic": 2500,
           "high": 4600
         },
-        "note": "Veinte noches para bajar hacia Uruguay. Extras mínimos para algún tour o comida especial; el resto queda en día."
+        "note": "Veinte noches para bajar hacia Uruguay con habitación privada y ritmo móvil. El promedio admite países baratos y otros más caros; Extras quedan para tours o comidas especiales."
       }
     ],
     "transportBudgets": [
       {
         "label": "Buffer",
         "low": 2000,
-        "realistic": 2000,
+        "realistic": 2350,
         "high": 6000,
         "paid": 106.75
       }
@@ -4709,16 +4709,16 @@ window.travel2026Data = {
         "block": "indonesia",
         "label": "Entrada Indonesia + vuelos/ferries internos",
         "low": 350,
-        "realistic": 700,
+        "realistic": 550,
         "high": 1400,
         "paid": 210.97,
-        "note": "Incluye el vuelo Bangkok-Singapur-Lombok conciliado y reserva margen para ferries y traslados internos; Komodo queda en extras."
+        "note": "Incluye el vuelo Bangkok-Singapur-Lombok conciliado, ferries y vuelos internos comprados con margen; Komodo queda en extras."
       },
       {
         "block": "greece",
         "label": "Indonesia → Grecia + internos",
         "low": 650,
-        "realistic": 900,
+        "realistic": 800,
         "high": 1800,
         "note": "Incluye el salto Indonesia-Grecia y traslados internos o ferries de una ruta concentrada. Agosto exige comprar con margen."
       },
@@ -4726,23 +4726,23 @@ window.travel2026Data = {
         "block": "central",
         "label": "Grecia → semana comodín + internos",
         "low": 550,
-        "realistic": 800,
+        "realistic": 650,
         "high": 2000,
-        "note": "Incluye la entrada desde Grecia y movimientos internos del país elegido. La opción concreta puede cambiar mucho el precio."
+        "note": "Caso central para Kirguistán independiente; Uzbekistán puede ser más barato y un tour/4×4 en Kirguistán más caro."
       },
       {
         "block": "nepal",
         "label": "Semana comodín → Nepal + internos",
         "low": 250,
-        "realistic": 350,
+        "realistic": 500,
         "high": 1000,
-        "note": "Vuelo regional y movimientos mínimos por el valle de Katmandú; deja margen por conexiones y monzón."
+        "note": "El vuelo desde Asia Central es el riesgo principal; incluye además movimientos mínimos por el valle de Katmandú."
       },
       {
         "block": "china",
         "label": "Nepal → China + trenes",
         "low": 300,
-        "realistic": 450,
+        "realistic": 500,
         "high": 1300,
         "note": "Entrada desde Nepal y base para China compacto con trenes eficientes. Los cambios de región suben la logística."
       },
@@ -4750,7 +4750,7 @@ window.travel2026Data = {
         "block": "korea-taiwan",
         "label": "China → Corea → Taiwán + traslados",
         "low": 300,
-        "realistic": 400,
+        "realistic": 450,
         "high": 1200,
         "note": "Dos saltos regionales más traslados urbanos. Se mantiene razonable si se compra sin esperar al último momento."
       },
@@ -4774,7 +4774,7 @@ window.travel2026Data = {
         "block": "latam-return",
         "label": "EEUU → LatAm → Uruguay",
         "low": 600,
-        "realistic": 850,
+        "realistic": 950,
         "high": 2000,
         "note": "Saltos de regreso hacia Uruguay con más margen para varias escalas latinoamericanas."
       }
