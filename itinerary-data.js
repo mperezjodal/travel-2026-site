@@ -3844,10 +3844,10 @@ window.travel2026Data = {
     }
   ],
   "budget": {
-    "updated": "2026-07-12",
+    "updated": "2026-07-16",
     "currency": "USD",
     "scope": "Estimación 25 junio - 2 diciembre 2026: Asia compactada, Japón adelantado, cierre EEUU oeste y LatAm hacia Uruguay.",
-    "summary": "Presupuesto ruta completa hasta el 2 de diciembre: alrededor de $27.900, con 19 noches en Tailandia, 18 en Indonesia y EEUU limitado a 10 noches.",
+    "summary": "Presupuesto ruta completa hasta el 2 de diciembre: alrededor de $29.500, con Tailandia cerrada en gasto real, 24 noches en Indonesia y EEUU limitado a 6 noches.",
     "fixedPaid": [
       {
         "label": "Montevideo → Buenos Aires",
@@ -3924,286 +3924,27 @@ window.travel2026Data = {
         ]
       }
     ],
-    "expenseLedger": [
-      {
-        "id": "ida-mvd-bue",
-        "date": null,
-        "scope": "Ida",
-        "column": "Traslados",
-        "label": "Montevideo → Buenos Aires",
-        "originalAmount": 50,
-        "originalCurrency": "USD",
-        "amount": 50,
-        "status": "cerrado"
-      },
-      {
-        "id": "ida-bue-cnx",
-        "date": null,
-        "scope": "Ida",
-        "column": "Traslados",
-        "label": "Buenos Aires → Chiang Mai",
-        "originalAmount": 1090,
-        "originalCurrency": "USD",
-        "amount": 1090,
-        "status": "cerrado"
-      },
-      {
-        "id": "ida-dia-junio-tarjeta",
-        "date": "2026-06-22",
-        "scope": "Ida",
-        "column": "Día",
-        "label": "Comida Buenos Aires antes de volar",
-        "originalAmount": 14.73,
-        "originalCurrency": "USD",
-        "amount": 14.73,
-        "status": "conciliado",
-        "source": "Junio 2026 Marce.xls",
-        "items": [
-          {
-            "label": "MERPAGO.CONFITERIALA",
-            "amount": 9.15
-          },
-          {
-            "label": "MERPAGO.SALON1923",
-            "amount": 5.58
-          }
-        ]
-      },
-      {
-        "id": "ida-cena-otra-tarjeta",
-        "date": "2026-06-22",
-        "scope": "Ida",
-        "column": "Día",
-        "label": "Cena salida",
-        "originalAmount": 40,
-        "originalCurrency": "USD",
-        "amount": 40,
-        "status": "pendiente-conciliar",
-        "source": "Otra tarjeta, declarado por usuario"
-      },
-      {
-        "id": "ida-alojamiento-buenos-aires",
-        "date": "2026-06-22",
-        "scope": "Ida",
-        "column": "Día",
-        "label": "Alojamiento Buenos Aires",
-        "originalAmount": 30,
-        "originalCurrency": "USD",
-        "amount": 30,
-        "status": "pendiente-conciliar",
-        "source": "Otra tarjeta, declarado por usuario"
-      },
-      {
-        "id": "ida-farmacias-junio-tarjeta",
-        "date": "2026-06-22",
-        "scope": "Ida",
-        "column": "Extras",
-        "label": "Farmacias viaje Buenos Aires/Ginebra",
-        "originalAmount": 70.53,
-        "originalCurrency": "USD",
-        "amount": 70.53,
-        "status": "conciliado",
-        "source": "Junio 2026 Marce.xls",
-        "items": [
-          {
-            "label": "Farmacia Vassallo",
-            "amount": 22.58
-          },
-          {
-            "label": "Farmacity",
-            "amount": 29.83
-          },
-          {
-            "label": "Pharmacie Principale Geneve",
-            "amount": 18.12
-          }
-        ]
-      },
-      {
-        "id": "thailand-dia-junio-tarjeta",
-        "date": "2026-06-25",
-        "scope": "Tailandia",
-        "column": "Día",
-        "label": "Tailandia junio tarjeta",
-        "originalAmount": 184.27,
-        "originalCurrency": "USD",
-        "amount": 184.27,
-        "status": "conciliado",
-        "source": "Junio 2026 Marce.xls",
-        "items": [
-          {
-            "label": "Heuan Pak-Dee Chiang Mai, 4 noches",
-            "amount": 75.07
-          },
-          {
-            "label": "Cafes/comidas tarjeta junio",
-            "amount": 68.75
-          },
-          {
-            "label": "Grab/local tarjeta junio",
-            "amount": 18.79
-          },
-          {
-            "label": "Direct Minimal",
-            "amount": 9.69
-          },
-          {
-            "label": "Moon and Sun Chiang Rai, 1 noche",
-            "amount": 11.97
-          }
-        ]
-      },
-      {
-        "id": "thailand-cash-thb-usd-300",
-        "date": "2026-06-25",
-        "scope": "Tailandia",
-        "column": "Día",
-        "label": "Cash cambiado a baht",
-        "originalAmount": 300,
-        "originalCurrency": "USD",
-        "amount": 300,
-        "status": "cash-envelope",
-        "source": "Declarado por usuario"
-      },
-      {
-        "id": "thailand-cash-eur-60",
-        "date": "2026-06-25",
-        "scope": "Tailandia",
-        "column": "Día",
-        "label": "Cash EUR cambiado a baht",
-        "originalAmount": 60,
-        "originalCurrency": "EUR",
-        "amount": 68.3,
-        "status": "cash-envelope",
-        "source": "Declarado por usuario; EUR/USD 1.1383 ECB 2026-07-01"
-      },
-      {
-        "id": "thailand-cash-remaining-thb",
-        "date": "2026-07-02",
-        "scope": "Tailandia",
-        "column": "Día",
-        "label": "Cash remanente en baht",
-        "originalAmount": -50,
-        "originalCurrency": "USD",
-        "amount": -50,
-        "status": "remanente",
-        "source": "Declarado por usuario"
-      },
-      {
-        "id": "thailand-2c2p-local-transport",
-        "date": "2026-06-26",
-        "scope": "Tailandia",
-        "column": "Día",
-        "label": "2C2P probable Grab/Bolt",
-        "originalAmount": 19.44,
-        "originalCurrency": "USD",
-        "amount": 19.44,
-        "status": "conciliado",
-        "source": "Junio 2026 Marce.xls",
-        "items": [
-          {
-            "label": "2C2P 26/06",
-            "amount": 9.9
-          },
-          {
-            "label": "2C2P 26/06",
-            "amount": 4.77
-          },
-          {
-            "label": "2C2P 27/06",
-            "amount": 1.21
-          },
-          {
-            "label": "2C2P 29/06",
-            "amount": 1.92
-          },
-          {
-            "label": "2C2P 29/06",
-            "amount": 1.64
-          }
-        ]
-      },
-      {
-        "id": "thailand-thai-akha-kitchen",
-        "date": "2026-06-29",
-        "scope": "Tailandia",
-        "column": "Extras",
-        "label": "Thai Akha Kitchen",
-        "originalAmount": 41.44,
-        "originalCurrency": "USD",
-        "amount": 41.44,
-        "status": "conciliado",
-        "source": "Junio 2026 Marce.xls"
-      },
-      {
-        "id": "thailand-cei-dmk-agoda",
-        "date": "2026-06-30",
-        "scope": "Tailandia",
-        "column": "Traslados",
-        "label": "Nok Air CEI-DMK",
-        "originalAmount": 48.05,
-        "originalCurrency": "USD",
-        "amount": 48.05,
-        "status": "conciliado",
-        "source": "Agoda booking 2027740061"
-      },
-      {
-        "id": "thailand-bangkok-pho-place",
-        "date": "2026-07-01",
-        "scope": "Tailandia",
-        "column": "Día",
-        "label": "Pho Place Bangkok, 5 noches",
-        "originalAmount": 110.71,
-        "originalCurrency": "USD",
-        "amount": 110.71,
-        "status": "cerrado"
-      },
-      {
-        "id": "indonesia-bkk-sin-lop-20260714",
-        "date": "2026-07-12",
-        "serviceDate": "2026-07-14/2026-07-15",
-        "scope": "Indonesia",
-        "column": "Traslados",
-        "label": "Booking.com / Scoot BKK-SIN-LOP",
-        "originalAmount": 210,
-        "originalCurrency": "USD",
-        "amount": 210,
-        "status": "pendiente-conciliar",
-        "source": "Declarado por usuario; vuelo comprado el 12/07 para viajar 14-15/07"
-      },
-      {
-        "id": "buffer-permiso-internacional",
-        "date": "2026-06-19",
-        "scope": "Buffer",
-        "column": "Extras",
-        "label": "Permiso internacional de conducir",
-        "originalAmount": 3700,
-        "originalCurrency": "UYU",
-        "amount": 93,
-        "status": "cerrado",
-        "source": "Declarado por usuario"
-      }
-    ],
+    "expenseLedger": [],
     "scenarios": [
       {
         "id": "lean",
         "label": "Controlado",
         "total": 22000,
-        "remaining": 19890,
+        "remaining": 17741,
         "note": "Versión controlada: Grecia medida, semana comodín resuelta por precio, Japón largo pero cuidado, EEUU breve y LatAm barato."
       },
       {
         "id": "realistic",
         "label": "Ruta completa",
-        "total": 29000,
-        "remaining": 26890,
+        "total": 29500,
+        "remaining": 25241,
         "note": "Ruta hasta el 2 de diciembre con Indonesia extendida, Grecia en agosto, Japón largo, EEUU breve y veinte noches de regreso por LatAm."
       },
       {
         "id": "high",
         "label": "Me dejé llevar",
         "total": 65000,
-        "remaining": 62890,
+        "remaining": 60741,
         "note": "Techo si Grecia y los vuelos intercontinentales se compran tarde, Japón se vuelve cómodo y se suman experiencias especiales."
       }
     ],
@@ -4212,6 +3953,7 @@ window.travel2026Data = {
       {
         "block": "thailand",
         "nights": 19,
+        "closed": true,
         "daily": {
           "low": 45,
           "realistic": 80,
@@ -4227,9 +3969,9 @@ window.travel2026Data = {
           "realistic": 1720,
           "high": 2840
         },
-        "paid": 632.72,
-        "extrasPaid": 41.44,
-        "note": "Recalibrado con gasto real: Tailandia viene más cerca de $80/día. Extras solo para cooking/Muay Thai/entradas puntuales."
+        "paid": 2012.05,
+        "extrasPaid": 234.27,
+        "note": "Bloque cerrado con gasto real conciliado al 16/07. La proyección histórica se conserva en datos, pero la tabla muestra únicamente los importes reales verdes."
       },
       {
         "block": "indonesia",
@@ -4249,6 +3991,7 @@ window.travel2026Data = {
           "realistic": 2560,
           "high": 5860
         },
+        "paid": 351.86,
         "note": "Veinticuatro noches para Lombok, Rinjani, Komodo/Flores y Bali. Extras reservan Open Water, Rinjani y Komodo; si alguno cae, el bloque baja."
       },
       {
@@ -4419,7 +4162,7 @@ window.travel2026Data = {
         "low": 2000,
         "realistic": 2000,
         "high": 6000,
-        "paid": 93
+        "paid": 106.75
       }
     ],
     "destinationDaily": {
@@ -4673,7 +4416,7 @@ window.travel2026Data = {
         "realistic": 100,
         "high": 220,
         "paid": 48.05,
-        "note": "Ajustado a gasto real: ya hay CEI-DMK pago y el resto deberían ser buses/apps puntuales."
+        "note": "Bloque cerrado: vuelo CEI-DMK conciliado como traslado interno real."
       },
       {
         "block": "indonesia",
@@ -4681,8 +4424,8 @@ window.travel2026Data = {
         "low": 350,
         "realistic": 700,
         "high": 1400,
-        "paid": 210,
-        "note": "Incluye el vuelo Bangkok-Singapur-Lombok ya comprado y reserva margen para barco/vuelo a Labuan Bajo, ferries y traslados internos; Komodo queda en extras."
+        "paid": 210.97,
+        "note": "Incluye el vuelo Bangkok-Singapur-Lombok conciliado y reserva margen para ferries y traslados internos; Komodo queda en extras."
       },
       {
         "block": "greece",
