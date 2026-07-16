@@ -3851,80 +3851,367 @@ window.travel2026Data = {
     "fixedPaid": [
       {
         "label": "Montevideo → Buenos Aires",
-        "amount": 50,
-        "status": "comprado"
+        "amount": 50
       },
       {
         "label": "Buenos Aires → Chiang Mai",
-        "amount": 1090,
-        "status": "comprado"
+        "amount": 1090
       }
     ],
     "fixedDayPaid": [
       {
         "label": "Día previo / salida",
-        "amount": 84.73,
-        "status": "cerrado",
-        "note": "Comidas y alojamiento de salida antes de llegar a Tailandia; incluye gastos pagados con otra tarjeta.",
-        "items": [
-          {
-            "label": "MERPAGO.CONFITERIALA",
-            "originalAmount": 9.15,
-            "originalCurrency": "USD",
-            "amount": 9.15
-          },
-          {
-            "label": "MERPAGO.SALON1923",
-            "originalAmount": 5.58,
-            "originalCurrency": "USD",
-            "amount": 5.58
-          },
-          {
-            "label": "Cena salida",
-            "originalAmount": 40,
-            "originalCurrency": "USD",
-            "amount": 40,
-            "source": "Otra tarjeta, declarado por usuario"
-          },
-          {
-            "label": "Alojamiento Buenos Aires",
-            "originalAmount": 30,
-            "originalCurrency": "USD",
-            "amount": 30,
-            "source": "Otra tarjeta, declarado por usuario"
-          }
-        ]
+        "amount": 84.73
       }
     ],
     "fixedExtrasPaid": [
       {
         "label": "Farmacias antes de llegar",
-        "amount": 70.53,
-        "status": "cerrado",
-        "note": "Farmacia Vassallo, Farmacity y Pharmacie Principale Ginebra: gastos previos al aterrizaje en Tailandia.",
+        "amount": 70.53
+      }
+    ],
+    "expenseLedger": [
+      {
+        "id": "public-expense-001",
+        "date": null,
+        "scope": "Ida",
+        "column": "Traslados",
+        "label": "Montevideo → Buenos Aires",
+        "amount": 50,
+        "status": "cerrado"
+      },
+      {
+        "id": "public-expense-002",
+        "date": null,
+        "scope": "Ida",
+        "column": "Traslados",
+        "label": "Buenos Aires → Chiang Mai",
+        "amount": 1090,
+        "status": "cerrado"
+      },
+      {
+        "id": "public-expense-003",
+        "date": "2026-06-22",
+        "scope": "Ida",
+        "column": "Día",
+        "label": "Comida Buenos Aires antes de volar",
+        "amount": 14.73,
+        "status": "conciliado",
         "items": [
           {
-            "label": "FARMACIA VASSALLO",
-            "originalAmount": 22.58,
-            "originalCurrency": "USD",
+            "label": "MERPAGO.CONFITERIALA",
+            "amount": 9.15
+          },
+          {
+            "label": "MERPAGO.SALON1923",
+            "amount": 5.58
+          }
+        ]
+      },
+      {
+        "id": "public-expense-004",
+        "date": "2026-06-22",
+        "scope": "Ida",
+        "column": "Día",
+        "label": "Cena salida",
+        "amount": 40,
+        "status": "pendiente-conciliar"
+      },
+      {
+        "id": "public-expense-005",
+        "date": "2026-06-22",
+        "scope": "Ida",
+        "column": "Día",
+        "label": "Alojamiento Buenos Aires",
+        "amount": 30,
+        "status": "pendiente-conciliar"
+      },
+      {
+        "id": "public-expense-006",
+        "date": "2026-06-22",
+        "scope": "Ida",
+        "column": "Extras",
+        "label": "Farmacias viaje Buenos Aires/Ginebra",
+        "amount": 70.53,
+        "status": "conciliado",
+        "items": [
+          {
+            "label": "Farmacia Vassallo",
             "amount": 22.58
           },
           {
-            "label": "FARMACITY",
-            "originalAmount": 29.83,
-            "originalCurrency": "USD",
+            "label": "Farmacity",
             "amount": 29.83
           },
           {
-            "label": "PHARMACIE PRINCIPALE GENEVE",
-            "originalAmount": 18.12,
-            "originalCurrency": "USD",
+            "label": "Pharmacie Principale Geneve",
             "amount": 18.12
+          }
+        ]
+      },
+      {
+        "id": "public-expense-007",
+        "date": "2026-06-25",
+        "scope": "Tailandia",
+        "column": "Día",
+        "label": "Tailandia junio",
+        "amount": 184.27,
+        "status": "conciliado",
+        "items": [
+          {
+            "label": "Heuan Pak-Dee Chiang Mai, 4 noches",
+            "amount": 75.07
+          },
+          {
+            "label": "Cafés/comidas junio",
+            "amount": 68.75
+          },
+          {
+            "label": "Grab/local junio",
+            "amount": 18.79
+          },
+          {
+            "label": "Direct Minimal",
+            "amount": 9.69
+          },
+          {
+            "label": "Moon and Sun Chiang Rai, 1 noche",
+            "amount": 11.97
+          }
+        ]
+      },
+      {
+        "id": "public-expense-008",
+        "date": "2026-06-25",
+        "scope": "Tailandia",
+        "column": "Día",
+        "label": "Cash cambiado a baht",
+        "amount": 300,
+        "status": "cash-envelope"
+      },
+      {
+        "id": "public-expense-009",
+        "date": "2026-06-25",
+        "scope": "Tailandia",
+        "column": "Día",
+        "label": "Cash EUR cambiado a baht",
+        "amount": 68.3,
+        "status": "cash-envelope"
+      },
+      {
+        "id": "public-expense-010",
+        "date": "2026-07-02",
+        "scope": "Tailandia",
+        "column": "Día",
+        "label": "Cash remanente en baht",
+        "amount": -50,
+        "status": "remanente"
+      },
+      {
+        "id": "public-expense-011",
+        "date": "2026-06-26",
+        "scope": "Tailandia",
+        "column": "Día",
+        "label": "2C2P probable Grab/Bolt",
+        "amount": 16.31,
+        "status": "conciliado",
+        "items": [
+          {
+            "label": "2C2P 26/06",
+            "amount": 0.9
+          },
+          {
+            "label": "2C2P 26/06",
+            "amount": 4.77
+          },
+          {
+            "label": "2C2P 27/06",
+            "amount": 1.21
+          },
+          {
+            "label": "2C2P 29/06",
+            "amount": 1.92
+          },
+          {
+            "label": "2C2P 29/06",
+            "amount": 1.64
+          },
+          {
+            "label": "2C2P 29/06 tardío",
+            "amount": 2.01
+          },
+          {
+            "label": "2C2P 30/06 tardío",
+            "amount": 1.93
+          },
+          {
+            "label": "2C2P 30/06 tardío",
+            "amount": 1.93
+          }
+        ]
+      },
+      {
+        "id": "public-expense-012",
+        "date": "2026-06-29",
+        "scope": "Tailandia",
+        "column": "Extras",
+        "label": "Thai Akha Kitchen",
+        "amount": 41.44,
+        "status": "conciliado"
+      },
+      {
+        "id": "public-expense-013",
+        "date": "2026-06-30",
+        "scope": "Tailandia",
+        "column": "Traslados",
+        "label": "Nok Air CEI-DMK",
+        "amount": 48.05,
+        "status": "conciliado"
+      },
+      {
+        "id": "public-expense-014",
+        "date": "2026-07-01",
+        "scope": "Tailandia",
+        "column": "Día",
+        "label": "Pho Place Bangkok, 5 noches",
+        "amount": 110.71,
+        "status": "conciliado"
+      },
+      {
+        "id": "public-expense-015",
+        "date": "2026-07-02",
+        "scope": "Tailandia",
+        "column": "Día",
+        "label": "Tailandia julio: vida diaria y efectivo",
+        "amount": 1382.46,
+        "status": "conciliado",
+        "items": [
+          {
+            "label": "Retiros de efectivo",
+            "amount": 769.27
+          },
+          {
+            "label": "Grab, Bolt y transporte local",
+            "amount": 157.71
+          },
+          {
+            "label": "Pho Place: noches adicionales",
+            "amount": 116.56
+          },
+          {
+            "label": "Comida, cafés y noche",
+            "amount": 194.12
+          },
+          {
+            "label": "Compras cotidianas, salud y ropa",
+            "amount": 128.78
+          },
+          {
+            "label": "Comisiones ATM",
+            "amount": 23.07
+          },
+          {
+            "label": "Reintegros",
+            "amount": -7.05
+          }
+        ]
+      },
+      {
+        "id": "public-expense-016",
+        "date": "2026-07-02",
+        "scope": "Tailandia",
+        "column": "Extras",
+        "label": "Tailandia julio: experiencias y equipo",
+        "amount": 192.83,
+        "status": "conciliado",
+        "items": [
+          {
+            "label": "Grand Palace, Ancient City, Ayutthaya y Muay Thai",
+            "amount": 90.83
+          },
+          {
+            "label": "Yunomori Onsen",
+            "amount": 40.28
+          },
+          {
+            "label": "Accesorio Zoom Camera",
+            "amount": 61.72
+          }
+        ]
+      },
+      {
+        "id": "public-expense-017",
+        "date": "2026-07-12",
+        "scope": "Indonesia",
+        "column": "Traslados",
+        "label": "Booking.com / Scoot BKK-SIN-LOP",
+        "amount": 210.97,
+        "status": "conciliado"
+      },
+      {
+        "id": "public-expense-018",
+        "date": "2026-07-14",
+        "scope": "Indonesia",
+        "column": "Día",
+        "label": "Indonesia julio: llegada y Gili Air",
+        "amount": 351.86,
+        "status": "pendiente-conciliar",
+        "items": [
+          {
+            "label": "Tipsea Turtle Gili Air, 3 noches",
+            "amount": 96.42
+          },
+          {
+            "label": "Retiro de efectivo Lombok",
+            "amount": 175.36
+          },
+          {
+            "label": "Comisión ATM Lombok",
+            "amount": 5.26
+          },
+          {
+            "label": "Guardian Singapur en tránsito",
+            "amount": 28.55
+          },
+          {
+            "label": "Comida y cafés Lombok/Gili",
+            "amount": 27.76
+          },
+          {
+            "label": "Compras diarias sin descriptor claro",
+            "amount": 18.51
+          }
+        ]
+      },
+      {
+        "id": "public-expense-019",
+        "date": "2026-06-19",
+        "scope": "Buffer",
+        "column": "Extras",
+        "label": "Permiso internacional de conducir",
+        "amount": 93,
+        "status": "cerrado"
+      },
+      {
+        "id": "public-expense-020",
+        "date": "2026-07-13",
+        "scope": "Buffer",
+        "column": "Extras",
+        "label": "Comisiones bancarias sin país atribuible",
+        "amount": 13.75,
+        "status": "pendiente-conciliar",
+        "items": [
+          {
+            "label": "Comisión depósito ABITAB",
+            "amount": 11.85
+          },
+          {
+            "label": "Comisión transferencia Tequendama",
+            "amount": 1.9
           }
         ]
       }
     ],
-    "expenseLedger": [],
     "scenarios": [
       {
         "id": "lean",
