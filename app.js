@@ -392,11 +392,20 @@ function renderBudget() {
   collapseBudgetPanel();
 
   const realistic = budget.scenarios.find((scenario) => scenario.id === "realistic") || budget.scenarios[0];
-  const extrasTotal = budget.blockBudgets.reduce((sum, item) => sum + item.extras.realistic, 0);
+  const extrasTotal = budget.blockBudgets.reduce(
+    (sum, item) => sum + (item.closed ? (item.extrasPaid || 0) : item.extras.realistic),
+    0,
+  );
   const blockExtrasPaid = budget.blockBudgets.reduce((sum, item) => sum + (item.extrasPaid || 0), 0);
-  const localBlocksTotal = budget.blockBudgets.reduce((sum, item) => sum + item.total.realistic, 0);
+  const localBlocksTotal = budget.blockBudgets.reduce(
+    (sum, item) => sum + (item.closed ? (item.paid || 0) + (item.extrasPaid || 0) : item.total.realistic),
+    0,
+  );
   const localBlocksPaid = budget.blockBudgets.reduce((sum, item) => sum + (item.paid || 0) + (item.extrasPaid || 0), 0);
-  const blockTransportTotal = (budget.blockTransports || []).reduce((sum, item) => sum + item.realistic, 0);
+  const blockTransportTotal = (budget.blockTransports || []).reduce(
+    (sum, item) => sum + (blockBudgetFor(item.block)?.closed ? (item.paid || 0) : item.realistic),
+    0,
+  );
   const blockTransportPaid = (budget.blockTransports || []).reduce((sum, item) => sum + (item.paid || 0), 0);
   const confirmedFlightTotal = budget.fixedPaid.reduce((sum, item) => sum + item.amount, 0);
   const fixedDayTotal = (budget.fixedDayPaid || []).reduce((sum, item) => sum + item.amount, 0);
@@ -452,8 +461,13 @@ function renderBudget() {
     .map((item) => {
       const block = blockById(item.block);
       const transport = transportBudgetForBlock(item.block);
-      const transportValue = transport?.realistic || 0;
-      const blockTotal = item.total.realistic + transportValue;
+      const isClosed = Boolean(item.closed);
+      const dailyValue = isClosed ? (item.paid || 0) : item.daily.realistic;
+      const extrasValue = isClosed ? (item.extrasPaid || 0) : item.extras.realistic;
+      const transportValue = isClosed ? (transport?.paid || 0) : (transport?.realistic || 0);
+      const blockTotal = isClosed
+        ? dailyValue + extrasValue + transportValue
+        : item.total.realistic + transportValue;
       const blockPaid = (item.paid || 0) + (item.extrasPaid || 0) + (transport?.paid || 0);
       const expenseScope = block.title;
       return `
@@ -462,9 +476,11 @@ function renderBudget() {
             <strong>${escapeHtml(block.title)}</strong>
             <small>${item.nights} noches · ${escapeHtml(shortDate(block.dates))}</small>
           </div>
-          ${budgetDailyCell(item.daily.realistic, item.paid || 0, { expenseScope })}
+          ${isClosed
+            ? budgetAmountCell("Día", dailyValue, item.paid || 0, { expenseScope })
+            : budgetDailyCell(dailyValue, item.paid || 0, { expenseScope })}
           ${budgetAmountCell("Traslados", transportValue, transport?.paid || 0, { expenseScope })}
-          ${budgetAmountCell("Extras", item.extras.realistic, item.extrasPaid || 0, { expenseScope })}
+          ${budgetAmountCell("Extras", extrasValue, item.extrasPaid || 0, { expenseScope })}
           ${budgetAmountCell("Bloque", blockTotal, blockPaid, { soft: false, total: true, expenseScope })}
         </div>
       `;
