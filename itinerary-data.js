@@ -5,10 +5,10 @@ window.travel2026Data = {
       "number": "01",
       "title": "Tailandia",
       "dates": "25 jun - 14 jul",
-      "role": "Norte y Bangkok",
+      "role": "Norte y Bangkok — cerrado",
       "climate": "El bloque termina en Bangkok: el frente lluvioso del sur deja Khao Sok y Koh Tao para otro momento.",
-      "summary": "Chiang Mai, Chiang Rai y Bangkok forman el primer bloque completo; salida confirmada a Indonesia el 14 de julio.",
-      "strategy": "Cerrar Tailandia en Bangkok y usar la ventana seca de Indonesia en lugar de forzar Golfo o selva bajo mal clima.",
+      "summary": "Chiang Mai, Chiang Rai y Bangkok: primer bloque completo y ya cerrado.",
+      "strategy": "Conservar los importes reales conciliados; no reabrir la proyección histórica.",
       "practices": [
         "meditación",
         "masaje tailandés",
@@ -42,11 +42,11 @@ window.travel2026Data = {
       "id": "indonesia",
       "number": "02",
       "title": "Indonesia",
-      "dates": "14 jul - 7 ago",
-      "role": "Bali oriental, Lombok y Komodo",
+      "dates": "14 jul - 4 ago",
+      "role": "Lombok, Gili, Rinjani, Bali y Komodo",
       "climate": "Java, Bali, Lombok y Flores están en una de sus ventanas más defendibles; agosto 2026 aparece como pico seco en BMKG.",
-      "summary": "Veinticuatro noches desde Lombok para combinar costa, Rinjani, navegación por Komodo, Flores interior y Bali con margen para decidir sobre la marcha.",
-      "strategy": "Entrar por Lombok y comparar la travesía Lombok-Komodo con vuelo a Labuan Bajo más liveaboard corto. Terminar en Bali oriental si Amed gana como base para el PADI.",
+      "summary": "Bloque ya recorrido en gran parte; cierra con Labuan Bajo y Komodo antes de Vietnam.",
+      "strategy": "Mantener como pagados Rinjani, Komodo, el curso de buceo conocido y los retiros, sin sumar dos veces las asignaciones de efectivo.",
       "practices": [
         "yoga con filtro",
         "gamelan",
@@ -56,34 +56,59 @@ window.travel2026Data = {
         "Bali Hindu"
       ],
       "highlights": [
-        "Sidemen y Bali oriental",
-        "Open Water o buceo en Amed/Tulamben",
-        "trekking de Rinjani",
-        "Komodo dragons con ranger",
-        "snorkel/buceo con mantas",
-        "Padar al amanecer",
-        "gamelan en Bali",
-        "melukat con contexto"
+        "Rinjani",
+        "Gili Air y Open Water",
+        "Amed y Sidemen",
+        "Komodo 3D2N",
+        "Padar y mantas"
       ],
       "practiceFocus": "Usar Bali para cuerpo, música y agua, pero filtrar fuerte el wellness. Lo valioso: Bali Hindu vivido localmente, gamelan, melukat bien contextualizado, yoga serio y mar.",
       "stops": [
         "lombok-rinjani",
         "gili",
-        "labuan-bajo",
-        "komodo",
         "amed",
-        "sidemen"
+        "sidemen",
+        "labuan-bajo",
+        "komodo"
       ]
     },
     {
-      "id": "greece",
+      "id": "vietnam",
       "number": "03",
+      "title": "Vietnam",
+      "dates": "4-11 ago",
+      "role": "Saigón, Hoi An y conexión por Hanói",
+      "summary": "Siete noches: Ho Chi Minh City 3, Hoi An/Da Nang 3 y Hanói 1 antes del vuelo confirmado a Atenas.",
+      "strategy": "Usar dos vuelos internos y llegar a Hanói con margen; el 11 de agosto sale el itinerario único HAN-DEL-ATH.",
+      "stops": [
+        "ho-chi-minh",
+        "hoi-an-danang",
+        "hanoi"
+      ],
+      "climate": "Agosto trae calor, humedad y lluvias breves; las bases urbanas y Hoi An permiten ajustar el día sin perder el bloque.",
+      "practices": [
+        "comida vietnamita",
+        "cafés",
+        "arquitectura",
+        "vida urbana"
+      ],
+      "highlights": [
+        "Ho Chi Minh City",
+        "Hoi An",
+        "Da Nang",
+        "Hanói breve"
+      ],
+      "practiceFocus": "Comida, ciudad y contraste norte-sur, sin repetir Halong ni alargar Hanói."
+    },
+    {
+      "id": "greece",
+      "number": "04",
       "title": "Grecia",
-      "dates": "7-25 ago",
-      "role": "Mediterráneo, arqueología e islas",
+      "dates": "12-31 ago",
+      "role": "Atenas, Naxos y Peloponeso",
       "climate": "Agosto es seco y muy cálido, pero también temporada alta. Conviene alternar Atenas con una isla o región que permita quedarse varios días sin perseguir ferries.",
-      "summary": "Dieciocho noches para combinar Atenas, patrimonio clásico, vida contemporánea y una isla o región con mar, caminatas y ritmo más lento.",
-      "strategy": "Evitar coleccionar islas en plena temporada alta. Elegir una ruta principal y reservar los traslados caros con margen.",
+      "summary": "Diecinueve noches: Atenas 7, Naxos 8 y cuatro noches finales de mainland/Peloponeso.",
+      "strategy": "Evitar island hopping en temporada alta; una isla larga y un cierre terrestre contienen ferries y alojamiento.",
       "practices": [
         "arqueología",
         "mar Egeo",
@@ -94,91 +119,26 @@ window.travel2026Data = {
       "highlights": [
         "Atenas",
         "Acrópolis y museos",
-        "Creta o Cícladas con filtro",
-        "sitios arqueológicos",
-        "costa y pueblos"
+        "Naxos",
+        "Peloponeso",
+        "mar y escena queer"
       ],
       "practiceFocus": "Usar Grecia como contraste mediterráneo: historia material, comida, mar y vida urbana, dejando espacio para una base tranquila fuera de Atenas.",
       "stops": [
         "athens",
-        "greece-island"
-      ]
-    },
-    {
-      "id": "central",
-      "number": "04",
-      "title": "Uzbekistán / Kirguistán / Sri Lanka",
-      "dates": "25 ago - 1 sep",
-      "role": "Semana comodín",
-      "climate": "Uzbekistán ofrece calor seco y ciudades históricas; Kirguistán está en buena ventana de montaña; Sri Lanka funciona mejor en el este y el Triángulo Cultural. La conectividad desde Grecia decidirá mucho.",
-      "summary": "Siete noches reservadas para elegir un solo país: Ruta de la Seda, montaña centroasiática o Sri Lanka cultural y natural.",
-      "strategy": "No intentar los tres. Comparar vuelos, clima y ganas al final de Grecia y convertir el bloque en una sola experiencia fuerte.",
-      "practices": [
-        "música sufí/maqam",
-        "Ruta de la Seda",
-        "termas",
-        "yurtas",
-        "mundo nómada"
-      ],
-      "practiceFocus": "Uzbekistán aporta arquitectura, maqam y contexto islámico; Kirguistán, yurtas, termas y montaña; Sri Lanka, budismo vivido, arqueología y fauna salvaje observada a distancia.",
-      "stops": [
-        "tashkent",
-        "samarkand",
-        "bukhara",
-        "khiva",
-        "bishkek",
-        "ala-archa",
-        "issyk-kul",
-        "karakol",
-        "altyn-arashan",
-        "ak-suu-jeti-oguz",
-        "song-kul",
-        "osh",
-        "almaty",
-        "sigiriya-dambulla",
-        "minneriya-kaudulla",
-        "trincomalee",
-        "arugam-bay",
-        "kandy"
-      ]
-    },
-    {
-      "id": "nepal",
-      "number": "05",
-      "title": "Nepal",
-      "dates": "1-5 sep",
-      "role": "Valle, budismo y pausa breve",
-      "climate": "Principios de septiembre todavía pueden ser húmedos. Cuatro noches sirven para el valle de Katmandú y práctica cultural, no para prometer un gran trekking del Himalaya.",
-      "summary": "Cuatro noches concentradas en Katmandú, Patan, Bhaktapur y Boudhanath, con una experiencia contemplativa si aparece una opción seria.",
-      "strategy": "Mantenerlo urbano y flexible por monzón. Si los vuelos o el clima castigan demasiado, usar estos días como margen para el bloque anterior o China.",
-      "practices": [
-        "budismo tibetano",
-        "meditación",
-        "arquitectura newar",
-        "cuencos con filtro",
-        "comida local"
-      ],
-      "highlights": [
-        "Boudhanath",
-        "Patan",
-        "Bhaktapur",
-        "Pashupatinath"
-      ],
-      "practiceFocus": "Buscar contexto budista y vida ritual real, no una versión rápida de wellness ni un trekking forzado durante el monzón.",
-      "stops": [
-        "kathmandu-valley",
-        "mustang-hold"
+        "greece-island",
+        "peloponnese"
       ]
     },
     {
       "id": "china",
-      "number": "06",
+      "number": "05",
       "title": "China",
-      "dates": "5-13 sep",
-      "role": "Cultura grande antes de Japón",
-      "climate": "Septiembre es atractivo, pero el Festival de Medio Otoño 25-27 sep y la Golden Week desde 1 oct hacen conveniente salir o quedarse quieto antes.",
-      "summary": "Ocho noches para una línea cultural y gastronómica fuerte, no para intentar abarcar el país entero.",
-      "strategy": "Elegir corredor por conectividad. En ocho noches, Chengdu/Emei o Xi'an/Dunhuang compiten: no intentar todo.",
+      "dates": "1-16 sep",
+      "role": "Pekín, Xi'an, Chengdu y Shanghái",
+      "climate": "Septiembre suele ser una buena ventana; conviene salir el 16, antes del Festival de Medio Otoño y de Golden Week.",
+      "summary": "Quince noches para una línea cultural, gastronómica y urbana sustancial antes de Taiwán.",
+      "strategy": "Cuatro bases conectadas por tren; salir antes de Golden Week y no agregar regiones laterales.",
       "practices": [
         "té",
         "taiji/qigong",
@@ -187,59 +147,81 @@ window.travel2026Data = {
         "montaña sagrada"
       ],
       "highlights": [
-        "Chengdu Panda Base temprano",
-        "hotpot y casas de té",
-        "Emei Shan / Leshan",
-        "Xi'an o Dunhuang",
-        "Yunnan si gana el corredor"
+        "Pekín y Gran Muralla",
+        "Xi'an",
+        "Chengdu, té y comida",
+        "Shanghái"
       ],
       "practiceFocus": "Buscar prácticas vivas sin teatralizar: té, montaña sagrada, budismo/daoísmo, taiji o qigong solo si aparece un contexto serio y no una demo para turistas.",
       "stops": [
-        "dunhuang",
-        "zhangye",
+        "beijing",
         "xian",
         "chengdu",
-        "emei-leshan",
-        "dali",
-        "lijiang-tiger",
-        "shangri-la"
+        "shanghai"
       ]
     },
     {
-      "id": "korea-taiwan",
-      "number": "07",
-      "title": "Corea / Taiwán",
-      "dates": "13-21 sep",
-      "role": "Corea y Taiwán antes de Japón",
-      "climate": "Corea a fines de agosto/inicio de septiembre puede venir húmeda y calurosa; Taiwán sigue con riesgo de tifón. Bloque urbano/gastronómico con buffers.",
-      "summary": "Ocho noches para Seúl/Taipéi como bloque urbano-gastronómico compacto antes de Japón.",
-      "strategy": "Ocho noches obligan a elegir: Corea o Taiwán con una escapada, o dos capitales en modo speedrun. No sobredimensionar traslados si el clima se mueve.",
-      "practices": [
-        "temple stay/chanting",
-        "jjimjilbang",
-        "termas",
-        "té taiwanés",
-        "templos urbanos"
-      ],
-      "practiceFocus": "Corea puede aportar temple stay, chanting y baños/sauna. Taiwán aporta templos vivos, té, comida y termas; Beitou es la pausa sensata si el clima está inestable.",
+      "id": "taiwan",
+      "number": "06",
+      "title": "Taiwán",
+      "dates": "16-21 sep",
+      "role": "Taipéi breve",
+      "summary": "Cinco noches en Taipéi, con Beitou/Jiufen/Yangmingshan según clima.",
+      "strategy": "Base urbana compacta con un plan termal robusto ante lluvia o tifón.",
       "stops": [
-        "seoul",
-        "busan-gyeongju",
         "taipei-sep",
-        "beitou-hot-springs",
-        "tainan-taiwan",
-        "taitung-hot-springs-hold"
-      ]
+        "beitou-hot-springs"
+      ],
+      "climate": "Septiembre mantiene riesgo de tifón: Taipéi y Beitou dan flexibilidad sin encadenar ferries ni costa este.",
+      "practices": [
+        "té taiwanés",
+        "templos urbanos",
+        "termas",
+        "comida"
+      ],
+      "highlights": [
+        "Taipéi",
+        "Beitou",
+        "Jiufen",
+        "Yangmingshan"
+      ],
+      "practiceFocus": "Comida, té, templos y una pausa termal breve."
+    },
+    {
+      "id": "korea",
+      "number": "07",
+      "title": "Corea",
+      "dates": "21-26 sep",
+      "role": "Seúl breve",
+      "summary": "Cinco noches en Seúl; sin sumar Busan para no convertir el tramo en traslados.",
+      "strategy": "Quedarse en una sola base y elegir una práctica fuerte: temple stay o jjimjilbang.",
+      "stops": [
+        "seoul"
+      ],
+      "climate": "Finales de septiembre pueden seguir templados; Chuseok obliga a evitar movimientos internos innecesarios.",
+      "practices": [
+        "temple stay",
+        "chanting",
+        "jjimjilbang",
+        "comida"
+      ],
+      "highlights": [
+        "Seúl",
+        "palacios y barrios",
+        "diseño y cafés",
+        "temple stay o jjimjilbang"
+      ],
+      "practiceFocus": "Corea intensa pero breve, centrada en Seúl."
     },
     {
       "id": "japan",
       "number": "08",
       "title": "Japón",
-      "dates": "21 sep - 6 nov",
-      "role": "Japón largo",
-      "climate": "Septiembre todavía puede ser caluroso y con riesgo de tifón; octubre mejora mucho y el koyo fuerte llega más tarde. La ruta debe guardar flexibilidad al principio.",
-      "summary": "Cuarenta y seis noches: Tokio como reset, luego Kansai, Koyasan, Kumano, onsen e interior con una ventana otoñal cada vez mejor.",
-      "strategy": "Usar el final de septiembre como base flexible y dejar caminatas, templos y onsen para cuando el clima sea más amable.",
+      "dates": "26 sep - 17 nov",
+      "role": "Japón largo de norte a sur",
+      "climate": "El inicio aún puede tener tifones, pero octubre y noviembre mejoran; la ruta norte-sur sigue el avance del otoño.",
+      "summary": "Cincuenta y dos noches: Hokkaidō 7, Tōhoku 5, Tokio 12, Alpes/Kanazawa 9, Hiroshima 4, Naoshima 3, Kioto 8 y Kōyasan/Osaka 4.",
+      "strategy": "Empezar al norte y bajar con el otoño; terminar en Osaka para el vuelo a San Francisco.",
       "practices": [
         "shukubo/chanting",
         "onsen",
@@ -249,83 +231,72 @@ window.travel2026Data = {
         "comida ritual"
       ],
       "highlights": [
-        "Tokio",
-        "Jigokudani / Nagano",
-        "Koyasan",
-        "Kumano + Yunomine Onsen",
-        "Kyoto / Kansai"
+        "Hokkaidō y Tōhoku",
+        "Tokio largo",
+        "Alpes y Kanazawa",
+        "Hiroshima y Naoshima",
+        "Kioto",
+        "Kōyasan y onsen"
       ],
       "practiceFocus": "Japón se planifica después, pero el eje profundo ya está claro: Koyasan, Kumano/Yunomine, onsen, comida ritual, temple stay y chanting sin convertirlo en checklist.",
       "stops": [
+        "hokkaido",
+        "tohoku",
         "tokyo",
-        "nikko",
-        "jigokudani-nagano",
-        "kamakura",
         "kanazawa",
         "takayama",
-        "kyoto",
-        "osaka",
-        "nara",
-        "koyasan",
-        "kumano",
+        "hiroshima-miyajima",
         "naoshima",
-        "hiroshima-miyajima"
+        "kyoto",
+        "koyasan",
+        "osaka"
       ]
     },
     {
       "id": "west-us",
       "number": "09",
-      "title": "EEUU oeste",
-      "dates": "6-12 nov",
-      "role": "Costa oeste y pausa urbana",
-      "climate": "Noviembre es buen mes para ciudades de la costa oeste; puede ser fresco/lluvioso en San Francisco y más amable hacia Los Ángeles/Southwest.",
-      "summary": "Seis noches de transición post-Asia: amigos, ciudad, costa y museos, sin intentar un roadtrip enorme.",
-      "strategy": "No convertirlo en roadtrip enorme. Elegir San Francisco/LA y una naturaleza fuerte si el presupuesto lo justifica.",
+      "title": "San Francisco",
+      "dates": "17-24 nov",
+      "role": "Una semana con alojamiento incluido",
+      "climate": "Noviembre puede ser fresco y húmedo; funciona bien como pausa urbana.",
+      "summary": "Siete noches en San Francisco con alojamiento cubierto: amigos, ciudad, costa, museos y transición post-Japón.",
+      "strategy": "No agregar roadtrip por inercia; aprovechar que el costo fijo más caro ya está resuelto.",
       "practices": [
         "museos",
         "costa",
-        "naturaleza oeste",
-        "descanso post-Asia"
+        "cafés",
+        "vida queer"
       ],
       "highlights": [
         "San Francisco",
-        "Los Ángeles",
-        "Big Sur o Joshua Tree/Zion como comodín"
+        "SFMOMA",
+        "barrios",
+        "costa"
       ],
-      "practiceFocus": "Cierre más urbano/cultural que espiritual: usar EEUU como transición, compra/logística y naturaleza puntual.",
+      "practiceFocus": "Cierre urbano y social con alojamiento incluido.",
       "stops": [
-        "san-francisco",
-        "los-angeles",
-        "southwest-nature"
+        "san-francisco"
       ]
     },
     {
-      "id": "latam-return",
+      "id": "return",
       "number": "10",
-      "title": "LatAm regreso",
-      "dates": "12 nov - 2 dic",
-      "role": "Bajada hacia Uruguay",
-      "climate": "Final de primavera en Sudamérica: buena ventana general, con calor subiendo y más movimiento hacia diciembre.",
-      "summary": "Veinte noches para bajar por Latinoamérica antes de llegar a Uruguay el 2 de diciembre.",
-      "strategy": "Elegir tres o cuatro escalas máximas. No armar otro viaje gigante: comida, ciudad, amigos y llegada ordenada.",
+      "title": "Regreso",
+      "dates": "24-26 nov",
+      "role": "Vuelo a Uruguay",
+      "summary": "Salida de San Francisco alrededor del 24 de noviembre y llegada prevista a Uruguay el 25-26, antes del 4 de diciembre.",
+      "strategy": "Comprar una ruta razonable y evitar conexiones demasiado justas.",
+      "stops": [
+        "montevideo-return"
+      ],
+      "climate": "Fin de primavera en Uruguay.",
       "practices": [
-        "gastronomía",
-        "ciudad",
-        "transición",
-        "llegada a Uruguay"
+        "transición"
       ],
       "highlights": [
-        "CDMX o Bogotá/Medellín",
-        "Lima o Santiago",
-        "Buenos Aires / Montevideo"
+        "Llegada a Montevideo"
       ],
-      "practiceFocus": "Volver bajando el ritmo: cultura urbana, comida y cierre del viaje sin seguir agregando complejidad innecesaria.",
-      "stops": [
-        "mexico-city",
-        "lima",
-        "buenos-aires-return",
-        "montevideo-return"
-      ]
+      "practiceFocus": "Cerrar el viaje sin sumar una nueva ruta latinoamericana."
     }
   ],
   "destinations": [
@@ -847,8 +818,8 @@ window.travel2026Data = {
     },
     {
       "id": "hoi-an-danang",
-      "block": "vietnam-cambodia",
-      "dates": "25-28 jul opcional",
+      "block": "vietnam",
+      "dates": "7-10 ago",
       "place": "Hoi An / Da Nang",
       "country": "Vietnam",
       "phase": "Vietnam",
@@ -858,7 +829,7 @@ window.travel2026Data = {
       ],
       "type": "anchor",
       "priority": "alta",
-      "tempo": "3 días",
+      "tempo": "3 noches",
       "role": "Comida, costa y ciudad antigua",
       "summary": "Hoi An es turística, pero sigue siendo potente si se usa con criterio: comida, talleres, bici, costa y base cómoda. Da Nang sirve como logística y contraste urbano.",
       "why": "Julio todavía es de las mejores ventanas para Vietnam central. Entra como bloque gastronómico/social sin repetir el norte.",
@@ -883,7 +854,7 @@ window.travel2026Data = {
           "https://vietnam.travel/places-to-go/central-vietnam/hoi-an"
         ]
       ],
-      "order": "11"
+      "order": "31"
     },
     {
       "id": "phong-nha",
@@ -972,8 +943,8 @@ window.travel2026Data = {
     },
     {
       "id": "ho-chi-minh",
-      "block": "vietnam-cambodia",
-      "dates": "28-31 jul opcional",
+      "block": "vietnam",
+      "dates": "4-7 ago",
       "place": "Ho Chi Minh City",
       "country": "Vietnam",
       "phase": "Vietnam",
@@ -983,8 +954,8 @@ window.travel2026Data = {
       ],
       "type": "anchor",
       "priority": "alta",
-      "tempo": "2-4 días",
-      "role": "Saigón, comida y ciudad contemporánea",
+      "tempo": "3 noches",
+      "role": "Entrada urbana y gastronómica",
       "summary": "Ciudad densa, húmeda, gastronómica y social. Entra como contraste urbano vietnamita antes de Angkor o Indonesia.",
       "why": "Te da una Vietnam distinta de Hue/Hoi An: más calle, café, motos, mercados, arquitectura colonial/moderna, noche y comida sureña.",
       "ideas": [
@@ -1011,7 +982,7 @@ window.travel2026Data = {
           "https://vietnam.travel/places-to-go/southern-vietnam/ho-chi-minh-city"
         ]
       ],
-      "order": "14"
+      "order": "30"
     },
     {
       "id": "yogyakarta",
@@ -1560,9 +1531,9 @@ window.travel2026Data = {
     },
     {
       "id": "athens",
-      "order": "32",
+      "order": "33",
       "block": "greece",
-      "dates": "7-12 ago",
+      "dates": "12-19 ago",
       "place": "Atenas",
       "country": "Grecia",
       "phase": "Grecia",
@@ -1572,8 +1543,8 @@ window.travel2026Data = {
       ],
       "type": "anchor",
       "priority": "alta",
-      "tempo": "4-5 días",
-      "role": "Historia, ciudad y vida contemporánea",
+      "tempo": "7 noches",
+      "role": "Historia, arte y vida contemporánea",
       "summary": "Acrópolis, arqueología, museos, barrios y una escena urbana viva antes de pasar a una base de mar.",
       "why": "Da el marco histórico de Grecia sin convertir todo el bloque en ruinas; también aporta gastronomía, diseño y vida queer.",
       "ideas": [
@@ -1600,21 +1571,21 @@ window.travel2026Data = {
     },
     {
       "id": "greece-island",
-      "order": "33",
+      "order": "34",
       "block": "greece",
-      "dates": "12-25 ago",
-      "place": "Creta / Cícladas",
+      "dates": "19-27 ago",
+      "place": "Naxos",
       "country": "Grecia",
       "phase": "Grecia",
       "coords": [
-        35.2401,
-        24.8093
+        37.1036,
+        25.3764
       ],
       "type": "pause",
-      "priority": "alta, por definir",
-      "tempo": "10-13 días",
-      "role": "Mar, pueblos y caminatas",
-      "summary": "Una base insular larga para playas, pueblos, arqueología y caminatas sin gastar el bloque entero cambiando de ferry.",
+      "priority": "alta",
+      "tempo": "8 noches",
+      "role": "Isla larga sin island hopping",
+      "summary": "Ocho noches de playas, pueblos, caminatas y comida sin perseguir ferries.",
       "why": "Creta da mayor profundidad y naturaleza; una isla de Cícladas da una experiencia egea más compacta. La decisión dependerá de precios y multitudes.",
       "ideas": [
         "elegir una isla principal",
@@ -2547,9 +2518,9 @@ window.travel2026Data = {
     },
     {
       "id": "xian",
-      "order": "48",
+      "order": "41",
       "block": "china",
-      "dates": "5-13 sep candidato",
+      "dates": "5-8 sep",
       "place": "Xi'an",
       "country": "China",
       "phase": "China",
@@ -2558,8 +2529,8 @@ window.travel2026Data = {
         108.9398
       ],
       "type": "anchor",
-      "priority": "media-alta",
-      "tempo": "2-3 días",
+      "priority": "alta",
+      "tempo": "3 noches",
       "role": "Capital histórica y comida",
       "summary": "Terracotta Army, muralla y barrio musulmán: obvio, turístico, pero históricamente fuerte.",
       "why": "Buen puente entre Ruta de la Seda y China interior si no querés volar directo a Sichuan/Yunnan.",
@@ -2586,9 +2557,9 @@ window.travel2026Data = {
     },
     {
       "id": "chengdu",
-      "order": "49",
+      "order": "42",
       "block": "china",
-      "dates": "5-13 sep candidato",
+      "dates": "8-12 sep",
       "place": "Chengdu",
       "country": "China",
       "phase": "China",
@@ -2598,7 +2569,7 @@ window.travel2026Data = {
       ],
       "type": "pause",
       "priority": "muy alta",
-      "tempo": "4-6 días",
+      "tempo": "4 noches",
       "role": "Comida, té, pandas y base Sichuan",
       "summary": "Una de las bases urbanas más tentadoras de China: comida intensa, casas de té, parques, pandas y salidas budistas.",
       "why": "Para gastronomía y vida urbana puede ser central; los pandas suman una experiencia animal ética si se hace como conservación/observación, no contacto.",
@@ -2791,8 +2762,8 @@ window.travel2026Data = {
     },
     {
       "id": "seoul",
-      "block": "korea-taiwan",
-      "dates": "13-17 sep candidato",
+      "block": "korea",
+      "dates": "21-26 sep",
       "place": "Seúl",
       "country": "Corea del Sur",
       "phase": "Corea",
@@ -2802,7 +2773,7 @@ window.travel2026Data = {
       ],
       "type": "anchor",
       "priority": "alta",
-      "tempo": "3-4 días",
+      "tempo": "5 noches",
       "role": "Entrada coreana intensa",
       "summary": "Comida, cafés, diseño, noche, barrios, palacios y base urbana antes del feriado de Chuseok.",
       "why": "Corea entra como contraste fuerte entre China y Japón. La clave es verla antes de Chuseok, no quedarse bloqueado por traslados internos.",
@@ -2834,7 +2805,7 @@ window.travel2026Data = {
           "https://www.customs.go.kr/engportal/cm/cntnts/cntntsView.do?cntntsId=7401&mi=13284"
         ]
       ],
-      "order": "54"
+      "order": "55"
     },
     {
       "id": "busan-gyeongju",
@@ -2879,8 +2850,8 @@ window.travel2026Data = {
     },
     {
       "id": "taipei-sep",
-      "block": "korea-taiwan",
-      "dates": "17-21 sep candidato",
+      "block": "taiwan",
+      "dates": "16-21 sep",
       "place": "Taipéi",
       "country": "Taiwán",
       "phase": "Taiwán",
@@ -2890,7 +2861,7 @@ window.travel2026Data = {
       ],
       "type": "anchor",
       "priority": "alta",
-      "tempo": "4 días",
+      "tempo": "5 noches",
       "role": "Comida, templos y escena queer antes de Japón",
       "summary": "Taipéi entra como ciudad amable, gastronómica, queer y muy distinta a Corea/Japón. Septiembre tiene riesgo de tifón, así que conviene hacer base urbana.",
       "why": "Es una capa cultural china/taiwanesa contemporánea que no se parece a China continental ni a Japón; además suma noche queer y comida fuerte.",
@@ -2919,13 +2890,13 @@ window.travel2026Data = {
           "https://hotspringmuseum.taipei/en/"
         ]
       ],
-      "order": "56"
+      "order": "50"
     },
     {
       "id": "beitou-hot-springs",
-      "order": "55b",
-      "block": "korea-taiwan",
-      "dates": "13-21 sep buffer",
+      "order": "51",
+      "block": "taiwan",
+      "dates": "16-21 sep flexible",
       "place": "Beitou / Xinbeitou hot springs",
       "country": "Taiwán",
       "phase": "Taiwán",
@@ -3054,9 +3025,9 @@ window.travel2026Data = {
     },
     {
       "id": "tokyo",
-      "order": "58",
+      "order": "62",
       "block": "japan",
-      "dates": "fin sep",
+      "dates": "8-20 oct",
       "place": "Tokio",
       "country": "Japón",
       "phase": "Japón",
@@ -3066,7 +3037,7 @@ window.travel2026Data = {
       ],
       "type": "anchor",
       "priority": "muy alta",
-      "tempo": "7-14 días",
+      "tempo": "12 noches",
       "role": "Reset urbano",
       "summary": "Base larga para ordenar cuerpo, ropa, presupuesto, comida, barrios y vida queer/social después de China.",
       "why": "Tokio puede ser inicio de Japón y laboratorio de rutina. No hace falta verlo todo: elegir barrios, comer bien y respirar.",
@@ -3223,9 +3194,9 @@ window.travel2026Data = {
     },
     {
       "id": "kanazawa",
-      "order": "62",
+      "order": "63",
       "block": "japan",
-      "dates": "sep-oct",
+      "dates": "20-25 oct",
       "place": "Kanazawa",
       "country": "Japón",
       "phase": "Japón",
@@ -3235,7 +3206,7 @@ window.travel2026Data = {
       ],
       "type": "route",
       "priority": "alta",
-      "tempo": "2-4 días",
+      "tempo": "5 noches",
       "role": "Artes, jardín y comida",
       "summary": "Ciudad elegante, más chica que Tokio/Kyoto, con jardín, mercados, artesanía y buen ritmo.",
       "why": "Puede ser una base japonesa más calma y sofisticada antes de Kansai.",
@@ -3261,9 +3232,9 @@ window.travel2026Data = {
     },
     {
       "id": "takayama",
-      "order": "63",
+      "order": "64",
       "block": "japan",
-      "dates": "sep-oct opcional",
+      "dates": "25-29 oct",
       "place": "Takayama / Hida",
       "country": "Japón",
       "phase": "Japón",
@@ -3273,7 +3244,7 @@ window.travel2026Data = {
       ],
       "type": "route",
       "priority": "media-alta",
-      "tempo": "2-3 días",
+      "tempo": "4 noches",
       "role": "Montaña, madera y pueblos",
       "summary": "Viejo Japón de montaña, mercados matinales y posible puente a Shirakawa-go.",
       "why": "Suma paisaje y arquitectura rural sin ir todavía a rutas más complejas.",
@@ -3300,9 +3271,9 @@ window.travel2026Data = {
     },
     {
       "id": "kyoto",
-      "order": "64",
+      "order": "67",
       "block": "japan",
-      "dates": "sep-oct",
+      "dates": "5-13 nov",
       "place": "Kyoto",
       "country": "Japón",
       "phase": "Japón",
@@ -3312,7 +3283,7 @@ window.travel2026Data = {
       ],
       "type": "anchor",
       "priority": "muy alta",
-      "tempo": "5-10 días",
+      "tempo": "8 noches",
       "role": "Templos, barrios y koyo",
       "summary": "Imprescindible pero delicada: puede ser sublime o una máquina turística si se hace mal.",
       "why": "Necesita tiempo, madrugadas selectivas y barrios. No hacer Kyoto como lista de templos famosos.",
@@ -3345,9 +3316,9 @@ window.travel2026Data = {
     },
     {
       "id": "osaka",
-      "order": "65",
+      "order": "69",
       "block": "japan",
-      "dates": "sep-oct",
+      "dates": "15-17 nov",
       "place": "Osaka",
       "country": "Japón",
       "phase": "Japón",
@@ -3357,7 +3328,7 @@ window.travel2026Data = {
       ],
       "type": "anchor",
       "priority": "alta",
-      "tempo": "3-6 días",
+      "tempo": "2 noches",
       "role": "Comida y noche",
       "summary": "Contrapeso de Kyoto: más calle, comida, bares, queer/social y energía urbana.",
       "why": "Para gastronomía y sociabilidad puede ser clave. También sirve como base logística para Kansai.",
@@ -3423,9 +3394,9 @@ window.travel2026Data = {
     },
     {
       "id": "koyasan",
-      "order": "67",
+      "order": "68",
       "block": "japan",
-      "dates": "sep-oct",
+      "dates": "13-15 nov",
       "place": "Koyasan",
       "country": "Japón",
       "phase": "Japón",
@@ -3435,7 +3406,7 @@ window.travel2026Data = {
       ],
       "type": "pause",
       "priority": "muy alta",
-      "tempo": "1-2 noches",
+      "tempo": "2 noches",
       "role": "Ancla espiritual",
       "summary": "Shukubo, Okunoin, comida vegetariana budista y silencio. Alta prioridad dentro de Japón.",
       "why": "Es uno de los mejores lugares del viaje para espiritualidad estructurada sin inventarla.",
@@ -3509,9 +3480,9 @@ window.travel2026Data = {
     },
     {
       "id": "naoshima",
-      "order": "69",
+      "order": "66",
       "block": "japan",
-      "dates": "sep-oct opcional",
+      "dates": "2-5 nov",
       "place": "Naoshima / Setouchi",
       "country": "Japón",
       "phase": "Japón",
@@ -3521,7 +3492,7 @@ window.travel2026Data = {
       ],
       "type": "pause",
       "priority": "media",
-      "tempo": "1-3 días",
+      "tempo": "3 noches",
       "role": "Arte, islas y arquitectura",
       "summary": "Arte contemporáneo, museos, mar interior y ritmo lento.",
       "why": "Puede ser una pausa muy distinta si venís de templos y ciudades. También conecta con sensibilidad arquitectónica.",
@@ -3548,9 +3519,9 @@ window.travel2026Data = {
     },
     {
       "id": "hiroshima-miyajima",
-      "order": "70",
+      "order": "65",
       "block": "japan",
-      "dates": "sep-oct opcional",
+      "dates": "29 oct - 2 nov",
       "place": "Hiroshima / Miyajima",
       "country": "Japón",
       "phase": "Japón",
@@ -3560,7 +3531,7 @@ window.travel2026Data = {
       ],
       "type": "route",
       "priority": "media-alta",
-      "tempo": "2-4 días",
+      "tempo": "4 noches",
       "role": "Memoria, isla y comida",
       "summary": "Paz/memoria en Hiroshima y santuario/monte en Miyajima.",
       "why": "Agrega una dimensión histórica y ética muy fuerte, además de comida excelente.",
@@ -3587,9 +3558,9 @@ window.travel2026Data = {
     },
     {
       "id": "san-francisco",
-      "order": "81",
+      "order": "80",
       "block": "west-us",
-      "dates": "6-9 nov",
+      "dates": "17-24 nov",
       "place": "San Francisco",
       "country": "Estados Unidos",
       "phase": "EEUU",
@@ -3598,7 +3569,7 @@ window.travel2026Data = {
         -122.4194
       ],
       "type": "urban",
-      "tempo": "base",
+      "tempo": "7 noches",
       "priority": "alta",
       "summary": "Ciudad cara pero muy buena como aterrizaje post-Japón: barrios, comida, museos, costa y posible base social.",
       "why": "Funciona como entrada natural a EEUU oeste y transición después de Asia.",
@@ -3621,7 +3592,8 @@ window.travel2026Data = {
           "SF Travel",
           "https://www.sftravel.com/"
         ]
-      ]
+      ],
+      "role": "Base con alojamiento incluido"
     },
     {
       "id": "los-angeles",
@@ -3814,9 +3786,9 @@ window.travel2026Data = {
     },
     {
       "id": "montevideo-return",
-      "order": "94",
-      "block": "latam-return",
-      "dates": "2 dic",
+      "order": "90",
+      "block": "return",
+      "dates": "25-26 nov",
       "place": "Montevideo",
       "country": "Uruguay",
       "phase": "LatAm",
@@ -3826,8 +3798,8 @@ window.travel2026Data = {
       ],
       "type": "return",
       "tempo": "llegada",
-      "priority": "confirmar",
-      "summary": "Llegada objetivo a Uruguay el 2 de diciembre.",
+      "priority": "objetivo",
+      "summary": "Llegada prevista a Uruguay el 25-26 de noviembre, antes del 4 de diciembre.",
       "why": "Cierre operativo del tramo Asia + regreso.",
       "pause": "Fin de ruta, ordenar gastos y aprendizajes.",
       "food": "Casa / regreso.",
@@ -3841,13 +3813,206 @@ window.travel2026Data = {
         "no llegar con conexiones demasiado justas"
       ],
       "links": []
+    },
+    {
+      "id": "hanoi",
+      "order": "32",
+      "block": "vietnam",
+      "dates": "10-11 ago",
+      "place": "Hanói",
+      "country": "Vietnam",
+      "phase": "Vietnam",
+      "coords": [
+        21.0278,
+        105.8342
+      ],
+      "type": "anchor",
+      "priority": "confirmado",
+      "tempo": "1 noche",
+      "role": "Conexión al vuelo comprado",
+      "summary": "Una noche de margen antes del itinerario emitido HAN-DEL-ATH. Salida el 11 de agosto y llegada a Atenas el 12.",
+      "why": "Evita una conexión doméstica demasiado justa antes del vuelo largo.",
+      "ideas": [
+        "Dormir cerca de una conexión simple al aeropuerto",
+        "Check-in temprano y documentos offline"
+      ],
+      "pause": "Noche logística, no un nuevo bloque de turismo.",
+      "food": "Una última comida vietnamita sin alejarse demasiado.",
+      "social": "Priorizar descanso.",
+      "cautions": [
+        "IndiGo 6E1634 sale el 11 de agosto",
+        "Conexión en Delhi antes de 6E1901",
+        "Billete emitido y no reembolsable"
+      ],
+      "links": [
+        [
+          "Vietnam Tourism Hanoi",
+          "https://vietnam.travel/places-to-go/northern-vietnam/ha-noi"
+        ]
+      ]
+    },
+    {
+      "id": "peloponnese",
+      "order": "35",
+      "block": "greece",
+      "dates": "27-31 ago",
+      "place": "Peloponeso / mainland",
+      "country": "Grecia",
+      "phase": "Grecia",
+      "coords": [
+        37.5079,
+        22.3735
+      ],
+      "type": "route",
+      "priority": "por definir",
+      "tempo": "4 noches",
+      "role": "Cierre terrestre",
+      "summary": "Cuatro noches para arqueología, costa o una base tranquila antes de volar a China.",
+      "ideas": [
+        "Nafplio y Epidauro",
+        "Mystras o costa según transporte"
+      ],
+      "cautions": [
+        "No abrir demasiadas bases",
+        "Reservar el vuelo a China con margen"
+      ],
+      "links": [
+        [
+          "Visit Greece Peloponnese",
+          "https://www.visitgreece.gr/mainland/peloponnese/"
+        ]
+      ]
+    },
+    {
+      "id": "beijing",
+      "order": "40",
+      "block": "china",
+      "dates": "1-5 sep",
+      "place": "Pekín",
+      "country": "China",
+      "phase": "China",
+      "coords": [
+        39.9042,
+        116.4074
+      ],
+      "type": "anchor",
+      "priority": "muy alta",
+      "tempo": "4 noches",
+      "role": "Entrada histórica",
+      "summary": "Ciudad imperial, hutongs, arte y una salida bien elegida a la Gran Muralla.",
+      "ideas": [
+        "Ciudad Prohibida",
+        "Templo del Cielo",
+        "Gran Muralla",
+        "798 Art District"
+      ],
+      "cautions": [
+        "Reservas nominales",
+        "Apps y pagos",
+        "Calor residual"
+      ],
+      "links": []
+    },
+    {
+      "id": "shanghai",
+      "order": "43",
+      "block": "china",
+      "dates": "12-16 sep",
+      "place": "Shanghái",
+      "country": "China",
+      "phase": "China",
+      "coords": [
+        31.2304,
+        121.4737
+      ],
+      "type": "anchor",
+      "priority": "alta",
+      "tempo": "4 noches",
+      "role": "Cierre urbano y salida a Taiwán",
+      "summary": "Arquitectura, arte contemporáneo, comida y un final logístico cómodo antes de Taipéi.",
+      "ideas": [
+        "West Bund",
+        "French Concession",
+        "museos y galerías",
+        "cafés"
+      ],
+      "cautions": [
+        "Reservar vuelo a Taipéi",
+        "Apps y pagos"
+      ],
+      "links": []
+    },
+    {
+      "id": "hokkaido",
+      "order": "60",
+      "block": "japan",
+      "dates": "26 sep - 3 oct",
+      "place": "Hokkaidō",
+      "country": "Japón",
+      "phase": "Japón",
+      "coords": [
+        43.2203,
+        142.8635
+      ],
+      "type": "route",
+      "priority": "alta",
+      "tempo": "7 noches",
+      "role": "Inicio norteño",
+      "summary": "Naturaleza, onsen y primeras señales de otoño antes de bajar a Tōhoku.",
+      "ideas": [
+        "Sapporo",
+        "Daisetsuzan o alternativa según clima",
+        "onsen"
+      ],
+      "cautions": [
+        "Clima cambiante",
+        "definir aeropuerto de entrada"
+      ],
+      "links": [
+        [
+          "JNTO Hokkaido",
+          "https://www.japan.travel/en/destinations/hokkaido/"
+        ]
+      ]
+    },
+    {
+      "id": "tohoku",
+      "order": "61",
+      "block": "japan",
+      "dates": "3-8 oct",
+      "place": "Tōhoku",
+      "country": "Japón",
+      "phase": "Japón",
+      "coords": [
+        39.7036,
+        141.1527
+      ],
+      "type": "route",
+      "priority": "alta",
+      "tempo": "5 noches",
+      "role": "Otoño, montaña y onsen",
+      "summary": "Cinco noches para paisaje, pueblos y termas siguiendo el otoño hacia el sur.",
+      "ideas": [
+        "Aomori/Akita",
+        "Nyūtō Onsen o alternativa",
+        "Yamadera según ruta"
+      ],
+      "cautions": [
+        "Elegir un corredor, no toda la región"
+      ],
+      "links": [
+        [
+          "JNTO Tohoku",
+          "https://www.japan.travel/en/destinations/tohoku/"
+        ]
+      ]
     }
   ],
   "budget": {
-    "updated": "2026-07-17",
+    "updated": "2026-07-29",
     "currency": "USD",
-    "scope": "Estimación 25 junio - 2 diciembre 2026: Asia compactada, Japón adelantado, cierre EEUU oeste y LatAm hacia Uruguay.",
-    "summary": "Presupuesto realista de la ruta completa hasta el 2 de diciembre: alrededor de $31.500, calibrado con el perfil de gasto real de Tailandia. $29.500 queda como escenario controlado y $32.500 como techo prudente.",
+    "scope": "Estimación completa 25 junio - 26 noviembre 2026, con China, Taiwán/Corea breves, Japón largo y San Francisco con alojamiento incluido.",
+    "summary": "Base realista total: $26.176. Ya pagado/retirado y registrado: $5.253 en verde; quedan $20.924. El vuelo Hanói-Delhi-Atenas de $296,40 ya está emitido. Cámara, lente y accesorio ($1.463,12) quedan fuera del viaje.",
     "fixedPaid": [
       {
         "label": "Montevideo → Buenos Aires",
@@ -4121,8 +4286,8 @@ window.travel2026Data = {
         "date": "2026-07-02",
         "scope": "Tailandia",
         "column": "Extras",
-        "label": "Tailandia julio: experiencias y equipo",
-        "amount": 192.83,
+        "label": "Tailandia julio: experiencias y bienestar",
+        "amount": 131.11,
         "status": "conciliado",
         "items": [
           {
@@ -4132,12 +4297,9 @@ window.travel2026Data = {
           {
             "label": "Yunomori Onsen",
             "amount": 40.28
-          },
-          {
-            "label": "Accesorio Zoom Camera",
-            "amount": 61.72
           }
-        ]
+        ],
+        "originalAmount": 131.11
       },
       {
         "id": "public-expense-017",
@@ -4210,29 +4372,101 @@ window.travel2026Data = {
             "amount": 1.9
           }
         ]
+      },
+      {
+        "id": "indonesia-cash-other-card-202607",
+        "date": "julio",
+        "scope": "Indonesia",
+        "column": "Día",
+        "label": "Retiro de efectivo con otra tarjeta",
+        "originalAmount": 148,
+        "originalCurrency": "USD",
+        "amount": 148,
+        "status": "cash-envelope",
+        "source": "Adelanto julio; no sumar nuevamente sus asignaciones en efectivo"
+      },
+      {
+        "id": "indonesia-rinjani-deposit-20260717",
+        "date": "2026-07-17",
+        "scope": "Indonesia",
+        "column": "Extras",
+        "label": "Rinjani — anticipo",
+        "originalAmount": 49,
+        "originalCurrency": "USD",
+        "amount": 49,
+        "status": "pagado-pendiente-conciliar",
+        "source": "Declarado por usuario; fuera del cierre principal"
+      },
+      {
+        "id": "indonesia-rinjani-balance-20260717",
+        "date": "2026-07-17",
+        "scope": "Indonesia",
+        "column": "Extras",
+        "label": "Rinjani — saldo",
+        "originalAmount": 2500000,
+        "originalCurrency": "IDR",
+        "amount": 137,
+        "status": "pagado-pendiente-medio",
+        "source": "Factura: saldo contractual USD 137; efectivo/tarjeta por confirmar"
+      },
+      {
+        "id": "indonesia-komodo-20260717",
+        "date": "2026-07-17",
+        "scope": "Indonesia",
+        "column": "Extras",
+        "label": "Komodo 3D2N",
+        "originalAmount": 345,
+        "originalCurrency": "USD",
+        "amount": 345,
+        "status": "pagado-otra-tarjeta",
+        "source": "Declarado por usuario; fuera del cierre principal"
+      },
+      {
+        "id": "indonesia-open-water-card-202607",
+        "date": "julio",
+        "scope": "Indonesia",
+        "column": "Extras",
+        "label": "Curso Open Water — parte con tarjeta",
+        "originalAmount": 1400000,
+        "originalCurrency": "IDR",
+        "amount": 79.89,
+        "status": "pagado-pendiente-conciliar",
+        "source": "IDR 3.500.000 adicionales salieron del efectivo ya retirado y no se suman otra vez"
+      },
+      {
+        "id": "greece-han-ath-20260729",
+        "date": "2026-07-29",
+        "scope": "Grecia",
+        "column": "Traslados",
+        "label": "Trip.com / IndiGo HAN-DEL-ATH",
+        "originalAmount": 296.4,
+        "originalCurrency": "USD",
+        "amount": 296.4,
+        "status": "pagado-ticket-emitido",
+        "source": "E-receipt Trip.com; vuelo 11-12 agosto"
       }
     ],
     "scenarios": [
       {
         "id": "lean",
         "label": "Controlado",
-        "total": 29500,
-        "remaining": 25241,
-        "note": "Posible con Uzbekistán o Sri Lanka baratos, Grecia compartida, Japón muy cuidado, EEUU sin alojamiento y pocas compras no esenciales."
+        "total": 23900,
+        "remaining": 18647.22,
+        "note": "Grecia y Japón muy cuidados, vuelos comprados pronto y pocas compras no esenciales."
       },
       {
         "id": "realistic",
-        "label": "Ruta completa",
-        "total": 31500,
-        "remaining": 27241,
-        "note": "Estimación central ajustada al gasto observado: alojamiento económico, vida diaria mid-range, transporte cómodo y experiencias selectivas."
+        "label": "Ruta actual",
+        "total": 26176.38,
+        "remaining": 20923.6,
+        "note": "Base completa con $5.252,78 ya registrados en verde y $20.923,60 pendientes."
       },
       {
         "id": "high",
         "label": "Techo prudente",
-        "total": 32500,
-        "remaining": 28241,
-        "note": "Margen para Kirguistán guiado, algo de sobrecosto en Grecia o Japón y variación de vuelos. Cámara y lentes siguen excluidos."
+        "total": 28500,
+        "remaining": 23247.22,
+        "note": "Margen para agosto caro en Grecia, vuelos menos favorables y Japón con más experiencias."
       }
     ],
     "optionalAddOns": [],
@@ -4257,199 +4491,200 @@ window.travel2026Data = {
           "high": 2840
         },
         "paid": 2012.05,
-        "extrasPaid": 234.27,
+        "extrasPaid": 172.55,
         "note": "Bloque cerrado con gasto real conciliado al 16/07. La proyección histórica se conserva en datos, pero la tabla muestra únicamente los importes reales verdes."
       },
       {
         "block": "indonesia",
-        "nights": 24,
+        "nights": 21,
         "daily": {
-          "low": 50,
-          "realistic": 70,
-          "high": 140
+          "low": 30,
+          "realistic": 34,
+          "high": 55
         },
         "extras": {
-          "low": 500,
-          "realistic": 700,
-          "high": 2500
+          "low": 560,
+          "realistic": 610.89,
+          "high": 900
         },
         "total": {
-          "low": 1700,
-          "realistic": 2380,
-          "high": 5860
+          "low": 1180,
+          "realistic": 1330.75,
+          "high": 1800
         },
-        "paid": 351.86,
-        "note": "Veinticuatro noches para Lombok, Rinjani, Komodo/Flores y Bali. Extras cubren Rinjani, Komodo y una prueba de buceo; una certificación completa se agregaría aparte."
+        "paid": 499.86,
+        "extrasPaid": 610.89,
+        "note": "Incluye lo ya registrado y $220 pendientes en Labuan Bajo. El retiro adicional de $148 se cuenta una vez; IDR 3,5 M del curso se documentan como uso de ese efectivo, no como gasto adicional."
+      },
+      {
+        "block": "vietnam",
+        "nights": 7,
+        "daily": {
+          "low": 60,
+          "realistic": 75,
+          "high": 105
+        },
+        "extras": {
+          "low": 150,
+          "realistic": 225,
+          "high": 315
+        },
+        "total": {
+          "low": 600,
+          "realistic": 750,
+          "high": 1050
+        },
+        "note": "HCMC 3, Hoi An/Da Nang 3 y Hanói 1; incluye dos vuelos internos."
       },
       {
         "block": "greece",
-        "nights": 18,
+        "nights": 19,
         "daily": {
-          "low": 90,
-          "realistic": 120,
-          "high": 220
-        },
-        "extras": {
-          "low": 150,
-          "realistic": 350,
-          "high": 900
-        },
-        "total": {
-          "low": 1770,
-          "realistic": 2510,
-          "high": 4860
-        },
-        "note": "Grecia en agosto con alojamiento compartido y conocimiento local. Sin compartir habitación, este bloque puede subir entre $450 y $990."
-      },
-      {
-        "block": "central",
-        "nights": 7,
-        "daily": {
-          "low": 65,
-          "realistic": 90,
+          "low": 110,
+          "realistic": 135,
           "high": 180
         },
         "extras": {
-          "low": 300,
-          "realistic": 600,
-          "high": 1800
+          "low": 410,
+          "realistic": 535,
+          "high": 780
         },
         "total": {
-          "low": 755,
-          "realistic": 1230,
-          "high": 3060
+          "low": 2500,
+          "realistic": 3100,
+          "high": 4200
         },
-        "note": "El caso realista usa Kirguistán independiente con montaña/guía. Elegir Uzbekistán urbano-cultural puede bajar este bloque unos $655 incluyendo traslados."
-      },
-      {
-        "block": "nepal",
-        "nights": 4,
-        "daily": {
-          "low": 55,
-          "realistic": 65,
-          "high": 130
-        },
-        "extras": {
-          "low": 100,
-          "realistic": 120,
-          "high": 600
-        },
-        "total": {
-          "low": 320,
-          "realistic": 380,
-          "high": 1120
-        },
-        "note": "Nepal breve y cultural: valle de Katmandú, entradas y una práctica seria si aparece. No presupone trekking grande."
+        "note": "Atenas 7, Naxos 8 y Peloponeso/mainland 4. Agosto y habitación privada explican el nivel."
       },
       {
         "block": "china",
-        "nights": 8,
+        "nights": 15,
         "daily": {
-          "low": 65,
+          "low": 75,
           "realistic": 90,
-          "high": 170
+          "high": 125
         },
         "extras": {
-          "low": 200,
-          "realistic": 250,
-          "high": 900
+          "low": 225,
+          "realistic": 350,
+          "high": 425
         },
         "total": {
-          "low": 720,
-          "realistic": 970,
-          "high": 2260
+          "low": 1350,
+          "realistic": 1700,
+          "high": 2300
         },
-        "note": "China compacto: entradas, pandas, Emei/Leshan o té serio. Trenes y cambios de ciudad quedan en traslados."
+        "note": "Pekín, Xi'an, Chengdu y Shanghái; trenes internos y entradas incluidos en el bloque."
       },
       {
-        "block": "korea-taiwan",
-        "nights": 8,
+        "block": "taiwan",
+        "nights": 5,
         "daily": {
-          "low": 90,
-          "realistic": 125,
-          "high": 220
+          "low": 80,
+          "realistic": 100,
+          "high": 140
         },
         "extras": {
-          "low": 150,
-          "realistic": 300,
-          "high": 700
+          "low": 100,
+          "realistic": 150,
+          "high": 200
         },
         "total": {
-          "low": 870,
-          "realistic": 1300,
-          "high": 2460
+          "low": 500,
+          "realistic": 650,
+          "high": 900
         },
-        "optional": false,
-        "note": "Corea/Taiwán compacto: extras para termas, museos, temple stay o alguna salida concreta; comida/cafés quedan en día."
+        "note": "Cinco noches en Taipéi con Beitou/Jiufen/Yangmingshan según clima."
+      },
+      {
+        "block": "korea",
+        "nights": 5,
+        "daily": {
+          "low": 85,
+          "realistic": 110,
+          "high": 150
+        },
+        "extras": {
+          "low": 125,
+          "realistic": 150,
+          "high": 250
+        },
+        "total": {
+          "low": 550,
+          "realistic": 700,
+          "high": 1000
+        },
+        "note": "Cinco noches en Seúl; no incluye Busan."
       },
       {
         "block": "japan",
-        "nights": 46,
+        "nights": 52,
         "daily": {
-          "low": 95,
-          "realistic": 135,
-          "high": 220
+          "low": 105,
+          "realistic": 125,
+          "high": 175
         },
         "extras": {
-          "low": 500,
-          "realistic": 850,
-          "high": 2500
+          "low": 740,
+          "realistic": 1100,
+          "high": 1400
         },
         "total": {
-          "low": 4870,
-          "realistic": 7060,
-          "high": 12620
+          "low": 6200,
+          "realistic": 7600,
+          "high": 10500
         },
-        "note": "Japón ajustado al perfil real: habitación privada, cafés/comidas elegidas y base larga. Extras cubren shukubo, onsen/ryokan puntual, museos y experiencias especiales."
+        "note": "Habitación privada sencilla, cafés/comidas elegidas, bastante movimiento y experiencias selectivas durante 52 noches."
       },
       {
         "block": "west-us",
-        "nights": 6,
+        "nights": 7,
         "daily": {
-          "low": 95,
-          "realistic": 115,
-          "high": 260
+          "low": 75,
+          "realistic": 100,
+          "high": 150
         },
         "extras": {
-          "low": 200,
-          "realistic": 250,
-          "high": 1200
+          "low": 125,
+          "realistic": 150,
+          "high": 250
         },
         "total": {
-          "low": 770,
-          "realistic": 940,
-          "high": 2760
+          "low": 650,
+          "realistic": 850,
+          "high": 1300
         },
-        "note": "EEUU oeste breve: promedio bajado porque probablemente no paga alojamiento. Extras para museos o una salida puntual."
+        "note": "Alojamiento incluido; presupuesto para comida, transporte y actividades."
       },
       {
-        "block": "latam-return",
-        "nights": 20,
+        "block": "return",
+        "nights": 2,
         "daily": {
-          "low": 60,
-          "realistic": 105,
-          "high": 170
+          "low": 0,
+          "realistic": 0,
+          "high": 0
         },
         "extras": {
-          "low": 250,
-          "realistic": 400,
-          "high": 1200
+          "low": 0,
+          "realistic": 0,
+          "high": 0
         },
         "total": {
-          "low": 1450,
-          "realistic": 2500,
-          "high": 4600
+          "low": 0,
+          "realistic": 0,
+          "high": 0
         },
-        "note": "Veinte noches para bajar hacia Uruguay con habitación privada y ritmo móvil. El promedio admite países baratos y otros más caros; Extras quedan para tours o comidas especiales."
+        "note": "Días de tránsito; el costo está en Traslados."
       }
     ],
     "transportBudgets": [
       {
-        "label": "Buffer",
-        "low": 2000,
-        "realistic": 2350,
-        "high": 6000,
-        "paid": 106.75
+        "label": "Seguro, conectividad y colchón",
+        "low": 1700,
+        "realistic": 2256.75,
+        "high": 3500,
+        "paid": 106.75,
+        "note": "Incluye $650 operativos + $1.500 de colchón pendientes y $106,75 ya registrados."
       }
     ],
     "destinationDaily": {
@@ -4596,18 +4831,52 @@ window.travel2026Data = {
         "realistic": 100,
         "high": 170,
         "note": "Pausa cultural caminable, pero alojamiento histórico puede subir."
+      },
+      "hanoi": {
+        "low": 35,
+        "realistic": 65,
+        "high": 120,
+        "note": "Una noche logística antes del vuelo largo."
+      },
+      "athens": {
+        "low": 100,
+        "realistic": 145,
+        "high": 220,
+        "note": "Agosto, habitación privada y museos/vida urbana."
+      },
+      "beijing": {
+        "low": 75,
+        "realistic": 105,
+        "high": 160,
+        "note": "Entradas, traslados y una salida a la Gran Muralla."
+      },
+      "shanghai": {
+        "low": 80,
+        "realistic": 115,
+        "high": 180,
+        "note": "Ciudad grande, arte, cafés y salida internacional."
+      },
+      "taipei-sep": {
+        "low": 80,
+        "realistic": 110,
+        "high": 170,
+        "note": "Taipéi breve con comida, cafés y Beitou."
+      },
+      "san-francisco": {
+        "low": 75,
+        "realistic": 100,
+        "high": 160,
+        "note": "Alojamiento incluido."
       }
     },
     "assumptions": [
-      "Perfil real observado: alojamiento privado económico, comida/cafés elegidos, transporte local cómodo y experiencias buenas cuando valen la pena.",
-      "Vietnam/Camboya sale del itinerario activo; sus dossiers quedan guardados para recuperar si cambia la ruta.",
-      "Tailandia termina el 14 de julio; Indonesia queda en 24 noches con entrada confirmada por Lombok, Komodo como ancla y el resto abierto entre Flores y Bali.",
-      "Grecia entra con 18 noches. Uzbekistán, Kirguistán y Sri Lanka comparten una semana de decisión; Nepal queda en 4 noches, China y Corea/Taiwán en 8 cada uno.",
-      "Japón mantiene 46 noches; EEUU oeste queda en 6 y LatAm usa las 20 noches restantes hasta el 2 de diciembre.",
-      "Modelo recalibrado con Tailandia como señal real: apuntar a día normal cómodo, no lujo; extras y traslados solo cuando son costos realmente excepcionales.",
-      "Extras cubre solo costos excepcionales: entradas/tours/guías/permisos/retiros puntuales, Komodo, safari, WNG/montaña, shukubo/onsen o museos especiales. Comida, cafés, transporte local y vida normal quedan en día.",
-      "Seguro, salud, vacunas, pasaportes, visas/eSIM y margen de cambios quedan dentro de un único buffer de $2.000; lo ya gastado se muestra en verde.",
-      "Drivers principales a vigilar: Komodo, Grecia en agosto, la conectividad del bloque comodín, Koyasan/Kumano/onsen y los vuelos intercontinentales."
+      "Itinerario activo: Komodo; Vietnam 4-11 ago; Grecia 12-31 ago; China 1-16 sep; Taiwán 16-21; Corea 21-26; Japón 26 sep-17 nov; San Francisco 17-24 nov; regreso 24-26 nov.",
+      "El presupuesto pendiente original era $21.220. Tras pagar $296,40 de Hanói-Atenas, quedan $20.923,60; el total económico no cambia, solo pasa de gris a verde.",
+      "Komodo ($345), Rinjani ($49 + $137), el retiro adicional ($148) y la parte con tarjeta del Open Water (IDR 1,4 M = $79,89) están registrados en verde.",
+      "Los IDR 3,5 M del Open Water pagados en efectivo explican parte de los retiros y no se suman encima de ellos.",
+      "El informe del 16 de julio es un adelanto: el cierre final de julio lo reemplazará por source_id/movimiento, no se agregará como un segundo mes.",
+      "Cámara, lente y accesorio ($1.463,12) están excluidos del presupuesto del viaje.",
+      "Perfil real: habitación privada sencilla, comida y cafés elegidos, transporte cómodo y experiencias buenas cuando valen la pena."
     ],
     "sources": [
       [
@@ -4617,18 +4886,6 @@ window.travel2026Data = {
       [
         "Budget Your Trip - Indonesia",
         "https://www.budgetyourtrip.com/indonesia"
-      ],
-      [
-        "Budget Your Trip - Sri Lanka",
-        "https://www.budgetyourtrip.com/sri-lanka"
-      ],
-      [
-        "Visit Kyrgyzstan - presupuesto",
-        "https://www.visitkyrgyzstan.org/budget/"
-      ],
-      [
-        "World Nomad Games 2026",
-        "https://visitkyrgyzstan.kg/tour/world-nomad-games-2026/"
       ],
       [
         "Budget Your Trip - China",
@@ -4651,10 +4908,6 @@ window.travel2026Data = {
         "https://www.komodoexplorer.com/blog/komodo-tour-price-guide-2026"
       ],
       [
-        "Angkor Pass precios 2026",
-        "https://helloangkor.com/angkor-ticket-prices/"
-      ],
-      [
         "Rinjani trekking precios 2026",
         "https://rinjanidawnadventures.com/mount-rinjani-trek-prices-2026/"
       ],
@@ -4675,14 +4928,6 @@ window.travel2026Data = {
         "https://www.byklo.rent/en/blog/chiang-mai-cooking-class-guide/"
       ],
       [
-        "Phong Nha Cave precios 2026",
-        "https://phongnhaviet.com/destination/central/paradise-cave-phong-nha"
-      ],
-      [
-        "World Nomad Games 2026 tickets",
-        "https://worldnomadgames.org/en/page/Tickets/"
-      ],
-      [
         "Wise - cambio UYU/USD",
         "https://wise.com/gb/currency-converter/uyu-to-usd-rate"
       ],
@@ -4699,84 +4944,85 @@ window.travel2026Data = {
       {
         "block": "thailand",
         "label": "Traslados internos Tailandia",
-        "low": 60,
-        "realistic": 100,
-        "high": 220,
+        "low": 48.05,
+        "realistic": 48.05,
+        "high": 48.05,
         "paid": 48.05,
-        "note": "Bloque cerrado: vuelo CEI-DMK conciliado como traslado interno real."
+        "note": "Bloque cerrado: vuelo CEI-DMK conciliado."
       },
       {
         "block": "indonesia",
-        "label": "Entrada Indonesia + vuelos/ferries internos",
-        "low": 350,
-        "realistic": 550,
-        "high": 1400,
+        "label": "Entrada Indonesia",
+        "low": 210.97,
+        "realistic": 210.97,
+        "high": 210.97,
         "paid": 210.97,
-        "note": "Incluye el vuelo Bangkok-Singapur-Lombok conciliado, ferries y vuelos internos comprados con margen; Komodo queda en extras."
+        "note": "BKK-SIN-LOP ya conciliado; los traslados posteriores se cerrarán con el mes."
+      },
+      {
+        "block": "vietnam",
+        "label": "Labuan Bajo → Vietnam",
+        "low": 350,
+        "realistic": 450,
+        "high": 650,
+        "note": "Vuelo regional todavía por resolver; los vuelos internos están en el bloque Vietnam."
       },
       {
         "block": "greece",
-        "label": "Indonesia → Grecia + internos",
-        "low": 650,
-        "realistic": 800,
-        "high": 1800,
-        "note": "Incluye el salto Indonesia-Grecia y traslados internos o ferries de una ruta concentrada. Agosto exige comprar con margen."
-      },
-      {
-        "block": "central",
-        "label": "Grecia → semana comodín + internos",
-        "low": 550,
-        "realistic": 650,
-        "high": 2000,
-        "note": "Caso central para Kirguistán independiente; Uzbekistán puede ser más barato y un tour/4×4 en Kirguistán más caro."
-      },
-      {
-        "block": "nepal",
-        "label": "Semana comodín → Nepal + internos",
-        "low": 250,
-        "realistic": 500,
-        "high": 1000,
-        "note": "El vuelo desde Asia Central es el riesgo principal; incluye además movimientos mínimos por el valle de Katmandú."
+        "label": "Hanói → Atenas",
+        "low": 500,
+        "realistic": 600,
+        "high": 800,
+        "paid": 296.4,
+        "note": "HAN-DEL-ATH emitido por $296,40; el remanente cubre margen de equipaje/traslados asociados del pool aéreo."
       },
       {
         "block": "china",
-        "label": "Nepal → China + trenes",
-        "low": 300,
-        "realistic": 500,
-        "high": 1300,
-        "note": "Entrada desde Nepal y base para China compacto con trenes eficientes. Los cambios de región suben la logística."
+        "label": "Atenas → Pekín",
+        "low": 400,
+        "realistic": 550,
+        "high": 750,
+        "note": "Entrada a China desde Grecia."
       },
       {
-        "block": "korea-taiwan",
-        "label": "China → Corea → Taiwán + traslados",
-        "low": 300,
-        "realistic": 450,
-        "high": 1200,
-        "note": "Dos saltos regionales más traslados urbanos. Se mantiene razonable si se compra sin esperar al último momento."
+        "block": "taiwan",
+        "label": "Shanghái → Taipéi",
+        "low": 100,
+        "realistic": 150,
+        "high": 250,
+        "note": "Vuelo regional corto."
+      },
+      {
+        "block": "korea",
+        "label": "Taipéi → Seúl",
+        "low": 70,
+        "realistic": 100,
+        "high": 180,
+        "note": "Vuelo regional corto."
       },
       {
         "block": "japan",
-        "label": "Taiwán → Japón + Japón interno",
-        "low": 900,
-        "realistic": 1100,
-        "high": 2800,
-        "note": "Japón interno y entrada desde Taiwán. Sin asumir JR Pass amplio si la ruta se arma con cuidado."
+        "label": "Seúl → Japón",
+        "low": 80,
+        "realistic": 120,
+        "high": 220,
+        "note": "Entrada por Hokkaidō; transporte interno queda dentro del bloque Japón."
       },
       {
         "block": "west-us",
-        "label": "Japón → EEUU oeste + internos",
-        "low": 600,
-        "realistic": 800,
-        "high": 1600,
-        "note": "Vuelo transpacífico más traslados internos mínimos."
+        "label": "Japón → San Francisco",
+        "low": 500,
+        "realistic": 650,
+        "high": 900,
+        "note": "Vuelo transpacífico desde el final de la ruta japonesa."
       },
       {
-        "block": "latam-return",
-        "label": "EEUU → LatAm → Uruguay",
-        "low": 600,
-        "realistic": 950,
-        "high": 2000,
-        "note": "Saltos de regreso hacia Uruguay con más margen para varias escalas latinoamericanas."
+        "block": "return",
+        "label": "San Francisco → Uruguay",
+        "low": 700,
+        "realistic": 880,
+        "high": 1200,
+        "note": "Regreso para llegar el 25-26 de noviembre."
       }
     ]
   },
