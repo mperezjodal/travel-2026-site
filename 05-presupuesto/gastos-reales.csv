@@ -36,7 +36,6 @@ date,scope,column,group,detail,amount_usd,status
 2026-07-02,Tailandia,Día,Tailandia julio: vida diaria y efectivo,Reintegros,-7.05,conciliado
 2026-07-02,Tailandia,Extras,Tailandia julio: experiencias y equipo,"Grand Palace, Ancient City, Ayutthaya y Muay Thai",90.83,conciliado
 2026-07-02,Tailandia,Extras,Tailandia julio: experiencias y equipo,Yunomori Onsen,40.28,conciliado
-2026-07-02,Tailandia,Extras,Tailandia julio: experiencias y equipo,Accesorio Zoom Camera,61.72,conciliado
 2026-07-12,Indonesia,Traslados,Booking.com / Scoot BKK-SIN-LOP,,210.97,conciliado
 2026-07-14,Indonesia,Día,Indonesia julio: llegada y Gili Air,"Tipsea Turtle Gili Air, 3 noches",96.42,pendiente-conciliar
 2026-07-14,Indonesia,Día,Indonesia julio: llegada y Gili Air,Retiro de efectivo Lombok,175.36,pendiente-conciliar
@@ -47,3 +46,9 @@ date,scope,column,group,detail,amount_usd,status
 2026-06-19,Buffer,Extras,Permiso internacional de conducir,,93.00,cerrado
 2026-07-13,Buffer,Extras,Comisiones bancarias sin país atribuible,Comisión depósito ABITAB,11.85,pendiente-conciliar
 2026-07-13,Buffer,Extras,Comisiones bancarias sin país atribuible,Comisión transferencia Tequendama,1.90,pendiente-conciliar
+julio,Indonesia,Día,Efectivo con otra tarjeta,Retiro; no sumar de nuevo sus asignaciones,148.00,cash-envelope
+2026-07-17,Indonesia,Extras,Rinjani,Anticipo,49.00,pagado-pendiente-conciliar
+2026-07-17,Indonesia,Extras,Rinjani,Saldo; medio por confirmar,137.00,pagado-pendiente-medio
+2026-07-17,Indonesia,Extras,Komodo,3D2N,345.00,pagado-otra-tarjeta
+julio,Indonesia,Extras,Curso Open Water,Parte con tarjeta; efectivo ya incluido en retiros,79.89,pagado-pendiente-conciliar
+2026-07-29,Grecia,Traslados,Hanói → Atenas,Trip.com / IndiGo vía Delhi,296.40,pagado-ticket-emitido
