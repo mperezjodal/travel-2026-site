@@ -21,19 +21,23 @@ const phaseColors = {
 const blockAccentColors = {
   thailand: "#0f766e",
   "vietnam-cambodia": "#0891b2",
+  vietnam: "#0891b2",
   indonesia: "#4d7c0f",
   greece: "#0e7490",
   central: "#2563eb",
   nepal: "#047857",
   china: "#b91c1c",
   "korea-taiwan": "#7c3aed",
+  taiwan: "#7c3aed",
+  korea: "#0369a1",
   japan: "#be185d",
   "west-us": "#0f172a",
   "latam-return": "#059669",
+  return: "#059669",
 };
 
-let selectedBlockId = "thailand";
-let selectedStopId = "cnx";
+let selectedBlockId = "indonesia";
+let selectedStopId = "labuan-bajo";
 let selectedIdeaId = null;
 let selectedReminderId = null;
 let selectedDetailType = "block";
