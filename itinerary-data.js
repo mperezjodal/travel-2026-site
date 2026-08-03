@@ -1,302 +1,104 @@
 window.travel2026Data = {
   "blocks": [
     {
-      "id": "thailand",
-      "number": "01",
-      "title": "Tailandia",
-      "dates": "25 jun - 14 jul",
-      "role": "Norte y Bangkok — cerrado",
+      "id": "thailand", "number": "01", "title": "Tailandia", "dates": "25 jun - 14 jul", "role": "Norte y Bangkok — cerrado",
       "climate": "El bloque termina en Bangkok: el frente lluvioso del sur deja Khao Sok y Koh Tao para otro momento.",
       "summary": "Chiang Mai, Chiang Rai y Bangkok: primer bloque completo y ya cerrado.",
       "strategy": "Conservar los importes reales conciliados; no reabrir la proyección histórica.",
-      "practices": [
-        "meditación",
-        "masaje tailandés",
-        "Muay Thai",
-        "chanting budista",
-        "Theravada como contexto"
-      ],
-      "highlights": [
-        "Wat Phra That Doi Suthep",
-        "Wat Pha Lat",
-        "Wat Rong Khun",
-        "Wat Rong Suea Ten",
-        "Wat Tha Sung",
-        "Wat Chaloem Phra Kiat",
-        "Fang/Pong Dueat hot springs",
-        "pelea de Muay Thai en Bangkok",
-        "Bangkok finde"
-      ],
-      "practiceFocus": "No perseguir yoga como eje. En Tailandia lo profundo es Theravada como marco: meditación, monk chat, templos, chanting y masaje tradicional con buen contexto.",
-      "stops": [
-        "cnx",
-        "mae-kampong",
-        "pai-mae",
-        "chiang-rai",
-        "sukhothai",
-        "bangkok",
-        "kanchanaburi"
-      ]
+      "practices": ["meditación", "masaje tailandés", "Muay Thai", "chanting budista", "Theravada como contexto"],
+      "highlights": ["Wat Phra That Doi Suthep", "Wat Pha Lat", "Wat Rong Khun", "Wat Rong Suea Ten", "Bangkok"],
+      "practiceFocus": "No perseguir yoga como eje. En Tailandia lo profundo es Theravada como marco: meditación, templos, chanting y masaje tradicional.",
+      "stops": ["cnx", "mae-kampong", "pai-mae", "chiang-rai", "sukhothai", "bangkok", "kanchanaburi"]
     },
     {
-      "id": "indonesia",
-      "number": "02",
-      "title": "Indonesia",
-      "dates": "14 jul - 4 ago",
-      "role": "Lombok, Gili, Rinjani, Bali y Komodo",
-      "climate": "Java, Bali, Lombok y Flores están en una de sus ventanas más defendibles; agosto 2026 aparece como pico seco en BMKG.",
+      "id": "indonesia", "number": "02", "title": "Indonesia", "dates": "14 jul - 4 ago", "role": "Lombok, Gili, Rinjani, Bali y Komodo",
+      "climate": "Bali, Lombok y Flores están en una de sus ventanas más defendibles del año.",
       "summary": "Bloque ya recorrido en gran parte; cierra con Labuan Bajo y Komodo antes de Vietnam.",
-      "strategy": "Mantener como pagados Rinjani, Komodo, el curso de buceo conocido y los retiros, sin sumar dos veces las asignaciones de efectivo.",
-      "practices": [
-        "yoga con filtro",
-        "gamelan",
-        "melukat",
-        "freediving/buceo",
-        "wildlife sin contacto",
-        "Bali Hindu"
-      ],
-      "highlights": [
-        "Rinjani",
-        "Gili Air y Open Water",
-        "Amed y Sidemen",
-        "Komodo 3D2N",
-        "Padar y mantas"
-      ],
-      "practiceFocus": "Usar Bali para cuerpo, música y agua, pero filtrar fuerte el wellness. Lo valioso: Bali Hindu vivido localmente, gamelan, melukat bien contextualizado, yoga serio y mar.",
-      "stops": [
-        "lombok-rinjani",
-        "gili",
-        "amed",
-        "sidemen",
-        "labuan-bajo",
-        "komodo"
-      ]
+      "strategy": "Mantener los gastos reales sin sumar dos veces las asignaciones de efectivo.",
+      "practices": ["yoga con filtro", "gamelan", "melukat", "buceo", "wildlife sin contacto", "Bali Hindu"],
+      "highlights": ["Rinjani", "Gili Air y Open Water", "Amed y Sidemen", "Komodo 3D2N", "Padar y mantas"],
+      "practiceFocus": "Bali Hindu vivido localmente, gamelan, yoga serio y mar, filtrando fuerte el wellness.",
+      "stops": ["lombok-rinjani", "gili", "amed", "sidemen", "labuan-bajo", "komodo"]
     },
     {
-      "id": "vietnam",
-      "number": "03",
-      "title": "Vietnam",
-      "dates": "4-11 ago",
-      "role": "Saigón, Hoi An y conexión por Hanói",
-      "summary": "Siete noches: Ho Chi Minh City 3, Hoi An/Da Nang 3 y Hanói 1 antes del vuelo confirmado a Atenas.",
-      "strategy": "Usar dos vuelos internos y llegar a Hanói con margen; el 11 de agosto sale el itinerario único HAN-DEL-ATH.",
-      "stops": [
-        "ho-chi-minh",
-        "hoi-an-danang",
-        "hanoi"
-      ],
-      "climate": "Agosto trae calor, humedad y lluvias breves; las bases urbanas y Hoi An permiten ajustar el día sin perder el bloque.",
-      "practices": [
-        "comida vietnamita",
-        "cafés",
-        "arquitectura",
-        "vida urbana"
-      ],
-      "highlights": [
-        "Ho Chi Minh City",
-        "Hoi An",
-        "Da Nang",
-        "Hanói breve"
-      ],
-      "practiceFocus": "Comida, ciudad y contraste norte-sur, sin repetir Halong ni alargar Hanói."
+      "id": "vietnam", "number": "03", "title": "Vietnam", "dates": "4-12 ago", "role": "Saigón, Hoi An y conexión por Hanói",
+      "climate": "Agosto trae calor, humedad y lluvias breves; las bases urbanas permiten ajustar el día.",
+      "summary": "Ocho noches contando el vuelo nocturno: Ho Chi Minh City, Hoi An/Da Nang y Hanói antes del vuelo confirmado a Atenas.",
+      "strategy": "Llegar a Hanói con margen; el 11 de agosto sale el itinerario único HAN-DEL-ATH.",
+      "practices": ["comida vietnamita", "cafés", "arquitectura", "vida urbana"],
+      "highlights": ["Ho Chi Minh City", "Hoi An", "Da Nang", "Hanói breve"],
+      "practiceFocus": "Comida, ciudad y contraste norte-sur, sin repetir Halong ni alargar Hanói.",
+      "stops": ["ho-chi-minh", "hoi-an-danang", "hanoi"]
     },
     {
-      "id": "greece",
-      "number": "04",
-      "title": "Grecia",
-      "dates": "12-31 ago",
-      "role": "Atenas, Naxos y Peloponeso",
-      "climate": "Agosto es seco y muy cálido, pero también temporada alta. Conviene alternar Atenas con una isla o región que permita quedarse varios días sin perseguir ferries.",
-      "summary": "Diecinueve noches: Atenas 7, Naxos 8 y cuatro noches finales de mainland/Peloponeso.",
-      "strategy": "Evitar island hopping en temporada alta; una isla larga y un cierre terrestre contienen ferries y alojamiento.",
-      "practices": [
-        "arqueología",
-        "mar Egeo",
-        "caminatas",
-        "gastronomía",
-        "vida queer"
-      ],
-      "highlights": [
-        "Atenas",
-        "Acrópolis y museos",
-        "Naxos",
-        "Peloponeso",
-        "mar y escena queer"
-      ],
-      "practiceFocus": "Usar Grecia como contraste mediterráneo: historia material, comida, mar y vida urbana, dejando espacio para una base tranquila fuera de Atenas.",
-      "stops": [
-        "athens",
-        "greece-island",
-        "peloponnese"
-      ]
+      "id": "greece", "number": "04", "title": "Grecia", "dates": "12-26 ago", "role": "Atenas y una base de mar",
+      "climate": "Agosto es seco, muy cálido y de temporada alta. Conviene alternar Atenas con una sola isla o región.",
+      "summary": "Catorce noches para Atenas y Naxos o una base equivalente, sin perseguir ferries.",
+      "strategy": "Evitar island hopping y salir el 26 de agosto hacia Taiwán si la tarifa sigue siendo buena.",
+      "practices": ["arqueología", "mar Egeo", "caminatas", "gastronomía", "vida queer"],
+      "highlights": ["Atenas", "Acrópolis y museos", "Naxos", "mar y pueblos"],
+      "practiceFocus": "Historia material, comida, mar y vida urbana con una base tranquila fuera de Atenas.",
+      "stops": ["athens", "greece-island"]
     },
     {
-      "id": "china",
-      "number": "05",
-      "title": "China",
-      "dates": "1-16 sep",
-      "role": "Pekín, Xi'an, Chengdu y Shanghái",
-      "climate": "Septiembre suele ser una buena ventana; conviene salir el 16, antes del Festival de Medio Otoño y de Golden Week.",
-      "summary": "Quince noches para una línea cultural, gastronómica y urbana sustancial antes de Taiwán.",
-      "strategy": "Cuatro bases conectadas por tren; salir antes de Golden Week y no agregar regiones laterales.",
-      "practices": [
-        "té",
-        "taiji/qigong",
-        "budismo/daoísmo",
-        "pandas con contexto",
-        "montaña sagrada"
-      ],
-      "highlights": [
-        "Pekín y Gran Muralla",
-        "Xi'an",
-        "Chengdu, té y comida",
-        "Shanghái"
-      ],
-      "practiceFocus": "Buscar prácticas vivas sin teatralizar: té, montaña sagrada, budismo/daoísmo, taiji o qigong solo si aparece un contexto serio y no una demo para turistas.",
-      "stops": [
-        "beijing",
-        "xian",
-        "chengdu",
-        "shanghai"
-      ]
+      "id": "taiwan", "number": "05", "title": "Taiwán", "dates": "26 ago - 2 sep", "role": "Taipéi, té, termas y naturaleza",
+      "climate": "Fin de agosto sigue siendo caluroso y con riesgo de tifón. Taipéi permite sostener el bloque aunque la montaña se complique.",
+      "summary": "Siete noches para Taipéi y una salida a Alishan o Tainan según el clima.",
+      "strategy": "Reservar primero Taipéi y decidir la escapada con pronóstico de 72 horas; Beitou es el plan robusto.",
+      "practices": ["té taiwanés", "templos vivos", "termas", "mercados nocturnos", "escena queer"],
+      "highlights": ["Taipéi", "Beitou", "Alishan o Tainan", "Longshan", "night markets"],
+      "practiceFocus": "Cultura taiwanesa contemporánea, templos, té y termas con flexibilidad total por tifones.",
+      "stops": ["taipei-sep", "beitou-hot-springs", "alishan", "tainan-taiwan", "taitung-hot-springs-hold"]
     },
     {
-      "id": "taiwan",
-      "number": "06",
-      "title": "Taiwán",
-      "dates": "16-21 sep",
-      "role": "Taipéi breve",
-      "summary": "Cinco noches en Taipéi, con Beitou/Jiufen/Yangmingshan según clima.",
-      "strategy": "Base urbana compacta con un plan termal robusto ante lluvia o tifón.",
-      "stops": [
-        "taipei-sep",
-        "beitou-hot-springs"
-      ],
-      "climate": "Septiembre mantiene riesgo de tifón: Taipéi y Beitou dan flexibilidad sin encadenar ferries ni costa este.",
-      "practices": [
-        "té taiwanés",
-        "templos urbanos",
-        "termas",
-        "comida"
-      ],
-      "highlights": [
-        "Taipéi",
-        "Beitou",
-        "Jiufen",
-        "Yangmingshan"
-      ],
-      "practiceFocus": "Comida, té, templos y una pausa termal breve."
+      "id": "china", "number": "06", "title": "China", "dates": "2-9 sep", "role": "Shanghái y Pekín",
+      "climate": "Principios de septiembre evita Golden Week y suele ser más manejable que pleno verano.",
+      "summary": "Siete noches para Shanghái, tren rápido y Pekín.",
+      "strategy": "Priorizar contraste urbano e histórico; Chengdu y Yunnan quedan guardados para una ampliación real.",
+      "practices": ["té", "arquitectura", "historia imperial", "arte contemporáneo", "comida regional"],
+      "highlights": ["Shanghái", "tren de alta velocidad", "Pekín", "Ciudad Prohibida", "Gran Muralla"],
+      "practiceFocus": "Entender dos Chinas muy distintas sin convertir una semana en una sucesión de aeropuertos.",
+      "stops": ["shanghai", "beijing"]
     },
     {
-      "id": "korea",
-      "number": "07",
-      "title": "Corea",
-      "dates": "21-26 sep",
-      "role": "Seúl breve",
-      "summary": "Cinco noches en Seúl; sin sumar Busan para no convertir el tramo en traslados.",
-      "strategy": "Quedarse en una sola base y elegir una práctica fuerte: temple stay o jjimjilbang.",
-      "stops": [
-        "seoul"
-      ],
-      "climate": "Finales de septiembre pueden seguir templados; Chuseok obliga a evitar movimientos internos innecesarios.",
-      "practices": [
-        "temple stay",
-        "chanting",
-        "jjimjilbang",
-        "comida"
-      ],
-      "highlights": [
-        "Seúl",
-        "palacios y barrios",
-        "diseño y cafés",
-        "temple stay o jjimjilbang"
-      ],
-      "practiceFocus": "Corea intensa pero breve, centrada en Seúl."
+      "id": "korea", "number": "07", "title": "Corea del Sur", "dates": "9-15 sep", "role": "Seúl y Seoraksan",
+      "climate": "Todavía puede hacer calor y llover; Seoraksan queda condicionado al pronóstico.",
+      "summary": "Seis noches para Seúl y una salida de naturaleza a Sokcho/Seoraksan antes de Japón.",
+      "strategy": "Cuatro noches urbanas y dos de montaña si el clima abre; si no, sostener Seúl y una experiencia de templo o sauna.",
+      "practices": ["temple stay", "chanting", "jjimjilbang", "senderismo", "comida coreana"],
+      "highlights": ["Seúl", "Sokcho/Seoraksan", "palacios", "mercados", "noche queer"],
+      "practiceFocus": "Vida urbana contemporánea, práctica budista, baño social coreano y una salida natural corta.",
+      "stops": ["seoul", "sokcho-seoraksan"]
     },
     {
-      "id": "japan",
-      "number": "08",
-      "title": "Japón",
-      "dates": "26 sep - 17 nov",
-      "role": "Japón largo de norte a sur",
-      "climate": "El inicio aún puede tener tifones, pero octubre y noviembre mejoran; la ruta norte-sur sigue el avance del otoño.",
-      "summary": "Cincuenta y dos noches: Hokkaidō 7, Tōhoku 5, Tokio 12, Alpes/Kanazawa 9, Hiroshima 4, Naoshima 3, Kioto 8 y Kōyasan/Osaka 4.",
-      "strategy": "Empezar al norte y bajar con el otoño; terminar en Osaka para el vuelo a San Francisco.",
-      "practices": [
-        "shukubo/chanting",
-        "onsen",
-        "macacos de nieve",
-        "Kumano",
-        "zazen/templo",
-        "comida ritual"
-      ],
-      "highlights": [
-        "Hokkaidō y Tōhoku",
-        "Tokio largo",
-        "Alpes y Kanazawa",
-        "Hiroshima y Naoshima",
-        "Kioto",
-        "Kōyasan y onsen"
-      ],
-      "practiceFocus": "Japón se planifica después, pero el eje profundo ya está claro: Koyasan, Kumano/Yunomine, onsen, comida ritual, temple stay y chanting sin convertirlo en checklist.",
-      "stops": [
-        "hokkaido",
-        "tohoku",
-        "tokyo",
-        "kanazawa",
-        "takayama",
-        "hiroshima-miyajima",
-        "naoshima",
-        "kyoto",
-        "koyasan",
-        "osaka"
-      ]
+      "id": "japan", "number": "08", "title": "Japón", "dates": "15 sep - 7 nov", "role": "Japón largo de norte a sur",
+      "climate": "El inicio aún puede tener tifones, pero octubre y noviembre mejoran; la ruta puede seguir el avance del otoño.",
+      "summary": "Cincuenta y tres noches para Hokkaidō/Tōhoku, Tokio, Alpes, arte, Kansai, Kōyasan y onsen.",
+      "strategy": "Empezar con flexibilidad, bajar con el otoño y terminar donde aparezca el mejor vuelo a San Francisco.",
+      "practices": ["shukubo/chanting", "onsen", "Kumano", "zazen/templo", "comida ritual", "arte contemporáneo"],
+      "highlights": ["Hokkaidō y Tōhoku", "Tokio largo", "Alpes y Kanazawa", "Hiroshima y Naoshima", "Kioto", "Kōyasan"],
+      "practiceFocus": "Koyasan, Kumano/Yunomine, onsen, comida ritual, temple stay y chanting sin convertirlo en checklist.",
+      "stops": ["hokkaido", "tohoku", "tokyo", "kanazawa", "takayama", "hiroshima-miyajima", "naoshima", "kyoto", "koyasan", "osaka"]
     },
     {
-      "id": "west-us",
-      "number": "09",
-      "title": "San Francisco",
-      "dates": "17-24 nov",
-      "role": "Una semana con alojamiento incluido",
+      "id": "west-us", "number": "09", "title": "San Francisco", "dates": "7-17 nov", "role": "Dos fines de semana sin alojamiento",
       "climate": "Noviembre puede ser fresco y húmedo; funciona bien como pausa urbana.",
-      "summary": "Siete noches en San Francisco con alojamiento cubierto: amigos, ciudad, costa, museos y transición post-Japón.",
-      "strategy": "No agregar roadtrip por inercia; aprovechar que el costo fijo más caro ya está resuelto.",
-      "practices": [
-        "museos",
-        "costa",
-        "cafés",
-        "vida queer"
-      ],
-      "highlights": [
-        "San Francisco",
-        "SFMOMA",
-        "barrios",
-        "costa"
-      ],
-      "practiceFocus": "Cierre urbano y social con alojamiento incluido.",
-      "stops": [
-        "san-francisco"
-      ]
+      "summary": "Diez noches con alojamiento cubierto para amigos, barrios, museos, costa y descanso post-Asia.",
+      "strategy": "Aprovechar dos fines de semana y no sumar otra ciudad estadounidense salvo una oportunidad extraordinaria.",
+      "practices": ["museos", "costa", "cafés", "vida queer", "amigos"],
+      "highlights": ["SFMOMA", "Mission/Valencia", "Castro", "costa", "escapada natural opcional"],
+      "practiceFocus": "Pausa urbana y social con el alojamiento resuelto.",
+      "stops": ["san-francisco"]
     },
     {
-      "id": "return",
-      "number": "10",
-      "title": "Regreso",
-      "dates": "24-26 nov",
-      "role": "Vuelo a Uruguay",
-      "summary": "Salida de San Francisco alrededor del 24 de noviembre y llegada prevista a Uruguay el 25-26, antes del 4 de diciembre.",
-      "strategy": "Comprar una ruta razonable y evitar conexiones demasiado justas.",
-      "stops": [
-        "montevideo-return"
-      ],
-      "climate": "Fin de primavera en Uruguay.",
-      "practices": [
-        "transición"
-      ],
-      "highlights": [
-        "Llegada a Montevideo"
-      ],
-      "practiceFocus": "Cerrar el viaje sin sumar una nueva ruta latinoamericana."
+      "id": "latam-return", "number": "10", "title": "LatAm", "dates": "17-30 nov", "role": "Una escala antes de Uruguay",
+      "climate": "La ventana exacta depende de la ciudad elegida; el bloque queda abierto para optimizar vuelo, clima y experiencia.",
+      "summary": "Trece noches para un destino latinoamericano por definir y llegada a Uruguay a fin de noviembre.",
+      "strategy": "Elegir una sola base fuerte según el mejor corredor desde San Francisco: CDMX, Colombia, Lima u otra opción que gane por precio y ganas.",
+      "practices": ["gastronomía", "ciudad", "naturaleza opcional", "transición", "regreso"],
+      "highlights": ["destino por definir", "una base sin apuro", "Montevideo el 30 de noviembre"],
+      "practiceFocus": "Cerrar con una experiencia latinoamericana clara, sin convertir el regreso en otra cadena de escalas.",
+      "stops": ["latam-tbd", "montevideo-return"]
     }
   ],
   "destinations": [
@@ -1533,7 +1335,7 @@ window.travel2026Data = {
       "id": "athens",
       "order": "33",
       "block": "greece",
-      "dates": "12-19 ago",
+      "dates": "12-17 ago",
       "place": "Atenas",
       "country": "Grecia",
       "phase": "Grecia",
@@ -1543,7 +1345,7 @@ window.travel2026Data = {
       ],
       "type": "anchor",
       "priority": "alta",
-      "tempo": "7 noches",
+      "tempo": "5 noches",
       "role": "Historia, arte y vida contemporánea",
       "summary": "Acrópolis, arqueología, museos, barrios y una escena urbana viva antes de pasar a una base de mar.",
       "why": "Da el marco histórico de Grecia sin convertir todo el bloque en ruinas; también aporta gastronomía, diseño y vida queer.",
@@ -1573,7 +1375,7 @@ window.travel2026Data = {
       "id": "greece-island",
       "order": "34",
       "block": "greece",
-      "dates": "19-27 ago",
+      "dates": "17-26 ago",
       "place": "Naxos",
       "country": "Grecia",
       "phase": "Grecia",
@@ -1583,9 +1385,9 @@ window.travel2026Data = {
       ],
       "type": "pause",
       "priority": "alta",
-      "tempo": "8 noches",
+      "tempo": "9 noches",
       "role": "Isla larga sin island hopping",
-      "summary": "Ocho noches de playas, pueblos, caminatas y comida sin perseguir ferries.",
+      "summary": "Nueve noches de playas, pueblos, caminatas y comida sin perseguir ferries.",
       "why": "Creta da mayor profundidad y naturaleza; una isla de Cícladas da una experiencia egea más compacta. La decisión dependerá de precios y multitudes.",
       "ideas": [
         "elegir una isla principal",
@@ -2763,7 +2565,7 @@ window.travel2026Data = {
     {
       "id": "seoul",
       "block": "korea",
-      "dates": "21-26 sep",
+      "dates": "9-13 sep",
       "place": "Seúl",
       "country": "Corea del Sur",
       "phase": "Corea",
@@ -2773,7 +2575,7 @@ window.travel2026Data = {
       ],
       "type": "anchor",
       "priority": "alta",
-      "tempo": "5 noches",
+      "tempo": "4 noches",
       "role": "Entrada coreana intensa",
       "summary": "Comida, cafés, diseño, noche, barrios, palacios y base urbana antes del feriado de Chuseok.",
       "why": "Corea entra como contraste fuerte entre China y Japón. La clave es verla antes de Chuseok, no quedarse bloqueado por traslados internos.",
@@ -2805,12 +2607,34 @@ window.travel2026Data = {
           "https://www.customs.go.kr/engportal/cm/cntnts/cntntsView.do?cntntsId=7401&mi=13284"
         ]
       ],
-      "order": "55"
+      "order": "54"
+    },
+    {
+      "id": "sokcho-seoraksan",
+      "order": "55",
+      "block": "korea",
+      "dates": "13-15 sep",
+      "place": "Sokcho / Seoraksan",
+      "country": "Corea del Sur",
+      "phase": "Corea",
+      "coords": [38.1195, 128.4656],
+      "type": "nature",
+      "priority": "alta si el clima abre",
+      "tempo": "2 noches",
+      "role": "Montaña y costa",
+      "summary": "Dos noches para salir de la secuencia de capitales: granito, bosque, templos y comida costera.",
+      "why": "Es la pausa natural más eficiente entre Seúl y Japón sin sumar otro país ni una logística compleja.",
+      "ideas": ["base en Sokcho", "Seoraksan temprano", "sendero según clima y cuerpo", "Sinheungsa", "mercado y pescado"],
+      "pause": "Pausa física corta; no intentar un trekking largo con lluvia.",
+      "food": "Pescado, squid sundae, mercado de Sokcho y cocina de Gangwon.",
+      "social": "Medio-bajo; puede mejorar con guesthouse o excursión pequeña.",
+      "cautions": ["cancelar montaña con tormenta", "dejar margen para Japón", "fin de semana puede sumar gente"],
+      "links": [["Korea National Park Service", "https://english.knps.or.kr/"]]
     },
     {
       "id": "busan-gyeongju",
-      "block": "korea-taiwan",
-      "dates": "13-21 sep opcional",
+      "block": "korea",
+      "dates": "9-15 sep alternativo",
       "place": "Busan / Gyeongju",
       "country": "Corea del Sur",
       "phase": "Corea",
@@ -2851,7 +2675,7 @@ window.travel2026Data = {
     {
       "id": "taipei-sep",
       "block": "taiwan",
-      "dates": "16-21 sep",
+      "dates": "27-30 ago",
       "place": "Taipéi",
       "country": "Taiwán",
       "phase": "Taiwán",
@@ -2861,7 +2685,7 @@ window.travel2026Data = {
       ],
       "type": "anchor",
       "priority": "alta",
-      "tempo": "5 noches",
+      "tempo": "base",
       "role": "Comida, templos y escena queer antes de Japón",
       "summary": "Taipéi entra como ciudad amable, gastronómica, queer y muy distinta a Corea/Japón. Septiembre tiene riesgo de tifón, así que conviene hacer base urbana.",
       "why": "Es una capa cultural china/taiwanesa contemporánea que no se parece a China continental ni a Japón; además suma noche queer y comida fuerte.",
@@ -2890,13 +2714,13 @@ window.travel2026Data = {
           "https://hotspringmuseum.taipei/en/"
         ]
       ],
-      "order": "50"
+      "order": "40"
     },
     {
       "id": "beitou-hot-springs",
-      "order": "51",
+      "order": "41",
       "block": "taiwan",
-      "dates": "16-21 sep flexible",
+      "dates": "26 ago - 2 sep flexible",
       "place": "Beitou / Xinbeitou hot springs",
       "country": "Taiwán",
       "phase": "Taiwán",
@@ -2909,7 +2733,7 @@ window.travel2026Data = {
       "tempo": "medio día-1 noche",
       "role": "Termas urbanas desde Taipéi",
       "summary": "Termas muy fáciles desde Taipéi, útiles como pausa corporal y como plan robusto si Taiwán viene con lluvia o tifón cerca.",
-      "why": "Conviene tener una experiencia termal taiwanesa que no dependa de trekking, ríos ni ferries. Es la opción sensata para septiembre.",
+      "why": "Conviene tener una experiencia termal taiwanesa que no dependa de trekking, ríos ni ferries. Es la opción sensata para fin de agosto.",
       "ideas": [
         "Xinbeitou",
         "Beitou Hot Spring Museum",
@@ -2936,10 +2760,32 @@ window.travel2026Data = {
       ]
     },
     {
+      "id": "alishan",
+      "order": "42",
+      "block": "taiwan",
+      "dates": "30 ago - 1 sep opcional",
+      "place": "Alishan",
+      "country": "Taiwán",
+      "phase": "Taiwán",
+      "coords": [23.5102, 120.805],
+      "type": "nature",
+      "priority": "alta si el clima abre",
+      "tempo": "1-2 noches",
+      "role": "Bosque de altura y tren",
+      "summary": "Bosque de cipreses, niebla, té de altura y ferrocarril de montaña como contrapunto natural a Taipéi.",
+      "why": "Da una experiencia de naturaleza taiwanesa fuerte en poco tiempo, pero solo vale la logística sin alerta de tifón.",
+      "ideas": ["Forest Railway", "senderos de cedros", "té de altura", "amanecer solo si el pronóstico lo justifica"],
+      "pause": "Una noche puede alcanzar; dos si se quiere bajar el ritmo.",
+      "food": "Té de altura, cocina de montaña y productos locales.",
+      "social": "Bajo-medio; naturaleza primero.",
+      "cautions": ["tifones y deslizamientos", "transporte con cupos", "no ir solo por una foto de amanecer"],
+      "links": [["Alishan National Scenic Area", "https://www.ali-nsa.net/en"]]
+    },
+    {
       "id": "tainan-taiwan",
-      "block": "korea-taiwan",
-      "dates": "13-21 sep opcional",
-      "place": "Tainan / norte de Taiwán",
+      "block": "taiwan",
+      "dates": "30 ago - 2 sep opcional",
+      "place": "Tainan",
       "country": "Taiwán",
       "phase": "Taiwán",
       "coords": [
@@ -2951,20 +2797,20 @@ window.travel2026Data = {
       "tempo": "2-3 días",
       "role": "Templos, comida y cierre taiwanés",
       "summary": "Tainan suma templos, historia y comida; si hay tifón o cansancio, se reemplaza por Beitou/Jiufen/Maokong desde Taipéi.",
-      "why": "Hace que Taiwán no sea solo capital. Es una parada corta y culturalmente densa antes de entrar a Japón.",
+      "why": "Hace que Taiwán no sea solo capital. Es una parada corta y culturalmente densa antes de entrar a China.",
       "ideas": [
         "templos de Tainan",
         "street food",
         "Anping si da",
         "alternativa: Beitou/Jiufen/Maokong",
-        "volar a Tokio/Osaka el 30 sep o 1 oct"
+        "volver con margen antes del salto a China"
       ],
       "pause": "Puede ser pausa gastronómica/templos; si el clima está feo, quedarse en Taipéi y hacer baños termales.",
       "food": "Danzai noodles, oyster omelette, milkfish, night markets, desayunos taiwaneses.",
       "social": "Medio en Tainan; alto si se cambia por Taipéi/Ximending.",
       "cautions": [
         "riesgo de tifón",
-        "no poner vuelo a Japón sin margen",
+        "no poner el vuelo a China sin margen",
         "Tainan suma traslado interno"
       ],
       "links": [
@@ -2973,13 +2819,13 @@ window.travel2026Data = {
           "https://eng.taiwan.net.tw/m1.aspx?sNo=0002127"
         ]
       ],
-      "order": "57"
+      "order": "43"
     },
     {
       "id": "taitung-hot-springs-hold",
-      "order": "56b",
-      "block": "korea-taiwan",
-      "dates": "13-21 sep solo con clima",
+      "order": "44",
+      "block": "taiwan",
+      "dates": "26 ago - 2 sep solo con clima",
       "place": "Taitung hot springs: Lisong / Zhaori",
       "country": "Taiwán",
       "phase": "Taiwán",
@@ -2997,7 +2843,7 @@ window.travel2026Data = {
         "Lisong solo si no hubo lluvias fuertes y hay guía/update local",
         "Zhaori si ferries y clima están estables",
         "si hay tifón: cancelar sin culpa y volver a Beitou",
-        "usar Taitung solo si no pone en riesgo vuelo a Japón"
+        "usar Taitung solo si no pone en riesgo la salida a China"
       ],
       "pause": "Puede ser una pausa natural muy fuerte, pero con riesgo logístico alto.",
       "food": "Taitung, comida local, costa este; Green Island si se cruza.",
@@ -3027,7 +2873,7 @@ window.travel2026Data = {
       "id": "tokyo",
       "order": "62",
       "block": "japan",
-      "dates": "8-20 oct",
+      "dates": "27 sep - 9 oct",
       "place": "Tokio",
       "country": "Japón",
       "phase": "Japón",
@@ -3196,7 +3042,7 @@ window.travel2026Data = {
       "id": "kanazawa",
       "order": "63",
       "block": "japan",
-      "dates": "20-25 oct",
+      "dates": "9-14 oct",
       "place": "Kanazawa",
       "country": "Japón",
       "phase": "Japón",
@@ -3234,7 +3080,7 @@ window.travel2026Data = {
       "id": "takayama",
       "order": "64",
       "block": "japan",
-      "dates": "25-29 oct",
+      "dates": "14-18 oct",
       "place": "Takayama / Hida",
       "country": "Japón",
       "phase": "Japón",
@@ -3273,7 +3119,7 @@ window.travel2026Data = {
       "id": "kyoto",
       "order": "67",
       "block": "japan",
-      "dates": "5-13 nov",
+      "dates": "25 oct - 2 nov",
       "place": "Kyoto",
       "country": "Japón",
       "phase": "Japón",
@@ -3318,7 +3164,7 @@ window.travel2026Data = {
       "id": "osaka",
       "order": "69",
       "block": "japan",
-      "dates": "15-17 nov",
+      "dates": "4-7 nov",
       "place": "Osaka",
       "country": "Japón",
       "phase": "Japón",
@@ -3396,7 +3242,7 @@ window.travel2026Data = {
       "id": "koyasan",
       "order": "68",
       "block": "japan",
-      "dates": "13-15 nov",
+      "dates": "2-4 nov",
       "place": "Koyasan",
       "country": "Japón",
       "phase": "Japón",
@@ -3482,7 +3328,7 @@ window.travel2026Data = {
       "id": "naoshima",
       "order": "66",
       "block": "japan",
-      "dates": "2-5 nov",
+      "dates": "22-25 oct",
       "place": "Naoshima / Setouchi",
       "country": "Japón",
       "phase": "Japón",
@@ -3521,7 +3367,7 @@ window.travel2026Data = {
       "id": "hiroshima-miyajima",
       "order": "65",
       "block": "japan",
-      "dates": "29 oct - 2 nov",
+      "dates": "18-22 oct",
       "place": "Hiroshima / Miyajima",
       "country": "Japón",
       "phase": "Japón",
@@ -3560,7 +3406,7 @@ window.travel2026Data = {
       "id": "san-francisco",
       "order": "80",
       "block": "west-us",
-      "dates": "17-24 nov",
+      "dates": "7-17 nov",
       "place": "San Francisco",
       "country": "Estados Unidos",
       "phase": "EEUU",
@@ -3569,11 +3415,11 @@ window.travel2026Data = {
         -122.4194
       ],
       "type": "urban",
-      "tempo": "7 noches",
+      "tempo": "10 noches",
       "priority": "alta",
-      "summary": "Ciudad cara pero muy buena como aterrizaje post-Japón: barrios, comida, museos, costa y posible base social.",
-      "why": "Funciona como entrada natural a EEUU oeste y transición después de Asia.",
-      "pause": "Puede ser pausa urbana si se evita correr demasiado.",
+      "summary": "Diez noches con alojamiento resuelto: barrios, comida, museos, costa, amigos y dos fines de semana.",
+      "why": "Funciona como transición después de Japón sin cargar el presupuesto con alojamiento estadounidense.",
+      "pause": "Pausa urbana real: una sola base durante diez noches.",
       "food": "Alta: cafés, panaderías, asiático-californiano, Mission, mercados.",
       "social": "Alta si hay amigos/apps/eventos; cara para improvisar demasiado.",
       "ideas": [
@@ -3583,7 +3429,7 @@ window.travel2026Data = {
         "día lento de cafés y laundry"
       ],
       "cautions": [
-        "alojamiento caro",
+        "comida y salidas caras aunque el alojamiento sea gratis",
         "clima fresco",
         "robos en autos si hay roadtrip"
       ],
@@ -3785,10 +3631,32 @@ window.travel2026Data = {
       ]
     },
     {
-      "id": "montevideo-return",
+      "id": "latam-tbd",
       "order": "90",
-      "block": "return",
-      "dates": "25-26 nov",
+      "block": "latam-return",
+      "dates": "17-30 nov",
+      "place": "Destino LatAm por definir",
+      "country": "Latinoamérica",
+      "phase": "LatAm",
+      "coords": [4.711, -74.0721],
+      "type": "route",
+      "priority": "decidir por vuelo y ganas",
+      "tempo": "13 noches",
+      "role": "Última base antes de Uruguay",
+      "summary": "Una sola escala latinoamericana para cerrar el viaje con comida, ciudad y quizá naturaleza antes de Montevideo.",
+      "why": "Mantiene abiertas CDMX, Colombia, Lima u otra ciudad sin dibujar tres países todavía no decididos.",
+      "ideas": ["comparar vuelos desde SFO", "priorizar cultura y escena queer", "sumar naturaleza solo si no fragmenta", "llegar a Uruguay el 30 de noviembre"],
+      "pause": "Base larga y flexible, no cadena de aeropuertos.",
+      "food": "Será uno de los criterios principales de elección.",
+      "social": "Priorizar ciudad con buena escena social y queer.",
+      "cautions": ["no comprar por precio si el destino no entusiasma", "reservar margen para el vuelo final"],
+      "links": []
+    },
+    {
+      "id": "montevideo-return",
+      "order": "91",
+      "block": "latam-return",
+      "dates": "30 nov",
       "place": "Montevideo",
       "country": "Uruguay",
       "phase": "LatAm",
@@ -3799,7 +3667,7 @@ window.travel2026Data = {
       "type": "return",
       "tempo": "llegada",
       "priority": "objetivo",
-      "summary": "Llegada prevista a Uruguay el 25-26 de noviembre, antes del 4 de diciembre.",
+      "summary": "Llegada objetivo a Uruguay el 30 de noviembre.",
       "why": "Cierre operativo del tramo Asia + regreso.",
       "pause": "Fin de ruta, ordenar gastos y aprendizajes.",
       "food": "Casa / regreso.",
@@ -3885,9 +3753,9 @@ window.travel2026Data = {
     },
     {
       "id": "beijing",
-      "order": "40",
+      "order": "51",
       "block": "china",
-      "dates": "1-5 sep",
+      "dates": "5-9 sep",
       "place": "Pekín",
       "country": "China",
       "phase": "China",
@@ -3915,9 +3783,9 @@ window.travel2026Data = {
     },
     {
       "id": "shanghai",
-      "order": "43",
+      "order": "50",
       "block": "china",
-      "dates": "12-16 sep",
+      "dates": "2-5 sep",
       "place": "Shanghái",
       "country": "China",
       "phase": "China",
@@ -3946,7 +3814,7 @@ window.travel2026Data = {
       "id": "hokkaido",
       "order": "60",
       "block": "japan",
-      "dates": "26 sep - 3 oct",
+      "dates": "15-22 sep",
       "place": "Hokkaidō",
       "country": "Japón",
       "phase": "Japón",
@@ -3979,7 +3847,7 @@ window.travel2026Data = {
       "id": "tohoku",
       "order": "61",
       "block": "japan",
-      "dates": "3-8 oct",
+      "dates": "22-27 sep",
       "place": "Tōhoku",
       "country": "Japón",
       "phase": "Japón",
@@ -4009,10 +3877,10 @@ window.travel2026Data = {
     }
   ],
   "budget": {
-    "updated": "2026-07-29",
+    "updated": "2026-08-03",
     "currency": "USD",
-    "scope": "Estimación completa 25 junio - 26 noviembre 2026, con China, Taiwán/Corea breves, Japón largo y San Francisco con alojamiento incluido.",
-    "summary": "Base realista total: $26.176. Ya pagado/retirado y registrado: $5.253 en verde; quedan $20.924. El vuelo Hanói-Delhi-Atenas de $296,40 ya está emitido. Cámara, lente y accesorio ($1.463,12) quedan fuera del viaje.",
+    "scope": "Estimación completa 25 junio - 30 noviembre 2026: Vietnam y Grecia, corredor Taiwán-China-Corea, Japón largo, San Francisco y una escala LatAm.",
+    "summary": "Base realista total: $27.796. Ya pagado/retirado y registrado: $5.253 en verde; quedan $22.544. El vuelo Hanói-Delhi-Atenas de $296,40 ya está emitido. Cámara, lente y accesorio ($1.463,12) quedan fuera del viaje.",
     "fixedPaid": [
       {
         "label": "Montevideo → Buenos Aires",
@@ -4450,23 +4318,23 @@ window.travel2026Data = {
       {
         "id": "lean",
         "label": "Controlado",
-        "total": 23900,
-        "remaining": 18647.22,
-        "note": "Grecia y Japón muy cuidados, vuelos comprados pronto y pocas compras no esenciales."
+        "total": 25000,
+        "remaining": 19747.22,
+        "note": "Vuelos abiertos comprados bien, Grecia y Japón cuidados y una escala LatAm sencilla."
       },
       {
         "id": "realistic",
         "label": "Ruta actual",
-        "total": 26176.38,
-        "remaining": 20923.6,
-        "note": "Base completa con $5.252,78 ya registrados en verde y $20.923,60 pendientes."
+        "total": 27796.38,
+        "remaining": 22543.6,
+        "note": "Ruta completa hasta fin de noviembre con $5.252,78 ya registrados en verde y $22.543,60 pendientes."
       },
       {
         "id": "high",
         "label": "Techo prudente",
-        "total": 28500,
-        "remaining": 23247.22,
-        "note": "Margen para agosto caro en Grecia, vuelos menos favorables y Japón con más experiencias."
+        "total": 38000,
+        "remaining": 32747.22,
+        "note": "Margen si los vuelos abiertos salen mal, Japón se vuelve más cómodo y se suman experiencias especiales."
       }
     ],
     "optionalAddOns": [],
@@ -4518,7 +4386,7 @@ window.travel2026Data = {
       },
       {
         "block": "vietnam",
-        "nights": 7,
+        "nights": 8,
         "daily": {
           "low": 60,
           "realistic": 75,
@@ -4530,55 +4398,35 @@ window.travel2026Data = {
           "high": 315
         },
         "total": {
-          "low": 600,
-          "realistic": 750,
-          "high": 1050
+          "low": 630,
+          "realistic": 825,
+          "high": 1155
         },
-        "note": "HCMC 3, Hoi An/Da Nang 3 y Hanói 1; incluye dos vuelos internos."
+        "note": "HCMC, Hoi An/Da Nang y Hanói; la octava noche es el vuelo nocturno a Grecia. Incluye dos vuelos internos."
       },
       {
         "block": "greece",
-        "nights": 19,
+        "nights": 14,
         "daily": {
           "low": 110,
           "realistic": 135,
           "high": 180
         },
         "extras": {
-          "low": 410,
-          "realistic": 535,
-          "high": 780
+          "low": 300,
+          "realistic": 400,
+          "high": 650
         },
         "total": {
-          "low": 2500,
-          "realistic": 3100,
-          "high": 4200
+          "low": 1840,
+          "realistic": 2290,
+          "high": 3170
         },
-        "note": "Atenas 7, Naxos 8 y Peloponeso/mainland 4. Agosto y habitación privada explican el nivel."
-      },
-      {
-        "block": "china",
-        "nights": 15,
-        "daily": {
-          "low": 75,
-          "realistic": 90,
-          "high": 125
-        },
-        "extras": {
-          "low": 225,
-          "realistic": 350,
-          "high": 425
-        },
-        "total": {
-          "low": 1350,
-          "realistic": 1700,
-          "high": 2300
-        },
-        "note": "Pekín, Xi'an, Chengdu y Shanghái; trenes internos y entradas incluidos en el bloque."
+        "note": "Atenas y una base de mar durante 14 noches. Agosto y habitación privada explican el nivel."
       },
       {
         "block": "taiwan",
-        "nights": 5,
+        "nights": 7,
         "daily": {
           "low": 80,
           "realistic": 100,
@@ -4587,18 +4435,38 @@ window.travel2026Data = {
         "extras": {
           "low": 100,
           "realistic": 150,
-          "high": 200
+          "high": 300
         },
         "total": {
-          "low": 500,
-          "realistic": 650,
-          "high": 900
+          "low": 660,
+          "realistic": 850,
+          "high": 1280
         },
-        "note": "Cinco noches en Taipéi con Beitou/Jiufen/Yangmingshan según clima."
+        "note": "Taipéi con Beitou y Alishan/Tainan solo si el clima acompaña. Trenes y vuelo quedan en traslados."
+      },
+      {
+        "block": "china",
+        "nights": 7,
+        "daily": {
+          "low": 75,
+          "realistic": 90,
+          "high": 125
+        },
+        "extras": {
+          "low": 100,
+          "realistic": 150,
+          "high": 350
+        },
+        "total": {
+          "low": 625,
+          "realistic": 780,
+          "high": 1225
+        },
+        "note": "Shanghái y Pekín. Entradas quedan en extras; tren rápido y vuelo regional, en traslados."
       },
       {
         "block": "korea",
-        "nights": 5,
+        "nights": 6,
         "daily": {
           "low": 85,
           "realistic": 110,
@@ -4610,15 +4478,15 @@ window.travel2026Data = {
           "high": 250
         },
         "total": {
-          "low": 550,
-          "realistic": 700,
-          "high": 1000
+          "low": 635,
+          "realistic": 810,
+          "high": 1150
         },
-        "note": "Cinco noches en Seúl; no incluye Busan."
+        "note": "Seúl y dos noches en Sokcho/Seoraksan si el clima abre."
       },
       {
         "block": "japan",
-        "nights": 52,
+        "nights": 53,
         "daily": {
           "low": 105,
           "realistic": 125,
@@ -4630,15 +4498,15 @@ window.travel2026Data = {
           "high": 1400
         },
         "total": {
-          "low": 6200,
-          "realistic": 7600,
-          "high": 10500
+          "low": 6305,
+          "realistic": 7725,
+          "high": 10675
         },
-        "note": "Habitación privada sencilla, cafés/comidas elegidas, bastante movimiento y experiencias selectivas durante 52 noches."
+        "note": "Habitación privada sencilla, cafés/comidas elegidas y experiencias selectivas durante 53 noches. Traslados internos quedan separados."
       },
       {
         "block": "west-us",
-        "nights": 7,
+        "nights": 10,
         "daily": {
           "low": 75,
           "realistic": 100,
@@ -4650,31 +4518,31 @@ window.travel2026Data = {
           "high": 250
         },
         "total": {
-          "low": 650,
-          "realistic": 850,
-          "high": 1300
+          "low": 875,
+          "realistic": 1150,
+          "high": 1750
         },
-        "note": "Alojamiento incluido; presupuesto para comida, transporte y actividades."
+        "note": "Diez noches sin alojamiento; presupuesto para comida, transporte y actividades."
       },
       {
-        "block": "return",
-        "nights": 2,
+        "block": "latam-return",
+        "nights": 13,
         "daily": {
-          "low": 0,
-          "realistic": 0,
-          "high": 0
+          "low": 65,
+          "realistic": 90,
+          "high": 150
         },
         "extras": {
-          "low": 0,
-          "realistic": 0,
-          "high": 0
+          "low": 200,
+          "realistic": 300,
+          "high": 800
         },
         "total": {
-          "low": 0,
-          "realistic": 0,
-          "high": 0
+          "low": 1045,
+          "realistic": 1470,
+          "high": 2750
         },
-        "note": "Días de tránsito; el costo está en Traslados."
+        "note": "Trece noches en una escala LatAm todavía abierta; llegada a Uruguay el 30 de noviembre."
       }
     ],
     "transportBudgets": [
@@ -4870,8 +4738,8 @@ window.travel2026Data = {
       }
     },
     "assumptions": [
-      "Itinerario activo: Komodo; Vietnam 4-11 ago; Grecia 12-31 ago; China 1-16 sep; Taiwán 16-21; Corea 21-26; Japón 26 sep-17 nov; San Francisco 17-24 nov; regreso 24-26 nov.",
-      "El presupuesto pendiente original era $21.220. Tras pagar $296,40 de Hanói-Atenas, quedan $20.923,60; el total económico no cambia, solo pasa de gris a verde.",
+      "Itinerario activo: Komodo; Vietnam 4-12 ago; Grecia 12-26 ago; Taiwán 26 ago-2 sep; China 2-9 sep; Corea 9-15 sep; Japón 15 sep-7 nov; San Francisco 7-17 nov; LatAm 17-30 nov.",
+      "La base actual es $27.796,38. Con $5.252,78 ya pagados/retirados y registrados, quedan $22.543,60 pendientes.",
       "Komodo ($345), Rinjani ($49 + $137), el retiro adicional ($148) y la parte con tarjeta del Open Water (IDR 1,4 M = $79,89) están registrados en verde.",
       "Los IDR 3,5 M del Open Water pagados en efectivo explican parte de los retiros y no se suman encima de ellos.",
       "El informe del 16 de julio es un adelanto: el cierre final de julio lo reemplazará por source_id/movimiento, no se agregará como un segundo mes.",
@@ -4977,52 +4845,52 @@ window.travel2026Data = {
         "note": "HAN-DEL-ATH emitido por $296,40; el remanente cubre margen de equipaje/traslados asociados del pool aéreo."
       },
       {
-        "block": "china",
-        "label": "Atenas → Pekín",
-        "low": 400,
-        "realistic": 550,
-        "high": 750,
-        "note": "Entrada a China desde Grecia."
+        "block": "taiwan",
+        "label": "Grecia → Taiwán + internos",
+        "low": 350,
+        "realistic": 450,
+        "high": 900,
+        "note": "Vuelo largo todavía abierto más trenes y traslados en Taiwán."
       },
       {
-        "block": "taiwan",
-        "label": "Shanghái → Taipéi",
-        "low": 100,
-        "realistic": 150,
-        "high": 250,
-        "note": "Vuelo regional corto."
+        "block": "china",
+        "label": "Taiwán → China + tren Shanghái-Pekín",
+        "low": 230,
+        "realistic": 300,
+        "high": 650,
+        "note": "Vuelo regional, tren de alta velocidad y traslados mínimos en dos ciudades."
       },
       {
         "block": "korea",
-        "label": "Taipéi → Seúl",
-        "low": 70,
-        "realistic": 100,
-        "high": 180,
-        "note": "Vuelo regional corto."
+        "label": "China → Corea + Seúl/Seoraksan",
+        "low": 170,
+        "realistic": 220,
+        "high": 500,
+        "note": "Vuelo regional más buses o trenes para una salida corta a Sokcho/Seoraksan."
       },
       {
         "block": "japan",
-        "label": "Seúl → Japón",
-        "low": 80,
-        "realistic": 120,
-        "high": 220,
-        "note": "Entrada por Hokkaidō; transporte interno queda dentro del bloque Japón."
+        "label": "Corea → Japón + Japón interno",
+        "low": 850,
+        "realistic": 1050,
+        "high": 2500,
+        "note": "Entrada regional y 53 noches de movimientos internos, sin asumir un JR Pass amplio."
       },
       {
         "block": "west-us",
-        "label": "Japón → San Francisco",
-        "low": 500,
-        "realistic": 650,
-        "high": 900,
-        "note": "Vuelo transpacífico desde el final de la ruta japonesa."
+        "label": "Japón → San Francisco + internos",
+        "low": 400,
+        "realistic": 600,
+        "high": 1200,
+        "note": "Vuelo transpacífico todavía abierto más transporte local durante diez noches."
       },
       {
-        "block": "return",
-        "label": "San Francisco → Uruguay",
-        "low": 700,
-        "realistic": 880,
-        "high": 1200,
-        "note": "Regreso para llegar el 25-26 de noviembre."
+        "block": "latam-return",
+        "label": "San Francisco → LatAm → Uruguay",
+        "low": 650,
+        "realistic": 900,
+        "high": 1800,
+        "note": "Dos saltos todavía abiertos: una escala latinoamericana y llegada a Uruguay el 30 de noviembre."
       }
     ]
   },
@@ -5376,9 +5244,9 @@ window.travel2026Data = {
       "title": "Temple stay / jjimjilbang",
       "status": "Corea corto",
       "when": "Seúl / Gyeongju",
-      "primaryBlock": "korea-taiwan",
+      "primaryBlock": "korea",
       "blocks": [
-        "korea-taiwan"
+        "korea"
       ],
       "fit": "Corea puede sumar chanting, temple stay o sauna/baños coreanos sin necesitar muchos días.",
       "decision": "Elegir una sola práctica fuerte porque Corea va rápido antes de Chuseok.",
@@ -5394,9 +5262,9 @@ window.travel2026Data = {
       "title": "Té / Beitou",
       "status": "con clima",
       "when": "Taiwán",
-      "primaryBlock": "korea-taiwan",
+      "primaryBlock": "taiwan",
       "blocks": [
-        "korea-taiwan"
+        "taiwan"
       ],
       "fit": "Taiwán puede ser ciudad, comida, templos, té y pausa termal. Beitou es la versión sensata si el clima está inestable.",
       "decision": "Lisong/Zhaori solo si clima y transporte acompañan; Beitou queda como pausa fácil.",
@@ -5639,7 +5507,7 @@ window.travel2026Data = {
     },
     {
       "id": "taipei-arts-festival",
-      "block": "korea-taiwan",
+      "block": "removed",
       "title": "Taipei Arts Festival",
       "status": "radar arte contemporáneo",
       "when": "11-28 sep, si Taiwán queda antes de Japón",
